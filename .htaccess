@@ -1,0 +1,6 @@
+<Files "_boot.php">
+  Require all denied
+</Files>
+<FilesMatch "\.(md|py|log|bak|orig)$">
+  Require all denied
+</FilesMatch>
