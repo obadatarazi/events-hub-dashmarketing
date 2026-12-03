@@ -1,11 +1,14 @@
 import { dicts } from "@/content/dict";
 import { projects } from "@/content/projects";
 import type { Lang } from "@/content/types";
+import { JsonLd } from "../seo/JsonLd";
+import { homeSchema } from "@/lib/schema";
 import { SiteFooter } from "../layout/SiteFooter";
 import { SiteHeader } from "../layout/SiteHeader";
 import { PageMotion } from "../motion/PageMotion";
 import { Configurator } from "./Configurator";
 import { Hero } from "./Hero";
+import { HomeInfo } from "./HomeInfo";
 import { HomeProviders } from "./HomeProviders";
 import { Quote } from "./Quote";
 import { RenderReality } from "./RenderReality";
@@ -17,6 +20,7 @@ export function HomePage({ lang }: { lang: Lang }) {
   const page = { kind: "home" } as const;
   return (
     <>
+      <JsonLd data={homeSchema(lang, projects[lang])} />
       <a className="skip-link" href="#main">{dict.skip}</a>
       <HomeProviders loaderSub={dict.loaderSub}>
         <SiteHeader dict={dict} page={page} />
@@ -30,6 +34,7 @@ export function HomePage({ lang }: { lang: Lang }) {
           <Services dict={dict} />
           <Process dict={dict} />
           <Stats dict={dict} />
+          <HomeInfo dict={dict} />
           <Quote dict={dict} />
         </main>
         <SiteFooter dict={dict} page={page} />

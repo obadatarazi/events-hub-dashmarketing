@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { Dict } from "@/content/dict";
-import { homePath, projectPath } from "@/lib/paths";
+import { homePath, pagePath, projectPath } from "@/lib/paths";
 import { Logo } from "./icons";
 import { SiteLink } from "./SiteLink";
 
-export type PageRef = { kind: "home" } | { kind: "project"; slug: string };
+export type PageRef = { kind: "home" } | { kind: "project"; slug: string } | { kind: "page"; id: string };
 
 const NAV = ["configure", "projects", "services", "process", "quote"] as const;
 
@@ -36,7 +36,8 @@ export function SiteHeader({ dict, page }: { dict: Dict; page: PageRef }) {
   const home = page.kind === "home";
   const hash = (id: string) => (home ? `#${id}` : `${homePath(lang)}#${id}`);
   const label = (id: (typeof NAV)[number]) => (id === "quote" ? dict.header.nav.contact : dict.header.nav[id]);
-  const pathFor = (l: "en" | "ar") => (page.kind === "project" ? projectPath(l, page.slug) : homePath(l));
+  const pathFor = (l: "en" | "ar") =>
+    page.kind === "project" ? projectPath(l, page.slug) : page.kind === "page" ? pagePath(l, page.id) : homePath(l);
   const close = () => setOpen(false);
 
   return (

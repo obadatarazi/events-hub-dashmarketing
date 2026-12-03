@@ -10,6 +10,9 @@ export const asset = (path: string) => `${BASE_PATH}/assets/${path}`;
 export const homePath = (lang: Lang) => (lang === "en" ? "/en/" : "/");
 export const projectPath = (lang: Lang, slug: string) => `${lang === "en" ? "/en" : ""}/projects/${slug}/`;
 
+/** Keyword landing pages (content/pages). Same slug in both languages. */
+export const pagePath = (lang: Lang, id: string) => `${lang === "en" ? "/en" : ""}/${id}/`;
+
 /** Absolute public URLs for canonical, hreflang and Open Graph tags. */
 export const absolute = (path: string) => `${SITE_URL}${path}`;
 export const absoluteAsset = (path: string) => `${SITE_URL}/assets/${path}`;

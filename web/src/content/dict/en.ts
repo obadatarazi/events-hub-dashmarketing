@@ -6,10 +6,10 @@ const en: Dict = {
   locale: "en_US",
   altLocale: "ar_SY",
   meta: {
-    title: "EVENTS HUB by Dash Marketing | Exhibition stands & events that ignite brands",
+    title: "Exhibition Stand Design in Syria & Worldwide | EVENTS HUB",
     description:
-      "EVENTS HUB by Dash Marketing: exhibition stand design, 3D visualization, fabrication, LED & AV, hospitality & hostesses, event reels, international and custom events.",
-    ogTitle: "EVENTS HUB by Dash Marketing",
+      "EVENTS HUB by Dash Marketing: exhibition stand design and build for Syrian and international shows. 3D concepts, fabrication, LED & AV. Damascus, Dubai, Riyadh, Cairo.",
+    ogTitle: "Exhibition Stand Design in Syria & Worldwide | EVENTS HUB",
   },
   skip: "Skip to content",
   loaderSub: "Building your stand",
@@ -131,6 +131,22 @@ const en: Dict = {
     { count: 35, suffix: "+", label: "Successful Events" },
     { count: 5, suffix: "+", label: "Countries" },
   ],
+  info: {
+    kicker: "About EVENTS HUB",
+    title: 'Exhibition stand design in <span class="script">Syria and worldwide</span>',
+    paragraphs: [
+      "EVENTS HUB is the exhibitions and events studio of Dash Marketing. From Damascus, we design and build exhibition stands for Syrian and international shows: a 3D concept first, then fabrication, LED and AV, installation and show-day support.",
+      "Our portfolio includes stands at HiTech, SYRPETRO, TEXPO and DAMPHAD in Damascus, GITEX in Dubai, World Defense Show in Riyadh, ICT in Cairo, and ISS in Johannesburg and Kuala Lumpur.",
+    ],
+    faqTitle: "Quick answers",
+    faq: [
+      { q: "Who designs and builds exhibition stands in Syria?", a: "EVENTS HUB by Dash Marketing designs and builds exhibition stands in Syria from Damascus, with stands built at HiTech, SYRPETRO, TEXPO and DAMPHAD." },
+      { q: "Can you build stands for international exhibitions?", a: "Yes. The team has produced stands in Dubai, Riyadh, Cairo, Johannesburg and Kuala Lumpur and coordinates logistics, local partners and installation." },
+      { q: "What does exhibition stand design include?", a: "A concept, a 3D visualization, fabrication, branding, LED and AV, installation and show-day support, under one contract." },
+      { q: "How do I get a quote?", a: "Use the quote form below or message +963 983 639 859 on WhatsApp with the show name, dates and stand size." },
+    ],
+    guidesTitle: "Guides",
+  },
   quote: {
     kicker: "Get a quote",
     title: 'Let’s ignite your <span class="script">next show</span>',
@@ -194,6 +210,7 @@ const en: Dict = {
     whatsapp: "WhatsApp",
     officesTitle: "Offices",
     offices: ["Damascus, Syria", "Atlanta, Georgia USA", "New Cairo, Egypt"],
+    guides: "Guides",
     follow: "Follow",
     social: { instagram: "Instagram", facebook: "Facebook", linkedin: "LinkedIn", youtube: "YouTube" },
   },

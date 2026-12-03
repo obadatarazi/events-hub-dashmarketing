@@ -276,3 +276,13 @@ Rules:
 | Offices | Damascus, Syria; Atlanta, Georgia USA; New Cairo, Egypt |
 | Site | https://dashmarketing.us/ |
 | Social | [Instagram](https://www.instagram.com/dashmarketing.us/), [Facebook](https://www.facebook.com/DashMarketingUS/), [LinkedIn](https://www.linkedin.com/company/dash-illinois/), [YouTube](https://www.youtube.com/channel/UCbNIHGcunWSLzsumy0XKaeA) |
+
+## SEO, GEO and share cards
+
+Full list and the owner's root-site steps are in [SEO-HANDOFF.md](SEO-HANDOFF.md).
+
+- Landing pages and FAQ copy live in `web/src/content/pages/{ar,en}.ts`. Add a page by adding its id to `PAGE_IDS` in `types.ts` and both language files.
+- Metadata is built in `web/src/lib/seo.ts`, JSON-LD in `web/src/lib/schema.ts`. `app/sitemap.ts`, `app/robots.ts`, `app/manifest.ts` are static.
+- Share cards carry the EVENTS HUB logo. After adding a project or page, or changing a project's `seo.image`, run `npm run og` (writes `assets/og/`), then `npm run build`.
+- `npm run seo-audit` (after build) checks the exported pages. Run it before every deploy.
+- `web/public/llms.txt` and `llms-full.txt` describe the company for AI answer engines. Update them when projects, offices or contacts change.

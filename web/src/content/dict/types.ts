@@ -1,4 +1,5 @@
 import type { Dir, Lang, Rich } from "../types";
+import type { Faq } from "../pages/types";
 
 export type BoothSize = "3x3" | "6x3" | "6x6" | "island";
 export type BoothModule = "desk" | "ledwall" | "kiosks" | "sign" | "meeting";
@@ -61,6 +62,7 @@ export interface Dict {
   services: { kicker: string; title: Rich; sub: string; items: { title: Rich; text: string }[] };
   process: { kicker: string; title: Rich; sub: string; steps: { title: string; text: string }[] };
   stats: { count: number; suffix: string; label: string }[];
+  info: { kicker: string; title: Rich; paragraphs: Rich[]; faqTitle: string; faq: Faq[]; guidesTitle: string };
   quote: {
     kicker: string;
     title: Rich;
@@ -105,6 +107,7 @@ export interface Dict {
     officesTitle: string;
     offices: string[];
     follow: string;
+    guides: string;
     social: { instagram: string; facebook: string; linkedin: string; youtube: string };
   };
   waFloat: string;

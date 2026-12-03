@@ -11,7 +11,9 @@
     "build": "next build",
     "preview": "node scripts/preview.mjs",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "og": "node scripts/make-og.mjs",
+    "seo-audit": "node scripts/seo-audit.mjs"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

@@ -16,9 +16,9 @@ export function RenderReality({ dict }: { dict: Dict }) {
         <SectionHead kicker={r.kicker} title={r.title} sub={r.sub} />
         <div className="compare" id="compare" style={{ "--pos": "50%" } as CSSProperties} ref={compareRef}>
           {/* eslint-disable @next/next/no-img-element */}
-          <img className="cmp-real" src={asset("photos/meraki-derma-jeddah/island-stand-front.jpg")} alt={r.realAlt} />
+          <img className="cmp-real" src={asset("photos/meraki-derma-jeddah/island-stand-front.jpg")} alt={r.realAlt} loading="lazy" decoding="async" />
           <div className="cmp-render-wrap">
-            <img className="cmp-render" src={asset("photos/meraki-derma-jeddah/3d-model.jpg")} alt={r.renderAlt} />
+            <img className="cmp-render" src={asset("photos/meraki-derma-jeddah/3d-model.jpg")} alt={r.renderAlt} loading="lazy" decoding="async" />
           </div>
           {/* eslint-enable @next/next/no-img-element */}
           <span className="cmp-label cmp-l">{r.labelL}</span>

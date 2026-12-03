@@ -74,7 +74,7 @@ a[dir="ltr"] { text-align: right; }
 @media (max-width: 600px) { .wa-float { right: auto; left: 16px; } }
 
 /* footer */
-.foot-cols h3 { letter-spacing: 0; font-size: 15px; }
+.foot-cols h2, .foot-cols h3 { letter-spacing: 0; font-size: 15px; }
 .foot-big { line-height: 1.3; }
 
 /* the pinned gallery measures and translates in LTR coordinates; keep its frame LTR and flip the text back */

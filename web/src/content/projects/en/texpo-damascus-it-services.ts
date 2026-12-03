@@ -4,7 +4,7 @@ const project: Project = {
   "slug": "texpo-damascus-it-services",
   "lang": "en",
   "seo": {
-    "title": "TEXPO Exhibition - Damascus | National Authority for IT Services | EVENTS HUB",
+    "title": "TEXPO Damascus | National Authority for IT Services | EVENTS HUB",
     "description": "National Authority for IT Services stand by Dash Marketing at TEXPO Exhibition - Damascus: blue and white reception, LED screens, a hanging sign and the Syrian flag beside the booth.",
     "image": {
       "src": "photos/texpo-damascus-it-services/national-authority-it-services-stand.jpg",

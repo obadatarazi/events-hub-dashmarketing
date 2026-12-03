@@ -90,7 +90,7 @@ export function Configurator({ dict }: { dict: Dict }) {
           <div className="cfg-stage">
             <canvas id="config-gl" className="gl" aria-label={c.canvasLabel} role="img" ref={canvasRef}></canvas>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className="gl-fallback" src={asset("render-booth.jpg")} alt={c.fallbackAlt}
+            <img className="gl-fallback" src={asset("render-booth.jpg")} alt={c.fallbackAlt} loading="lazy" decoding="async"
               onError={(e) => { e.currentTarget.src = asset("photos/texpo-damascus/corner-stand.jpg"); }} />
             <div className="cfg-badge" id="cfg-badge">{text.size}</div>
             <p className="cfg-tip">{c.tip}</p>

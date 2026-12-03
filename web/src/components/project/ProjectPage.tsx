@@ -3,10 +3,12 @@ import type { CSSProperties } from "react";
 import { dicts } from "@/content/dict";
 import { getProject } from "@/content/projects";
 import type { Project, ProjectSection } from "@/content/types";
-import { absolute, homePath, projectPath } from "@/lib/paths";
+import { homePath, projectPath } from "@/lib/paths";
+import { projectSchema } from "@/lib/schema";
 import { SiteFooter } from "../layout/SiteFooter";
 import { SiteHeader } from "../layout/SiteHeader";
 import { PageMotion } from "../motion/PageMotion";
+import { JsonLd } from "../seo/JsonLd";
 import { Rich } from "../Rich";
 import { Split } from "../Split";
 import { Gallery } from "./Gallery";
@@ -63,19 +65,9 @@ export function ProjectPage({ project }: { project: Project }) {
   const lang = project.lang;
   const home = homePath(lang);
   const { hero, crumbs, cta } = project;
-  const breadcrumbs = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "EVENTS HUB", item: absolute(home) },
-      { "@type": "ListItem", position: 2, name: lang === "ar" ? dicts.ar.header.nav.projects : "Projects", item: absolute(`${home}#projects`) },
-      { "@type": "ListItem", position: 3, name: project.seo.breadcrumbName, item: absolute(projectPath(lang, project.slug)) },
-    ],
-  };
-
   return (
     <div className="proj">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbs) }} />
+      <JsonLd data={projectSchema(project)} />
       <a className="skip-link" href="#main">{dict.skip}</a>
       <SiteHeader dict={dict} page={{ kind: "project", slug: project.slug }} />
       <main id="main">
@@ -107,7 +99,7 @@ export function ProjectPage({ project }: { project: Project }) {
           <div className="custom-band p-cta">
             <div>
               <p className="script"><Rich html={cta.script} /></p>
-              <h3><Rich html={cta.title} /></h3>
+              <h2 className="p-cta-title"><Rich html={cta.title} /></h2>
               <p><Rich html={cta.text} /></p>
             </div>
             <div className="p-actions">

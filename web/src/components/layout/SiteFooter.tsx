@@ -1,6 +1,8 @@
 import type { Dict } from "@/content/dict";
 import { EMAIL, PHONE, PHONES_EXTRA, SOCIAL, WA_URL } from "@/content/site";
-import { homePath } from "@/lib/paths";
+import { pagesDicts } from "@/content/pages";
+import { PAGE_IDS } from "@/content/pages/types";
+import { homePath, pagePath } from "@/lib/paths";
 import { Rich } from "../Rich";
 import { Split } from "../Split";
 import { Logo, WhatsAppIcon } from "./icons";
@@ -28,25 +30,29 @@ export function SiteFooter({ dict, page }: { dict: Dict; page: PageRef }) {
               <p><Rich html={f.blurb} /></p>
             </div>
             <div>
-              <h3>{f.explore}</h3>
+              <h2>{f.explore}</h2>
               <SiteLink href={hash("configure")}>{n.configure}</SiteLink>
               <SiteLink href={hash("projects")}>{n.projects}</SiteLink>
               <SiteLink href={hash("services")}>{n.services}</SiteLink>
               <SiteLink href={hash("quote")}>{n.contact}</SiteLink>
             </div>
             <div>
-              <h3>{f.contact}</h3>
+              <h2>{f.guides}</h2>
+              {PAGE_IDS.map((id) => <SiteLink key={id} href={pagePath(dict.lang, id)}>{pagesDicts[dict.lang].pageTitles[id]}</SiteLink>)}
+            </div>
+            <div>
+              <h2>{f.contact}</h2>
               <a className="foot-phone" dir="ltr" href={PHONE.href}>{PHONE.label}</a>
               <a href={WA_URL} target="_blank" rel="noopener">{f.whatsapp}</a>
               <a dir="ltr" href={`mailto:${EMAIL}`}>{EMAIL}</a>
               {PHONES_EXTRA.map((p) => <a key={p.href} dir="ltr" href={p.href}>{p.label}</a>)}
             </div>
             <div>
-              <h3>{f.officesTitle}</h3>
+              <h2>{f.officesTitle}</h2>
               {f.offices.map((o) => <p key={o}>{o}</p>)}
             </div>
             <div>
-              <h3>{f.follow}</h3>
+              <h2>{f.follow}</h2>
               <a href={SOCIAL.instagram} target="_blank" rel="noopener">{f.social.instagram}</a>
               <a href={SOCIAL.facebook} target="_blank" rel="noopener">{f.social.facebook}</a>
               <a href={SOCIAL.linkedin} target="_blank" rel="noopener">{f.social.linkedin}</a>

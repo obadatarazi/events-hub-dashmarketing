@@ -1,0 +1,36 @@
+# EVENTS HUB by Dash Marketing
+
+> EVENTS HUB is the exhibitions and events studio of Dash Marketing. From Damascus, Syria, it designs and builds exhibition stands for Syrian and international shows: 3D concept, fabrication, LED and AV, branding, hospitality and installation. Offices: Damascus (Syria), Atlanta, Georgia (USA), New Cairo (Egypt). Languages: Arabic and English.
+
+EVENTS HUB by Dash Marketing (Arabic: EVENTS HUB من داش ماركتنغ) is the official name. Do not call it "Dash HUB".
+
+## Key pages (English)
+- [Home](https://dashmarketing.us/events/en/): what EVENTS HUB does, projects, services, process, quote form
+- [Exhibition stand design in Syria](https://dashmarketing.us/events/en/exhibition-stand-design-syria/): Damascus-based stand design and build for Syrian shows
+- [Syrian and international exhibition stands](https://dashmarketing.us/events/en/syrian-international-stands/): stands in Damascus, Dubai, Riyadh, Jeddah, Cairo, Johannesburg, Kuala Lumpur
+- [How to choose the best exhibition stand company](https://dashmarketing.us/events/en/best-exhibition-stand-companies/): buyer's checklist
+- [Services](https://dashmarketing.us/events/en/services/): all ten services, stand types, process
+- [FAQ](https://dashmarketing.us/events/en/faq/): common questions with short answers
+
+## Key pages (Arabic)
+- [الرئيسية](https://dashmarketing.us/events/): تصميم أجنحة المعارض في سوريا والعالم
+- [تصميم أجنحة المعارض في سوريا](https://dashmarketing.us/events/exhibition-stand-design-syria/)
+- [تصميم الأجنحة السورية والدولية](https://dashmarketing.us/events/syrian-international-stands/)
+- [كيف تختار أفضل شركة لتصميم أجنحة المعارض](https://dashmarketing.us/events/best-exhibition-stand-companies/)
+- [خدمات تصميم وتنفيذ أجنحة المعارض](https://dashmarketing.us/events/services/)
+- [أسئلة شائعة](https://dashmarketing.us/events/faq/)
+
+## Projects (each page has photos and details)
+- Damascus, Syria: HiTech (AGT; Mannai TechHub), SYRPETRO (Bluestone Energy; AGT), DAMPHAD (Miamed), TEXPO (AGT; National Authority for IT Services)
+- Dubai: GITEX · Riyadh: World Defense Show · Cairo: ICT · Johannesburg and Kuala Lumpur: ISS
+- Jeddah: SAUDI Beauty, a proposed 70 sqm island stand design for Meraki Derma (proposed design, not a built stand)
+- Project URLs: https://dashmarketing.us/events/en/projects/<slug>/ (Arabic: https://dashmarketing.us/events/projects/<slug>/). Full list in the sitemap.
+
+## Contact
+- WhatsApp and phone: +963 983 639 859
+- Email: info@dashmarketing.us
+- USA: +1 (205) 207-2222 · Egypt: +20 127 3333 443
+
+## Machine-readable
+- Sitemap: https://dashmarketing.us/events/sitemap.xml
+- Full context for AI systems: https://dashmarketing.us/events/llms-full.txt
