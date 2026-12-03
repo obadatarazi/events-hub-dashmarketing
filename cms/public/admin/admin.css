@@ -473,3 +473,10 @@ html[dir=rtl] .side-tog .ic{transform:scaleX(-1)}
   body.side-min .mg-h,body.side-min .plain{justify-content:center;padding-inline:0}
   body.side-min .who{justify-content:center;padding-inline:0}
 }
+
+/* two-step sign-in and security log */
+.codes{display:inline-block;margin-top:6px;padding:8px 12px;font:600 .95rem/1.7 ui-monospace,Menlo,monospace;letter-spacing:.04em;background:#f3f5f8;border:1px solid var(--line2);border-radius:10px;direction:ltr;user-select:all;word-break:break-all}
+.flash.warn .codes{background:#fff}
+ol.steps{margin:12px 0;padding-inline-start:22px;display:grid;gap:12px}
+ol.steps input[readonly]{margin-top:6px;font-family:ui-monospace,Menlo,monospace;font-size:.78rem}
+.pill.warn{background:var(--warnbg);color:var(--warn)}

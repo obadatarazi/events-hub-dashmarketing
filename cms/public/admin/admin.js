@@ -465,6 +465,8 @@
     }
   });
 
+  document.addEventListener('focusin', function (e) { if (e.target.hasAttribute && e.target.hasAttribute('data-select')) { e.target.select(); } });
+
   window.addEventListener('beforeunload', function (e) {
     if (dirty && !submitting) { e.preventDefault(); e.returnValue = ''; }
   });
@@ -1220,17 +1222,21 @@
     if (e.target.closest && e.target.closest('[data-side-toggle]')) { applySide(!body.classList.contains('side-min'), true); }
   });
 
-  /* every section starts closed; one-section screens stay open */
+  /* main sections start closed; what is inside them opens with them. Long lists keep their items folded. */
   function foldDefault() {
-    if (!$('form[data-editor]')) { return; }
-    var inSec = [];
-    $$('.editor > h2').forEach(function (h) { inSec = inSec.concat(sectionOf(h)); });
+    var form = $('form[data-editor]');
+    if (!form) { return; }
+    function underHeading(n) {
+      var top = n;
+      while (top && top.parentNode && top.parentNode !== form) { top = top.parentNode; }
+      for (var p = top ? top.previousElementSibling : null; p; p = p.previousElementSibling) { if (p.tagName === 'H2') { return true; } }
+      return false;
+    }
     var tops = foldTargets().filter(function (n) {
-      if (n.tagName === 'FIELDSET') { return !n.parentNode.closest('fieldset.grp') && inSec.indexOf(n) < 0; }
+      if (n.tagName === 'FIELDSET') { return !n.parentNode.closest('fieldset.grp') && !underHeading(n); }
       return true;
     });
     if (tops.length > 1) { tops.forEach(function (n) { fold(n, true); }); }
-    $$('.row-obj').forEach(function (r) { r.classList.add('closed'); });
   }
 
   initRegion(document);

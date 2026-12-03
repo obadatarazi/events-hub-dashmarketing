@@ -1,0 +1,18 @@
+# Admin folder. Only the screens (index.php) and their own css/js are reachable.
+Options -Indexes
+DirectoryIndex index.php
+
+# PHP answers are never cached by a browser or a proxy
+<IfModule mod_headers.c>
+<FilesMatch "\.php$">
+Header always set Cache-Control "no-store"
+</FilesMatch>
+</IfModule>
+
+# OPTIONAL, very strong: allow the admin only from your own IP address(es).
+# Remove the leading "# " from the 5 lines below and put your IP in place of 203.0.113.10
+# (ask your internet provider whether it is fixed; if it changes you will lock yourself out,
+#  then edit this file in the Hostinger File Manager).
+# <IfModule mod_authz_core.c>
+# Require ip 203.0.113.10
+# </IfModule>

@@ -77,7 +77,11 @@ final class Store
             }
             $json = json_encode($data, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT | JSON_THROW_ON_ERROR) . "\n";
             $tmp = $file . '.tmp' . bin2hex(random_bytes(4));
-            if (file_put_contents($tmp, $json) === false || !rename($tmp, $file)) {
+            $written = file_put_contents($tmp, $json) !== false;
+            if ($written) {
+                @chmod($tmp, 0640); // private: readable by the site only
+            }
+            if (!$written || !rename($tmp, $file)) {
                 @unlink($tmp);
                 throw new RuntimeException('Cannot write ' . $rel);
             }
@@ -123,6 +127,7 @@ final class Store
         $id = gmdate('Ymd-His') . '-' . substr(bin2hex(random_bytes(2)), 0, 3);
         $entry = ['id' => $id, 'time' => gmdate('c'), 'note' => $note, 'by' => $who, 'content' => json_decode($oldJson, true)];
         file_put_contents($dir . '/' . $id . '.json', json_encode($entry, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
+        @chmod($dir . '/' . $id . '.json', 0640);
         self::prune($dir);
     }
 

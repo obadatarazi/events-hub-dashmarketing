@@ -4,24 +4,33 @@ declare(strict_types=1);
 /** Admin core: sessions, login/setup, throttling, CSRF, flash messages, i18n, layout. */
 final class Admin
 {
-    private const IDLE = 8 * 3600;
+    private const IDLE = 2 * 3600;      // signed out after 2 hours without a click
+    private const LIFETIME = 12 * 3600; // and always after 12 hours
     private static ?array $text = null;
     public static string $lang = 'en';
+    /** Set by login() when the password was right but a second step (authenticator code) is still needed. */
+    public static bool $needs2fa = false;
 
     // ---- request lifecycle ---------------------------------------------------------------------
 
     public static function start(): void
     {
+        Security::common();
         header('X-Robots-Tag: noindex, nofollow, noarchive');
         header('Cache-Control: no-store');
         header('X-Frame-Options: DENY');
         header('Referrer-Policy: same-origin');
-        header("Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-ancestors 'none'; form-action 'self'; base-uri 'self'");
-        $secure = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
-        session_name('eh_admin');
+        header('Cross-Origin-Resource-Policy: same-origin');
+        header("Content-Security-Policy: default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; base-uri 'self'");
+        $secure = Security::isHttps();
+        session_name($secure ? '__Secure-eh_admin' : 'eh_admin');
         session_set_cookie_params(['lifetime' => 0, 'path' => Config::basePath() . '/admin/', 'secure' => $secure, 'httponly' => true, 'samesite' => 'Strict']);
         ini_set('session.use_strict_mode', '1');
         ini_set('session.use_only_cookies', '1');
+        ini_set('session.use_trans_sid', '0');
+        ini_set('session.gc_maxlifetime', (string) self::LIFETIME);
+        ini_set('session.sid_length', '48');
+        ini_set('session.sid_bits_per_character', '6');
         $sd = Config::dataDir() . '/sessions';
         if (!is_dir($sd)) {
             @mkdir($sd, 0700, true);
@@ -30,17 +39,23 @@ final class Admin
             session_save_path($sd);
         }
         session_start();
-        if (isset($_SESSION['t']) && time() - (int) $_SESSION['t'] > self::IDLE) {
+        $ua = hash('sha256', (string) ($_SERVER['HTTP_USER_AGENT'] ?? ''));
+        $now = time();
+        if (isset($_SESSION['t']) && ($now - (int) $_SESSION['t'] > self::IDLE || $now - (int) ($_SESSION['born'] ?? $now) > self::LIFETIME || ($_SESSION['ua'] ?? $ua) !== $ua)) {
+            // idle too long, too old, or the cookie is being used from a different browser: start again
             $_SESSION = [];
+            session_regenerate_id(true);
         }
-        $_SESSION['t'] = time();
+        $_SESSION['t'] = $now;
+        $_SESSION['born'] = $_SESSION['born'] ?? $now;
+        $_SESSION['ua'] = $ua;
         if (empty($_SESSION['csrf'])) {
             $_SESSION['csrf'] = bin2hex(random_bytes(24));
         }
         $l = $_GET['lang'] ?? $_COOKIE['eh_lang'] ?? 'en';
         self::$lang = $l === 'ar' ? 'ar' : 'en';
         if (isset($_GET['lang'])) {
-            setcookie('eh_lang', self::$lang, ['expires' => time() + 86400 * 365, 'path' => Config::basePath() . '/admin/', 'samesite' => 'Strict', 'httponly' => true, 'secure' => $secure]);
+            setcookie('eh_lang', self::$lang, ['expires' => $now + 86400 * 365, 'path' => Config::basePath() . '/admin/', 'samesite' => 'Strict', 'httponly' => true, 'secure' => $secure]);
         }
     }
 
@@ -78,7 +93,8 @@ final class Admin
     public static function checkCsrf(): void
     {
         $sent = (string) ($_POST['_csrf'] ?? $_SERVER['HTTP_X_CSRF'] ?? '');
-        if (!hash_equals(self::csrf(), $sent)) {
+        if (!Security::sameOrigin() || !hash_equals(self::csrf(), $sent)) {
+            Security::log('csrf_blocked');
             http_response_code(400);
             exit(self::t('err_csrf'));
         }
@@ -129,58 +145,191 @@ final class Admin
         return Config::dataDir() . '/login-throttle.json';
     }
 
-    /** @return array{locked:bool,wait:int} */
-    public static function throttle(): array
+    private const WINDOW = 900;      // 15 minutes
+    private const PER_IP = 5;        // wrong attempts per address
+    private const ALL_IPS = 30;      // wrong attempts from everywhere together (spread-out guessing)
+
+    private static function ipKey(): string
     {
-        $all = is_file(self::throttleFile()) ? (json_decode((string) file_get_contents(self::throttleFile()), true) ?: []) : [];
-        $ip = hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . '|' . APP_DIR);
-        $fails = array_values(array_filter($all[$ip] ?? [], static fn($t) => $t > time() - 900));
-        $locked = count($fails) >= 5;
-        return ['locked' => $locked, 'wait' => $locked ? max(1, (int) ceil(($fails[0] + 900 - time()) / 60)) : 0];
+        return hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . '|' . APP_DIR);
     }
 
-    private static function recordFailure(): void
+    /** Runs $fn on the throttle table while holding a file lock (two requests can not overwrite each other). */
+    private static function withThrottle(callable $fn)
     {
-        $all = is_file(self::throttleFile()) ? (json_decode((string) file_get_contents(self::throttleFile()), true) ?: []) : [];
-        $ip = hash('sha256', ($_SERVER['REMOTE_ADDR'] ?? '') . '|' . APP_DIR);
-        $all[$ip] = array_values(array_filter($all[$ip] ?? [], static fn($t) => $t > time() - 900));
-        $all[$ip][] = time();
+        $fh = @fopen(self::throttleFile(), 'c+');
+        if ($fh === false) {
+            return $fn([]);
+        }
+        flock($fh, LOCK_EX);
+        $all = json_decode((string) stream_get_contents($fh), true);
+        $all = is_array($all) ? $all : [];
+        $cut = time() - self::WINDOW;
         foreach ($all as $k => $v) {
-            if (!array_filter($v, static fn($t) => $t > time() - 900)) {
+            $all[$k] = array_values(array_filter((array) $v, static fn($t) => $t > $cut));
+            if (!$all[$k]) {
                 unset($all[$k]);
             }
         }
-        @file_put_contents(self::throttleFile(), json_encode($all), LOCK_EX);
+        $before = json_encode($all);
+        $res = $fn($all);
+        $after = json_encode($all);
+        if ($after !== $before) {
+            ftruncate($fh, 0);
+            rewind($fh);
+            fwrite($fh, $after);
+        }
+        flock($fh, LOCK_UN);
+        fclose($fh);
+        @chmod(self::throttleFile(), 0640);
+        return $res;
     }
 
+    /** @return array{locked:bool,wait:int} */
+    public static function throttle(): array
+    {
+        return self::withThrottle(static function (array &$all): array {
+            $mine = $all[self::ipKey()] ?? [];
+            $total = 0;
+            $oldest = PHP_INT_MAX;
+            foreach ($all as $v) {
+                $total += count($v);
+                $oldest = min($oldest, (int) ($v[0] ?? PHP_INT_MAX));
+            }
+            $locked = count($mine) >= self::PER_IP || $total >= self::ALL_IPS;
+            $first = count($mine) >= self::PER_IP ? (int) $mine[0] : $oldest;
+            return ['locked' => $locked, 'wait' => $locked ? max(1, (int) ceil(($first + self::WINDOW - time()) / 60)) : 0];
+        });
+    }
+
+    public static function recordFailure(): void
+    {
+        self::withThrottle(static function (array &$all): void {
+            $all[self::ipKey()][] = time();
+        });
+    }
+
+    /** @return bool true = fully signed in; false = wrong details, locked, or a second step is pending (see $needs2fa) */
     public static function login(string $email, string $password): bool
     {
+        self::$needs2fa = false;
         if (self::throttle()['locked']) {
+            Security::log('login_locked');
             return false;
         }
-        $a = json_decode((string) @file_get_contents(self::authFile()), true);
+        $a = self::auth();
         // both checks always run, so a wrong email and a wrong password look the same
-        $pwOk = is_array($a) && isset($a['hash']) && password_verify($password, $a['hash']);
-        $mailOk = is_array($a) && isset($a['email']) && hash_equals(strtolower((string) $a['email']), strtolower(trim($email)));
+        $pwOk = isset($a['hash']) && password_verify($password, (string) $a['hash']);
+        $mailOk = isset($a['email']) && hash_equals(strtolower((string) $a['email']), strtolower(trim($email)));
         if (!$pwOk || !$mailOk) {
             self::recordFailure();
+            Security::log('login_fail');
             usleep(400000);
             return false;
         }
+        if (!empty($a['totp']['on'])) {
+            // password is right; the authenticator code decides. Nothing is signed in yet.
+            session_regenerate_id(true);
+            $_SESSION['pre'] = time();
+            self::$needs2fa = true;
+            return false;
+        }
+        self::finishLogin($a, $password);
+        return true;
+    }
+
+    private static function finishLogin(array $a, ?string $password = null): void
+    {
         session_regenerate_id(true);
+        unset($_SESSION['pre']);
         $_SESSION['uid'] = 1;
+        $_SESSION['born'] = time();
         $_SESSION['csrf'] = bin2hex(random_bytes(24));
-        if (password_needs_rehash($a['hash'], self::algo())) {
+        if ($password !== null && isset($a['hash']) && password_needs_rehash((string) $a['hash'], self::algo())) {
             self::savePassword($password);
         }
-        @unlink(self::throttleFile());
+        self::withThrottle(static function (array &$all): void {
+            unset($all[self::ipKey()]);
+        });
+        Security::log('login_ok');
+    }
+
+    /** After a password or two-step change: every other signed-in browser is signed out. */
+    public static function endOtherSessions(): void
+    {
+        $dir = session_save_path();
+        $me = session_id();
+        if ($dir === '' || !is_dir($dir)) {
+            return;
+        }
+        foreach (glob(rtrim($dir, '/') . '/sess_*') ?: [] as $f) {
+            if (basename($f) !== 'sess_' . $me) {
+                @unlink($f);
+            }
+        }
+    }
+
+    public static function pending2fa(): bool
+    {
+        return !empty($_SESSION['pre']) && time() - (int) $_SESSION['pre'] < 300 && empty($_SESSION['uid']) && !empty(self::auth()['totp']['on']);
+    }
+
+    /** Second step: an authenticator code, or one of the one-time recovery codes. */
+    public static function verify2fa(string $code): bool
+    {
+        if (!self::pending2fa() || self::throttle()['locked']) {
+            return false;
+        }
+        $a = self::auth();
+        $last = (int) ($a['totp']['last'] ?? 0);
+        $ok = false;
+        if (TwoFactor::check((string) $a['totp']['secret'], $code, $last)) {
+            $a['totp']['last'] = $last;
+            $ok = true;
+        } else {
+            $h = TwoFactor::hashRecovery($code);
+            foreach ((array) ($a['recovery'] ?? []) as $i => $r) {
+                if (hash_equals((string) $r, $h)) {
+                    unset($a['recovery'][$i]);
+                    $a['recovery'] = array_values($a['recovery']);
+                    $ok = true;
+                    Security::log('recovery_code_used');
+                    break;
+                }
+            }
+        }
+        if (!$ok) {
+            self::recordFailure();
+            Security::log('2fa_fail');
+            usleep(400000);
+            return false;
+        }
+        self::writeAuth($a);
+        self::finishLogin($a);
         return true;
+    }
+
+    // ---- stored login (admin.json, outside the web root when the host allows it) ----------------
+
+    /** @return array<string,mixed> */
+    public static function auth(): array
+    {
+        $a = json_decode((string) @file_get_contents(self::authFile()), true);
+        return is_array($a) ? $a : [];
+    }
+
+    public static function writeAuth(array $a): void
+    {
+        $f = self::authFile();
+        $tmp = $f . '.tmp' . bin2hex(random_bytes(3));
+        file_put_contents($tmp, json_encode($a), LOCK_EX);
+        @chmod($tmp, 0640);
+        rename($tmp, $f);
     }
 
     public static function email(): string
     {
-        $a = json_decode((string) @file_get_contents(self::authFile()), true);
-        return is_array($a) ? (string) ($a['email'] ?? '') : '';
+        return (string) (self::auth()['email'] ?? '');
     }
 
     public static function validEmail(string $e): bool
@@ -190,6 +339,7 @@ final class Admin
 
     public static function logout(): void
     {
+        Security::log('logout');
         $_SESSION = [];
         if (ini_get('session.use_cookies')) {
             $p = session_get_cookie_params();
@@ -203,21 +353,23 @@ final class Admin
         return defined('PASSWORD_ARGON2ID') ? PASSWORD_ARGON2ID : PASSWORD_BCRYPT;
     }
 
-    /** Stores the login. Without an email argument the stored email is kept. */
+    /** Stores the login. Without an email argument the stored email is kept. Two-step settings are kept. */
     public static function savePassword(string $password, ?string $email = null): void
     {
-        $data = ['email' => strtolower(trim($email ?? self::email())), 'hash' => password_hash($password, self::algo()), 'created' => gmdate('c')];
-        file_put_contents(self::authFile(), json_encode($data), LOCK_EX);
-        @chmod(self::authFile(), 0640);
+        $a = self::auth();
+        $a['email'] = strtolower(trim($email ?? (string) ($a['email'] ?? '')));
+        $a['hash'] = password_hash($password, self::algo());
+        $a['created'] = $a['created'] ?? gmdate('c');
+        self::writeAuth($a);
     }
 
     /** Changes only the email (password hash kept). */
     public static function saveEmail(string $email): void
     {
-        $a = json_decode((string) @file_get_contents(self::authFile()), true);
-        if (is_array($a)) {
+        $a = self::auth();
+        if ($a) {
             $a['email'] = strtolower(trim($email));
-            file_put_contents(self::authFile(), json_encode($a), LOCK_EX);
+            self::writeAuth($a);
         }
     }
 
@@ -237,12 +389,27 @@ final class Admin
         return strlen($real) >= 12 && hash_equals($real, trim($given));
     }
 
-    public static function passwordProblem(string $p): ?string
+    private const COMMON = ['password', 'passw0rd', 'qwerty', 'letmein', 'welcome', 'admin', 'iloveyou', 'dashmarketing', 'eventshub', 'exhibition', '123456', '111111', 'abc123', 'monkey', 'dragon', 'football'];
+
+    public static function passwordProblem(string $p, string $email = ''): ?string
     {
-        if (strlen($p) < 10) {
+        if (strlen($p) < 12) {
             return 'pw_short';
         }
-        if (!preg_match('/[A-Za-z]/', $p) || !preg_match('/\d/', $p)) {
+        if (strlen($p) > 200 || !preg_match('/[A-Za-z]/', $p) || !preg_match('/\d/', $p)) {
+            return 'pw_weak';
+        }
+        $low = strtolower($p);
+        foreach (self::COMMON as $w) {
+            if (strpos($low, $w) !== false && strlen($p) < 16) {
+                return 'pw_weak';
+            }
+        }
+        $local = strtolower((string) strstr($email, '@', true));
+        if (strlen($local) >= 4 && strpos($low, $local) !== false) {
+            return 'pw_weak';
+        }
+        if (preg_match('/^(.)\1+$/', $p) || preg_match('/^(?:0123456789|1234567890|abcdefghij)/i', $p)) {
             return 'pw_weak';
         }
         return null;

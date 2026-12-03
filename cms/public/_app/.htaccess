@@ -1,4 +1,4 @@
-# private folder
+# private: code, templates and the one-time setup key are never served
 <IfModule mod_authz_core.c>
 Require all denied
 </IfModule>

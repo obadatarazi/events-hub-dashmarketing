@@ -114,8 +114,8 @@ final class Sanitize
         if ($h === '' || preg_match('/[\x00-\x1F\x7F]/', $h)) {
             return null;
         }
-        if (preg_match('#^(https?://|mailto:|tel:|/|\#)#i', $h) !== 1) {
-            return null;
+        if (preg_match('#^(https?://|mailto:|tel:|/|\#)#i', $h) !== 1 || preg_match('#^/[/\\\\]#', $h) === 1) {
+            return null; // also no protocol-relative links like //other-site.com
         }
         return $h;
     }

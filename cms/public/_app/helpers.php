@@ -128,7 +128,7 @@ function abs_asset(string $rel): string
 function json_ld($data): string
 {
     $j = json_encode($data, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR);
-    return str_replace('<', '<', $j);
+    return str_replace(['<', '>', '&', "\u{2028}", "\u{2029}"], ['\\u003c', '\\u003e', '\\u0026', '\\u2028', '\\u2029'], $j);
 }
 
 /** Like JavaScript's encodeURIComponent (keeps ! ~ * ' ( ) unescaped). */

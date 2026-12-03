@@ -43,6 +43,7 @@ final class Site
 
     private static function dispatch(): void
     {
+        Security::common();
         $method = $_SERVER['REQUEST_METHOD'] ?? 'GET';
         if ($method !== 'GET' && $method !== 'HEAD') {
             header('Allow: GET, HEAD');
@@ -194,8 +195,10 @@ final class Site
         header('Content-Type: text/html; charset=utf-8');
         header('X-Robots-Tag: noindex, follow');
         header('Cache-Control: no-cache');
+        $doc = View::document($lang, $head, $body, [['src' => 'js/site.js']]);
+        Security::csp($doc);
         if (($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'HEAD') {
-            echo View::document($lang, $head, $body, [['src' => 'js/site.js']]);
+            echo $doc;
         }
     }
 
@@ -214,18 +217,18 @@ final class Site
 
     private static function respond(callable $build, string $type, string $key): void
     {
-        $nocache = isset($_GET['nocache']);
-        $body = $nocache ? null : Cache::get($key);
+        $body = Cache::get($key);
         if ($body === null) {
             $body = (string) $build();
-            if (!$nocache) {
-                Cache::put($key, $body);
-            }
+            Cache::put($key, $body);
         }
         $etag = '"' . substr(md5($body), 0, 16) . '"';
         header('Content-Type: ' . $type);
         header('Cache-Control: no-cache');
         header('ETag: ' . $etag);
+        if (strpos($type, 'text/html') === 0) {
+            Security::csp($body);
+        }
         if (Content::flag('noindex')) {
             header('X-Robots-Tag: noindex, nofollow');
         }
@@ -242,6 +245,9 @@ final class Site
     {
         $dir = Config::dataDir() . '/logs';
         @mkdir($dir, 0750, true);
+        if (is_file($dir . '/error.log') && filesize($dir . '/error.log') > 524288) {
+            @rename($dir . '/error.log', $dir . '/error.log.1'); // never grows without limit
+        }
         @file_put_contents($dir . '/error.log', gmdate('c') . ' ' . get_class($t) . ': ' . $t->getMessage() . ' @ ' . $t->getFile() . ':' . $t->getLine() . "\n", FILE_APPEND);
     }
 }

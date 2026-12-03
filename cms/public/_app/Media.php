@@ -26,8 +26,8 @@ final class Media
     public static function load(string $file)
     {
         $info = @getimagesize($file);
-        if (!$info) {
-            return false;
+        if (!$info || $info[0] < 1 || $info[1] < 1 || $info[0] * $info[1] > 24000000) {
+            return false; // not an image, or so many pixels that decoding could exhaust the server's memory
         }
         switch ($info[2]) {
             case IMAGETYPE_JPEG:

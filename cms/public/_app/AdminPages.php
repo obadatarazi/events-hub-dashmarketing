@@ -11,6 +11,9 @@ final class AdminPages
         } catch (Throwable $t) {
             $dir = Config::dataDir() . '/logs';
             @mkdir($dir, 0750, true);
+            if (is_file($dir . '/error.log') && filesize($dir . '/error.log') > 524288) {
+                @rename($dir . '/error.log', $dir . '/error.log.1');
+            }
             @file_put_contents($dir . '/error.log', gmdate('c') . ' admin ' . get_class($t) . ': ' . $t->getMessage() . ' @ ' . $t->getFile() . ':' . $t->getLine() . "\n", FILE_APPEND);
             if (headers_sent()) {
                 exit;
@@ -102,7 +105,8 @@ final class AdminPages
     /** @return array decoded editor payload (the browser serialises the form into one JSON field) */
     private static function payload(string $back): array
     {
-        $j = json_decode((string) ($_POST['payload'] ?? ''), true);
+        $raw = (string) ($_POST['payload'] ?? '');
+        $j = strlen($raw) <= 6 * 1024 * 1024 ? json_decode($raw, true, 64) : null;
         if (!is_array($j)) {
             Admin::flash(__t('err_generic'), 'err');
             Admin::redirect($back);
@@ -291,7 +295,7 @@ final class AdminPages
         $html = str_replace('</head>', $head . '</head>', $html);
         $html = str_replace('</body>', '<script src="' . e($base) . '/admin/preview.js"></script></body>', $html);
         header_remove('Content-Security-Policy');
-        header('Content-Security-Policy: frame-ancestors \'self\'');
+        Security::csp($html, true); // same rules as the public site, and only this admin may frame it
         header('X-Frame-Options: SAMEORIGIN');
         header('Content-Type: text/html; charset=utf-8');
         header('Cache-Control: no-store');
@@ -340,15 +344,35 @@ final class AdminPages
         if (Admin::loggedIn()) {
             Admin::redirect(Admin::url());
         }
+        $step2 = Admin::pending2fa();
         if (self::isPost()) {
             Admin::checkCsrf();
+            if ($step2 && isset($_POST['code'])) {
+                if (Admin::verify2fa((string) $_POST['code'])) {
+                    Admin::redirect(Admin::url());
+                }
+                if (!Admin::pending2fa() || Admin::throttle()['locked']) {
+                    unset($_SESSION['pre']);
+                    Admin::flash(__t('login_bad'), 'err');
+                    Admin::redirect(Admin::url('login'));
+                }
+                Admin::flash(__t('tfa_bad_code'), 'err');
+                Admin::redirect(Admin::url('login'));
+            }
             if (Admin::login((string) ($_POST['email'] ?? ''), (string) ($_POST['password'] ?? ''))) {
                 Admin::redirect(Admin::url());
+            }
+            if (Admin::$needs2fa) {
+                Admin::redirect(Admin::url('login'));
             }
             Admin::flash(__t('login_bad'), 'err');
             Admin::redirect(Admin::url('login'));
         }
-        Admin::render('login', ['throttle' => Admin::throttle()], __t('login'));
+        if (isset($_GET['cancel'])) {
+            unset($_SESSION['pre']);
+            Admin::redirect(Admin::url('login'));
+        }
+        Admin::render('login', ['throttle' => Admin::throttle(), 'step2' => $step2], __t('login'));
     }
 
     private static function dataPubliclyReadable(): bool
@@ -357,8 +381,8 @@ final class AdminPages
             return false;
         }
         $host = (string) ($_SERVER['HTTP_HOST'] ?? '');
-        if ($host === '') {
-            return false;
+        if ($host === '' || !preg_match('/^[A-Za-z0-9.-]{1,120}(:\d{1,5})?$/', $host)) {
+            return false; // never fetch a host name an attacker made up
         }
         $https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') || (($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '') === 'https');
         $rel = substr(Config::dataDir(), strlen(PUBLIC_DIR));
@@ -378,13 +402,17 @@ final class AdminPages
             $pw = (string) ($_POST['password'] ?? '');
             $mail = strtolower(trim((string) ($_POST['email'] ?? '')));
             $err = null;
-            if (!Admin::setupKeyOk((string) ($_POST['key'] ?? ''))) {
+            if (Admin::throttle()['locked']) {
+                $err = __t('locked', ['min' => Admin::throttle()['wait']]);
+            } elseif (!Admin::setupKeyOk((string) ($_POST['key'] ?? ''))) {
+                Admin::recordFailure();
+                Security::log('setup_bad_key');
                 $err = __t('setup_badkey');
             } elseif (!Admin::validEmail($mail)) {
                 $err = __t('bad_email');
             } elseif ($pw !== (string) ($_POST['password2'] ?? '')) {
                 $err = __t('pw_mismatch');
-            } elseif (($pr = Admin::passwordProblem($pw)) !== null) {
+            } elseif (($pr = Admin::passwordProblem($pw, $mail)) !== null) {
                 $err = __t($pr);
             } elseif (self::dataPubliclyReadable()) {
                 $err = __t('data_readable');
@@ -394,6 +422,7 @@ final class AdminPages
                 Admin::redirect(Admin::url('setup'));
             }
             Admin::savePassword($pw, $mail);
+            Security::log('setup_done');
             @unlink(Admin::setupKeyFile());
             Admin::login($mail, $pw);
             Admin::flash(__t('setup_done'));
@@ -416,6 +445,9 @@ final class AdminPages
         $w = [];
         if (Config::dataIsInsideWebroot()) {
             $w[] = __t('data_inside_warn');
+        }
+        if (empty(Admin::auth()['totp']['on'])) {
+            $w[] = __t('tfa_recommend');
         }
         if (!Cards::available()) {
             $w[] = __t('no_gd');
@@ -986,6 +1018,67 @@ final class AdminPages
         exit;
     }
 
+    // ---- two-step verification -----------------------------------------------------------------
+
+    private static function twoFactor(string $act): void
+    {
+        $a = Admin::auth();
+        $pwOk = password_verify((string) ($_POST['current'] ?? ''), (string) ($a['hash'] ?? ''));
+        if ($act === '2fa_start') {
+            $_SESSION['totp_new'] = TwoFactor::newSecret();
+            return;
+        }
+        if ($act === '2fa_cancel') {
+            unset($_SESSION['totp_new']);
+            return;
+        }
+        if (Admin::throttle()['locked']) {
+            Admin::flash(__t('locked', ['min' => Admin::throttle()['wait']]), 'err');
+            return;
+        }
+        if (!$pwOk) {
+            Admin::recordFailure();
+            Security::log('account_bad_password');
+            Admin::flash(__t('login_bad'), 'err');
+            return;
+        }
+        if ($act === '2fa_enable') {
+            $secret = (string) ($_SESSION['totp_new'] ?? '');
+            $last = 0;
+            if ($secret === '' || !TwoFactor::check($secret, (string) ($_POST['code'] ?? ''), $last)) {
+                Admin::recordFailure();
+                Admin::flash(__t('tfa_bad_code'), 'err');
+                return;
+            }
+            $codes = TwoFactor::recoveryCodes();
+            $a['totp'] = ['on' => true, 'secret' => $secret, 'last' => $last];
+            $a['recovery'] = array_map([TwoFactor::class, 'hashRecovery'], $codes);
+            Admin::writeAuth($a);
+            unset($_SESSION['totp_new']);
+            $_SESSION['recovery_show'] = $codes;
+            Security::log('2fa_enabled');
+            Admin::endOtherSessions();
+            Admin::flash(__t('tfa_enabled'));
+        } elseif ($act === '2fa_codes' && !empty($a['totp']['on'])) {
+            $codes = TwoFactor::recoveryCodes();
+            $a['recovery'] = array_map([TwoFactor::class, 'hashRecovery'], $codes);
+            Admin::writeAuth($a);
+            $_SESSION['recovery_show'] = $codes;
+            Security::log('2fa_recovery_renewed');
+        } elseif ($act === '2fa_disable' && !empty($a['totp']['on'])) {
+            $last = (int) ($a['totp']['last'] ?? 0);
+            if (!TwoFactor::check((string) $a['totp']['secret'], (string) ($_POST['code'] ?? ''), $last)) {
+                Admin::recordFailure();
+                Admin::flash(__t('tfa_bad_code'), 'err');
+                return;
+            }
+            unset($a['totp'], $a['recovery']);
+            Admin::writeAuth($a);
+            Security::log('2fa_disabled');
+            Admin::flash(__t('tfa_disabled'));
+        }
+    }
+
     // ---- settings ------------------------------------------------------------------------------
 
     private static function settings(): void
@@ -995,25 +1088,34 @@ final class AdminPages
         if (self::isPost()) {
             $act = (string) ($_POST['act'] ?? '');
             if ($act === 'account') {
-                $a = json_decode((string) @file_get_contents(Config::dataDir() . '/admin.json'), true);
+                $a = Admin::auth();
                 $new = (string) ($_POST['password'] ?? '');
                 $mail = strtolower(trim((string) ($_POST['email'] ?? '')));
-                if (!is_array($a) || !password_verify((string) ($_POST['current'] ?? ''), $a['hash'] ?? '')) {
+                if (Admin::throttle()['locked']) {
+                    Admin::flash(__t('locked', ['min' => Admin::throttle()['wait']]), 'err');
+                } elseif (!$a || !password_verify((string) ($_POST['current'] ?? ''), (string) ($a['hash'] ?? ''))) {
+                    Admin::recordFailure();
+                    Security::log('account_bad_password');
                     Admin::flash(__t('login_bad'), 'err');
                 } elseif (!Admin::validEmail($mail)) {
                     Admin::flash(__t('bad_email'), 'err');
                 } elseif ($new !== '' && $new !== (string) ($_POST['password2'] ?? '')) {
                     Admin::flash(__t('pw_mismatch'), 'err');
-                } elseif ($new !== '' && ($pr = Admin::passwordProblem($new)) !== null) {
+                } elseif ($new !== '' && ($pr = Admin::passwordProblem($new, $mail)) !== null) {
                     Admin::flash(__t($pr), 'err');
                 } else {
                     if ($new !== '') {
                         Admin::savePassword($new, $mail);
+                        Security::log('password_changed');
+                        Admin::endOtherSessions();
                     } else {
                         Admin::saveEmail($mail);
+                        Security::log('email_changed');
                     }
                     Admin::flash(__t('account_saved'));
                 }
+            } elseif (strpos($act, '2fa_') === 0) {
+                self::twoFactor($act);
             } elseif ($act === 'noindex') {
                 $cfg = is_file($cfgFile) ? (json_decode((string) file_get_contents($cfgFile), true) ?: []) : [];
                 $cfg['noindex'] = !empty($_POST['noindex']);
@@ -1043,6 +1145,10 @@ final class AdminPages
             'si_data' => Config::dataDir() . (Config::dataIsInsideWebroot() ? '  (' . __t('inside_webroot') . ')' : '  (' . __t('outside_webroot') . ')'),
             'si_writable' => is_writable(Config::dataDir()) && (is_dir(Media::uploadsDir()) ? is_writable(Media::uploadsDir()) : is_writable(PUBLIC_DIR . '/assets')) ? 'OK' : __t('not_writable'),
         ];
-        Admin::render('settings', ['info' => $info, 'noindex' => Content::flag('noindex'), 'email' => Admin::email()], __t('nav_settings'));
+        $auth = Admin::auth();
+        $pend = (string) ($_SESSION['totp_new'] ?? '');
+        $tfa = ['on' => !empty($auth['totp']['on']), 'pending' => $pend, 'uri' => $pend !== '' ? TwoFactor::uri($pend, Admin::email(), 'EVENTS HUB') : '', 'group' => $pend !== '' ? TwoFactor::group($pend) : '', 'left' => count((array) ($auth['recovery'] ?? [])), 'codes' => $_SESSION['recovery_show'] ?? []];
+        unset($_SESSION['recovery_show']);
+        Admin::render('settings', ['info' => $info, 'noindex' => Content::flag('noindex'), 'email' => Admin::email(), 'tfa' => $tfa, 'seclog' => Security::recent(12)], __t('nav_settings'));
     }
 }

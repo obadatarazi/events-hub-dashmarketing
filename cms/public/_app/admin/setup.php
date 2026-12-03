@@ -20,8 +20,8 @@
 <?php if (!$hasKey) { ?><p class="flash err"><?= e(__t('setup_nokey')) ?></p><?php } ?>
 <label class="fld"><span><?= e(__t('setup_key')) ?></span><span class="inp"><?= Admin::icon('shield') ?><input type="text" name="key" autocomplete="off" required dir="ltr"></span></label>
 <label class="fld"><span><?= e(__t('email')) ?></span><span class="inp"><?= Admin::icon('mail') ?><input type="email" name="email" autocomplete="username" required dir="ltr" placeholder="name@company.com"></span></label>
-<label class="fld"><span><?= e(__t('new_password')) ?></span><span class="inp"><?= Admin::icon('lock') ?><input type="password" name="password" autocomplete="new-password" minlength="10" required dir="ltr"><button type="button" class="eye" data-eye aria-label="<?= e(__t('show_password')) ?>"><?= Admin::icon('eye') ?></button></span></label>
-<label class="fld"><span><?= e(__t('repeat_password')) ?></span><span class="inp"><?= Admin::icon('lock') ?><input type="password" name="password2" autocomplete="new-password" minlength="10" required dir="ltr"></span></label>
+<label class="fld"><span><?= e(__t('new_password')) ?></span><span class="inp"><?= Admin::icon('lock') ?><input type="password" name="password" autocomplete="new-password" minlength="12" required dir="ltr"><button type="button" class="eye" data-eye aria-label="<?= e(__t('show_password')) ?>"><?= Admin::icon('eye') ?></button></span></label>
+<label class="fld"><span><?= e(__t('repeat_password')) ?></span><span class="inp"><?= Admin::icon('lock') ?><input type="password" name="password2" autocomplete="new-password" minlength="12" required dir="ltr"></span></label>
 <p class="muted small"><?= e(__t('pw_rules')) ?></p>
 <?php if (Config::dataIsInsideWebroot()) { ?><p class="flash warn"><?= e(__t('data_inside_warn')) ?></p><?php } ?>
 <button class="btn primary lg block"><?= e(__t('setup_btn')) ?></button>

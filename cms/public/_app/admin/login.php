@@ -23,7 +23,13 @@
 <p class="muted"><?= e(__t('login_sub')) ?></p>
 <?php foreach (Admin::flashes() as $f) { ?><p class="flash <?= e($f['k']) ?>" role="alert"><?= e($f['m']) ?></p><?php } ?>
 <input type="hidden" name="_csrf" value="<?= e(Admin::csrf()) ?>">
-<?php if ($throttle['locked']) { ?>
+<?php if (!empty($step2) && !$throttle['locked']) { ?>
+<p class="muted"><?= e(__t('tfa_login_help')) ?></p>
+<label class="fld"><span><?= e(__t('tfa_code')) ?></span>
+<span class="inp"><?= Admin::icon('shield') ?><input type="text" name="code" autocomplete="one-time-code" inputmode="text" autofocus required dir="ltr" maxlength="24" placeholder="123456"></span></label>
+<button class="btn primary lg block"><?= e(__t('login')) ?></button>
+<p class="auth-lang"><a href="<?= e(Admin::url('login', ['cancel' => 1])) ?>"><?= e(__t('tfa_back')) ?></a></p>
+<?php } elseif ($throttle['locked']) { ?>
 <p class="flash err"><?= e(__t('locked', ['min' => $throttle['wait']])) ?></p>
 <?php } else { ?>
 <label class="fld"><span><?= e(__t('email')) ?></span>
@@ -32,7 +38,7 @@
 <span class="inp"><?= Admin::icon('lock') ?><input type="password" name="password" autocomplete="current-password" required dir="ltr"><button type="button" class="eye" data-eye aria-label="<?= e(__t('show_password')) ?>"><?= Admin::icon('eye') ?></button></span></label>
 <button class="btn primary lg block"><?= e(__t('login')) ?></button>
 <?php } ?>
-<p class="auth-lang"><a href="<?= e(Admin::url('login', ['lang' => Admin::$lang === 'ar' ? 'en' : 'ar'])) ?>"><?= Admin::icon('globe') ?> <?= Admin::$lang === 'ar' ? 'English' : 'العربية' ?></a></p>
+<?php if (empty($step2)) { ?><p class="auth-lang"><a href="<?= e(Admin::url('login', ['lang' => Admin::$lang === 'ar' ? 'en' : 'ar'])) ?>"><?= Admin::icon('globe') ?> <?= Admin::$lang === 'ar' ? 'English' : 'العربية' ?></a></p><?php } ?>
 </form>
 </section>
 </div>
