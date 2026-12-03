@@ -1,7 +1,7 @@
 <?php /** @var bool $hasKey */ ?>
 <div class="auth">
 <section class="auth-brand">
-<a class="brand" href="<?= e(Config::basePath()) ?>/"><span>EVENTS</span> HUB<small>by Dash Marketing</small></a>
+<a class="brand auth-logo-link" href="<?= e(Config::basePath()) ?>/"><img class="auth-logo" src="<?= e(Config::basePath()) ?>/assets/events-hub-logo.png" alt="EVENTS HUB by Dash Marketing" width="480" height="122"></a>
 <div class="auth-hero">
 <h1><?= e(__t('setup_headline')) ?></h1>
 <p><?= e(__t('setup_intro')) ?></p>

@@ -1239,7 +1239,51 @@
     if (tops.length > 1) { tops.forEach(function (n) { fold(n, true); }); }
   }
 
+  /* ------------------------------------------------------------------ login screen: the mascot covers its eyes while a password is typed, peeks when it is shown, shakes the card on a wrong password */
+  function initAuth() {
+    var auth = $('.auth');
+    if (!auth) { return; }
+    function row(t) { var r = t && t.closest ? t.closest('.inp') : null; return r && r.querySelector('input[name=password]') ? r : null; }
+    document.addEventListener('focusin', function (e) { if (row(e.target)) { auth.classList.add('cover'); } });
+    document.addEventListener('focusout', function (e) {
+      var r = row(e.target);
+      if (r && !(e.relatedTarget && r.contains(e.relatedTarget))) { auth.classList.remove('cover', 'peek'); } // moving to the eye button keeps the paws up
+    });
+    document.addEventListener('click', function (e) {
+      if (!(e.target.closest && e.target.closest('[data-eye]'))) { return; }
+      var inp = $('.auth-card input[name=password]');
+      if (inp) { inp.focus(); } // keeps the paws up in every browser, even where a button does not take focus on click
+      auth.classList.add('cover');
+      auth.classList.toggle('peek', !!inp && inp.type === 'text');
+    });
+    if ($('.auth-card .flash.err')) { auth.classList.add('oops'); }
+
+    /* the sleepy mascot on the card: eyes follow the typed email and the mouse, wide awake while you type */
+    var pl = $('.pal .pl'), pr = $('.pal .pr'), pal = $('.pal'), email = $('.auth-card input[name=email]');
+    if (!pl || !pr || !pal) { return; }
+    function look(x, y) {
+      var t = 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ')';
+      pl.setAttribute('transform', t);
+      pr.setAttribute('transform', t);
+    }
+    function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+    function followText() {
+      auth.classList.add('awake');
+      look(-5 + 10 * Math.min(email.value.length, 26) / 26, 3.5);
+    }
+    if (email) {
+      ['focus', 'input', 'keyup', 'click'].forEach(function (ev) { email.addEventListener(ev, followText); });
+      email.addEventListener('blur', function () { if (!email.value) { auth.classList.remove('awake'); } });
+    }
+    document.addEventListener('mousemove', function (e) {
+      if (auth.classList.contains('cover') || document.activeElement === email) { return; }
+      var r = pal.getBoundingClientRect();
+      look(clamp((e.clientX - (r.left + r.width / 2)) / 70, -5, 5), clamp((e.clientY - (r.top + r.height * 0.6)) / 70, -3, 4));
+    });
+  }
+
   initRegion(document);
+  initAuth();
   flashToToasts();
   foldDefault();
   initSeo();
