@@ -480,3 +480,6 @@ html[dir=rtl] .side-tog .ic{transform:scaleX(-1)}
 ol.steps{margin:12px 0;padding-inline-start:22px;display:grid;gap:12px}
 ol.steps input[readonly]{margin-top:6px;font-family:ui-monospace,Menlo,monospace;font-size:.78rem}
 .pill.warn{background:var(--warnbg);color:var(--warn)}
+
+/* active menu item: lime background, so its icon must be dark (it was lime on lime) */
+.side nav a.on .ic,.side nav .mg-h.on .ic{color:var(--limeInk);stroke:var(--limeInk)}
