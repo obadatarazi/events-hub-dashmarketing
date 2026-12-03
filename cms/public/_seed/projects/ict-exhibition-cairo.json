@@ -1,0 +1,383 @@
+{
+  "slug": "ict-exhibition-cairo",
+  "order": 13,
+  "published": true,
+  "status": "accomplished",
+  "en": {
+    "slug": "ict-exhibition-cairo",
+    "lang": "en",
+    "seo": {
+      "title": "ICT Exhibition - Cairo | AGT Stand | EVENTS HUB",
+      "description": "AGT stand by Dash Marketing at ICT Exhibition - Cairo: illuminated reception counter, four-screen video wall, lounge seating and a backlit feature wall.",
+      "image": {
+        "src": "photos/ict-exhibition-cairo/video-wall.jpg",
+        "alt": "Four-screen video wall beside a white lounge and the AGT reception counter at ICT Exhibition - Cairo",
+        "width": 1024,
+        "height": 768
+      },
+      "breadcrumbName": "ICT Exhibition - Cairo"
+    },
+    "crumbs": {
+      "label": "Breadcrumb",
+      "home": "EVENTS HUB",
+      "projects": "Projects",
+      "current": "ICT Exhibition - Cairo"
+    },
+    "hero": {
+      "eyebrow": "Accomplished · Exhibition stand",
+      "title": "ICT Exhibition - Cairo",
+      "lede": "AGT stand by Dash Marketing at ICT Exhibition - Cairo.",
+      "specsLabel": "Accomplished",
+      "specs": [
+        {
+          "label": "Status",
+          "value": "Accomplished"
+        },
+        {
+          "label": "Event",
+          "value": "ICT Exhibition"
+        },
+        {
+          "label": "City",
+          "value": "Cairo"
+        },
+        {
+          "label": "Produced by",
+          "value": "Dash Marketing"
+        }
+      ]
+    },
+    "galleryLabel": "ICT Exhibition Cairo photos",
+    "gallery": [
+      {
+        "src": "photos/ict-exhibition-cairo/video-wall.jpg",
+        "alt": "Four-screen video wall beside a white lounge and the AGT reception counter at ICT Exhibition - Cairo",
+        "width": 1024,
+        "height": 768,
+        "layout": [
+          "full"
+        ],
+        "tag": "01 · Video wall",
+        "title": "ICT Exhibition - Cairo",
+        "kind": "AGT stand"
+      },
+      {
+        "src": "photos/ict-exhibition-cairo/lounge.jpg",
+        "alt": "AGT stand at ICT Exhibition - Cairo: white lounge seating, a four-screen video wall, German flag colours and an illuminated AGT reception counter on red carpet",
+        "width": 1024,
+        "height": 768,
+        "layout": [
+          "half"
+        ],
+        "tag": "02 · Lounge",
+        "title": "Lounge view",
+        "kind": "AGT stand"
+      },
+      {
+        "src": "photos/ict-exhibition-cairo/event-brand.png",
+        "alt": "CAIRO ICT event brand graphic with the exhibition mark and Cairo skyline",
+        "width": 1620,
+        "height": 1215,
+        "layout": [
+          "half"
+        ],
+        "tag": "03 · Event brand",
+        "title": "CAIRO ICT",
+        "kind": "Brand sheet"
+      },
+      {
+        "src": "photos/ict-exhibition-cairo/reception.jpg",
+        "alt": "Illuminated AGT reception counter reading Advanced German Technology, in front of a four-screen video wall at ICT Exhibition - Cairo",
+        "width": 1024,
+        "height": 768,
+        "layout": [
+          "half"
+        ],
+        "tag": "04 · Reception",
+        "title": "Backlit AGT counter",
+        "kind": "ICT Exhibition - Cairo"
+      },
+      {
+        "src": "photos/ict-exhibition-cairo/show-floor.jpg",
+        "alt": "Visitors gathered at the AGT stand during ICT Exhibition - Cairo, under the Advanced German Technology fascia",
+        "width": 1024,
+        "height": 768,
+        "layout": [
+          "half"
+        ],
+        "tag": "05 · Show floor",
+        "title": "Visitors at the stand",
+        "kind": "ICT Exhibition - Cairo"
+      }
+    ],
+    "sections": [
+      {
+        "type": "materials",
+        "id": "p-incl",
+        "title": "What the stand includes",
+        "items": [
+          {
+            "title": "Reception counter",
+            "text": "Illuminated front with the AGT logo and Advanced German Technology"
+          },
+          {
+            "title": "Fascia",
+            "text": "AGT mark and Advanced German Technology above the counter"
+          },
+          {
+            "title": "Video wall",
+            "text": "Four screens on the back wall"
+          },
+          {
+            "title": "Lounge",
+            "text": "White sofas and armchairs with a low table"
+          },
+          {
+            "title": "Feature wall",
+            "text": "Backlit circuit graphic listing Cyber Security, OSINT, Digital Forensics, Social Media Training, Encryption and Jamming"
+          },
+          {
+            "title": "Accent",
+            "text": "German flag colours on the wall"
+          },
+          {
+            "title": "Floor",
+            "text": "Red carpet through the stand"
+          }
+        ],
+        "note": "AGT is a Dash Marketing client. The photos are from the stand at ICT Exhibition - Cairo."
+      }
+    ],
+    "cta": {
+      "script": "your brand",
+      "title": "Next stand on the floor?",
+      "text": "Send the floor plan and show dates. We reply with a concept direction.",
+      "primary": "Start a brief",
+      "whatsapp": "Message us on WhatsApp",
+      "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20ICT%20Exhibition%20-%20Cairo%20stand%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
+    },
+    "more": [
+      {
+        "slug": "meraki-derma-jeddah",
+        "title": "SAUDI Beauty - Jeddah"
+      },
+      {
+        "slug": "texpo-damascus",
+        "title": "TEXPO Exhibition - Damascus"
+      },
+      {
+        "slug": "iss-exhibition-kuala-lumpur",
+        "title": "ISS Exhibition - Kuala Lumpur"
+      },
+      {
+        "slug": "gitex-exhibition-dubai",
+        "title": "GITEX Exhibition - Dubai"
+      },
+      {
+        "slug": "damphad-exhibition-damascus",
+        "title": "DAMPHAD Exhibition - Damascus"
+      }
+    ],
+    "card": {
+      "image": {
+        "src": "photos/ict-exhibition-cairo/video-wall.jpg",
+        "alt": "Four-screen video wall beside a white lounge and the AGT reception counter at ICT Exhibition - Cairo",
+        "width": 1024,
+        "height": 768
+      },
+      "tag": "Accomplished",
+      "title": "ICT Exhibition - Cairo",
+      "subtitle": "AGT stand",
+      "blurb": "Exhibition stand in Cairo."
+    }
+  },
+  "ar": {
+    "slug": "ict-exhibition-cairo",
+    "lang": "ar",
+    "seo": {
+      "title": "معرض ICT - القاهرة | جناح AGT | EVENTS HUB",
+      "description": "جناح AGT من داش ماركتنغ في معرض ICT - القاهرة: مكتب استقبال مضاء وجدار فيديو من أربع شاشات وركن جلوس وجدار رئيسي مضاء من الخلف.",
+      "image": {
+        "src": "photos/ict-exhibition-cairo/video-wall.jpg",
+        "alt": "جدار فيديو من أربع شاشات بجانب جلسة بيضاء ومكتب استقبال AGT في معرض ICT - القاهرة",
+        "width": 1024,
+        "height": 768
+      },
+      "breadcrumbName": "معرض ICT - القاهرة"
+    },
+    "crumbs": {
+      "label": "مسار التنقل",
+      "home": "EVENTS HUB",
+      "projects": "أعمالنا",
+      "current": "معرض ICT - القاهرة"
+    },
+    "hero": {
+      "eyebrow": "منجز · جناح معرض",
+      "title": "معرض ICT - القاهرة",
+      "lede": "جناح AGT من داش ماركتنغ في معرض ICT - القاهرة.",
+      "specsLabel": "منجز",
+      "specs": [
+        {
+          "label": "الحالة",
+          "value": "منجز"
+        },
+        {
+          "label": "المعرض",
+          "value": "ICT Exhibition",
+          "dir": "ltr"
+        },
+        {
+          "label": "المدينة",
+          "value": "القاهرة"
+        },
+        {
+          "label": "التنفيذ",
+          "value": "داش ماركتنغ"
+        }
+      ]
+    },
+    "galleryLabel": "صور معرض ICT في القاهرة",
+    "gallery": [
+      {
+        "src": "photos/ict-exhibition-cairo/video-wall.jpg",
+        "alt": "جدار فيديو من أربع شاشات بجانب جلسة بيضاء ومكتب استقبال AGT في معرض ICT - القاهرة",
+        "width": 1024,
+        "height": 768,
+        "layout": [
+          "full"
+        ],
+        "tag": "01 · جدار الفيديو",
+        "title": "معرض ICT - القاهرة",
+        "kind": "جناح AGT"
+      },
+      {
+        "src": "photos/ict-exhibition-cairo/lounge.jpg",
+        "alt": "جناح AGT في معرض ICT - القاهرة: جلسة بيضاء وجدار فيديو من أربع شاشات وألوان العلم الألماني ومكتب استقبال AGT مضاء على سجادة حمراء",
+        "width": 1024,
+        "height": 768,
+        "layout": [
+          "half"
+        ],
+        "tag": "02 · الجلسة",
+        "title": "ركن الجلوس",
+        "kind": "جناح AGT"
+      },
+      {
+        "src": "photos/ict-exhibition-cairo/event-brand.png",
+        "alt": "هوية معرض CAIRO ICT مع شعار المعرض وأفق القاهرة",
+        "width": 1620,
+        "height": 1215,
+        "layout": [
+          "half"
+        ],
+        "tag": "03 · هوية المعرض",
+        "title": "CAIRO ICT",
+        "kind": "لوحة هوية"
+      },
+      {
+        "src": "photos/ict-exhibition-cairo/reception.jpg",
+        "alt": "مكتب استقبال AGT مضاء يحمل عبارة Advanced German Technology أمام جدار فيديو من أربع شاشات في معرض ICT - القاهرة",
+        "width": 1024,
+        "height": 768,
+        "layout": [
+          "half"
+        ],
+        "tag": "04 · الاستقبال",
+        "title": "مكتب AGT المضاء",
+        "kind": "معرض ICT · القاهرة"
+      },
+      {
+        "src": "photos/ict-exhibition-cairo/show-floor.jpg",
+        "alt": "زوّار عند جناح AGT خلال معرض ICT في القاهرة، تحت لافتة Advanced German Technology",
+        "width": 1024,
+        "height": 768,
+        "layout": [
+          "half"
+        ],
+        "tag": "05 · أرض المعرض",
+        "title": "الزوّار عند الجناح",
+        "kind": "معرض ICT · القاهرة"
+      }
+    ],
+    "sections": [
+      {
+        "type": "materials",
+        "id": "p-incl",
+        "title": "ماذا يتضمن الجناح",
+        "items": [
+          {
+            "title": "مكتب الاستقبال",
+            "text": "واجهة مضاءة بشعار AGT وعبارة Advanced German Technology"
+          },
+          {
+            "title": "اللافتة العلوية",
+            "text": "شعار AGT وعبارة Advanced German Technology فوق المكتب"
+          },
+          {
+            "title": "جدار الفيديو",
+            "text": "أربع شاشات على الجدار الخلفي"
+          },
+          {
+            "title": "ركن الجلوس",
+            "text": "أرائك ومقاعد بيضاء مع طاولة منخفضة"
+          },
+          {
+            "title": "الجدار الرئيسي",
+            "text": "رسم دارة مضاء يضم الأمن السيبراني، وOSINT، والطب الشرعي الرقمي، وتدريب وسائل التواصل، والتشفير، والتشويش"
+          },
+          {
+            "title": "لمسة اللون",
+            "text": "ألوان علم ألمانيا على الجدار"
+          },
+          {
+            "title": "الأرضية",
+            "text": "سجادة حمراء في أنحاء الجناح"
+          }
+        ],
+        "note": "AGT عميل لدى داش ماركتنغ. الصور من جناح AGT في معرض ICT في القاهرة."
+      }
+    ],
+    "cta": {
+      "script": "علامتك",
+      "title": "جناحك القادم في المعرض؟",
+      "text": "أرسل مخطط الأرضية وتواريخ المعرض، ونعود إليك بتوجّه للتصميم.",
+      "primary": "ابدأ طلبك",
+      "whatsapp": "راسلنا عبر واتساب",
+      "whatsappHref": "https://wa.me/963983639859?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20EVENTS%20HUB%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%AC%D9%86%D8%A7%D8%AD%20%D9%85%D8%B9%D8%B1%D8%B6%20ICT%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%20%D9%88%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AC%D9%86%D8%A7%D8%AD."
+    },
+    "more": [
+      {
+        "slug": "meraki-derma-jeddah",
+        "title": "SAUDI Beauty - جدة"
+      },
+      {
+        "slug": "texpo-damascus",
+        "title": "معرض TEXPO - دمشق"
+      },
+      {
+        "slug": "iss-exhibition-kuala-lumpur",
+        "title": "معرض ISS - كوالالمبور"
+      },
+      {
+        "slug": "gitex-exhibition-dubai",
+        "title": "معرض GITEX - دبي"
+      },
+      {
+        "slug": "damphad-exhibition-damascus",
+        "title": "معرض DAMPHAD - دمشق"
+      }
+    ],
+    "card": {
+      "image": {
+        "src": "photos/ict-exhibition-cairo/video-wall.jpg",
+        "alt": "جدار فيديو من أربع شاشات بجانب جلسة بيضاء ومكتب استقبال AGT في معرض ICT - القاهرة",
+        "width": 1024,
+        "height": 768
+      },
+      "tag": "منجز",
+      "title": "معرض ICT - القاهرة",
+      "subtitle": "جناح AGT",
+      "blurb": "جناح معرض في القاهرة."
+    }
+  }
+}

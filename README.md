@@ -6,6 +6,10 @@ The site is a **Next.js App Router app** in `web/` that builds to a **static exp
 
 The brand name on this site is **EVENTS HUB by Dash Marketing**. Use that wording everywhere. Do not use "Dash HUB" in visitor-facing copy.
 
+## Editable version (PHP + admin)
+
+`cms/` is a PHP version of the same site with an admin panel at `/admin/`: edit text, pages, projects, images and contact details and see the change live, with history and undo. No build or re-upload for content changes. See [cms/README.md](cms/README.md) and [cms/ADMIN-GUIDE.md](cms/ADMIN-GUIDE.md). The Next app in `web/` remains the fallback.
+
 ## Live URLs
 
 | Language | URL |

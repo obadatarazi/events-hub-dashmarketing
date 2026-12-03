@@ -1,0 +1,296 @@
+{
+  "id": "best-exhibition-stand-companies",
+  "order": 3,
+  "published": true,
+  "nav_title": {
+    "en": "How to choose the best exhibition stand company",
+    "ar": "كيف تختار أفضل شركة لتصميم أجنحة المعارض"
+  },
+  "schema_service": "",
+  "en": {
+    "id": "best-exhibition-stand-companies",
+    "seo": {
+      "title": "How to Choose the Best Exhibition Stand Design Company",
+      "description": "A practical checklist for choosing an exhibition stand design company: portfolio proof, 3D before build, in-house fabrication, AV and show-day support.",
+      "breadcrumbName": "How to choose the best exhibition stand company",
+      "shareImage": "photos/events-hub-proposed-mockup/booth-corner.jpg",
+      "shareAlt": "EVENTS HUB logo over the EVENTS HUB brand exhibition booth concept, black with lime lighting"
+    },
+    "hero": {
+      "eyebrow": "Buyer’s guide",
+      "title": "How to choose the best <span class=\"script\">exhibition stand</span> company",
+      "lede": "The best exhibition stand design company is the one that can show finished stands like yours, give you a 3D design before building, control fabrication and installation, and stay reachable on show days. Use this checklist to compare any company, including us.",
+      "specsLabel": "The short version",
+      "specs": [
+        {
+          "label": "1",
+          "value": "Proof in the portfolio"
+        },
+        {
+          "label": "2",
+          "value": "3D approval before build"
+        },
+        {
+          "label": "3",
+          "value": "Build and AV under one roof"
+        },
+        {
+          "label": "4",
+          "value": "Support on show day"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "type": "cards",
+        "title": "Eight questions to ask every stand design company",
+        "ordered": true,
+        "items": [
+          {
+            "title": "Can they show finished stands, not only renders?",
+            "text": "Ask for photos of built stands at real shows and for the show names. Check that the build matches the design."
+          },
+          {
+            "title": "Do you approve a 3D design before production?",
+            "text": "A walk-around render lets you change the layout, colours and lighting while changes are still cheap."
+          },
+          {
+            "title": "Who builds the stand?",
+            "text": "In-house or tightly managed fabrication means fewer surprises than layers of subcontractors."
+          },
+          {
+            "title": "Is AV and lighting part of the design?",
+            "text": "LED walls, screens, sound and backlit branding should be designed with the stand, not added on site."
+          },
+          {
+            "title": "Do they know your venue and its rules?",
+            "text": "Stand height, structure and electrical limits differ by hall. Experience at your show matters."
+          },
+          {
+            "title": "Can they work internationally?",
+            "text": "If you exhibit in several countries, one team with logistics and local partners saves time."
+          },
+          {
+            "title": "Is there one accountable contact?",
+            "text": "One project lead from brief to dismantle avoids lost messages between design, build and install."
+          },
+          {
+            "title": "What happens on show day?",
+            "text": "Ask who is on call, who fixes a failed screen, and whether content and coverage are included."
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "title": "How EVENTS HUB answers each point",
+        "items": [
+          {
+            "title": "Finished stands",
+            "text": "Fourteen project pages, including HiTech, SYRPETRO, TEXPO and DAMPHAD in Damascus, GITEX in Dubai and ISS in Johannesburg and Kuala Lumpur."
+          },
+          {
+            "title": "3D first",
+            "text": "Every stand starts as a 3D design you can walk around, before production begins."
+          },
+          {
+            "title": "Build, AV and promotion together",
+            "text": "Design, fabrication, LED and AV, branding, hospitality and coverage under one contract."
+          },
+          {
+            "title": "International reach",
+            "text": "Offices in Damascus, Atlanta and New Cairo, and stands produced across the Gulf, Egypt, Africa and Asia."
+          },
+          {
+            "title": "One project lead",
+            "text": "Six stages, from brief to dismantle, with one person you always know how to reach."
+          }
+        ]
+      },
+      {
+        "type": "projects",
+        "title": "Judge by the work",
+        "intro": "Open any project to see the stand, the details and the show.",
+        "slugs": [
+          "hitech-damascus",
+          "gitex-exhibition-dubai",
+          "world-defense-show-riyadh",
+          "iss-exhibition-johannesburg"
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "Choosing a stand company: quick answers",
+        "items": [
+          {
+            "q": "What makes a good exhibition stand design company?",
+            "a": "A strong portfolio of built stands, a 3D design approved before production, control over fabrication and installation, AV and lighting designed with the stand, and support on show days."
+          },
+          {
+            "q": "Why ask for a 3D design before building?",
+            "a": "A 3D walk-around lets you review layout, branding and lighting while changes are still easy, so the finished stand matches what you approved."
+          },
+          {
+            "q": "Should design and build be one company?",
+            "a": "Often yes. One team means one timeline and one point of responsibility, which reduces gaps between what was designed and what is built."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "services",
+      "syrian-international-stands",
+      "faq"
+    ],
+    "cta": {
+      "script": "your brand",
+      "title": "Compare us with your shortlist",
+      "text": "Send your brief and we will answer each point in the checklist for your show.",
+      "primary": "Request a quote",
+      "whatsapp": "Chat on WhatsApp",
+      "whatsappText": "Hi EVENTS HUB, I'd like to compare a quote for my exhibition stand."
+    }
+  },
+  "ar": {
+    "id": "best-exhibition-stand-companies",
+    "seo": {
+      "title": "كيف تختار أفضل شركة تصميم أجنحة معارض | دليل العارض",
+      "description": "قائمة عملية لاختيار شركة تصميم أجنحة المعارض: إثبات في الأعمال، تصوّر ثلاثي الأبعاد قبل التنفيذ، تصنيع، صوتيات ومرئيات، لوجستيات ودعم، وكيف تقيس EVENTS HUB نفسها عليها.",
+      "breadcrumbName": "كيف تختار أفضل شركة لتصميم أجنحة المعارض",
+      "shareImage": "photos/events-hub-proposed-mockup/booth-corner.jpg",
+      "shareAlt": "شعار EVENTS HUB فوق تصوّر جناح هوية EVENTS HUB بالأسود والإضاءة الليمونية"
+    },
+    "hero": {
+      "eyebrow": "دليل العارض",
+      "title": "كيف تختار أفضل شركة <span class=\"script\">لتصميم أجنحة المعارض</span>",
+      "lede": "أفضل شركة تصميم أجنحة معارض هي التي تستطيع أن تُريك أجنحة منفّذة تشبه جناحك، وتقدّم لك تصوّراً ثلاثي الأبعاد قبل البناء، وتتحكم في التصنيع والتركيب، وتبقى متاحة في أيام المعرض. استخدم هذه القائمة للمقارنة بين أي شركات، ومنها نحن.",
+      "specsLabel": "باختصار",
+      "specs": [
+        {
+          "label": "1",
+          "value": "إثبات في الأعمال"
+        },
+        {
+          "label": "2",
+          "value": "اعتماد ثلاثي الأبعاد قبل التنفيذ"
+        },
+        {
+          "label": "3",
+          "value": "التنفيذ والصوتيات والمرئيات في مكان واحد"
+        },
+        {
+          "label": "4",
+          "value": "دعم يوم المعرض"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "type": "cards",
+        "title": "ثمانية أسئلة اسألها لكل شركة تصميم أجنحة",
+        "ordered": true,
+        "items": [
+          {
+            "title": "هل تعرض أجنحة منفّذة لا صوراً مصمّمة فقط؟",
+            "text": "اطلب صور أجنحة منفّذة في معارض حقيقية مع أسماء المعارض، وتحقق من أن التنفيذ يطابق التصميم."
+          },
+          {
+            "title": "هل يُعتمد تصميم ثلاثي الأبعاد قبل الإنتاج؟",
+            "text": "تتيح لك الجولة حول الجناح تعديل المخطط والألوان والإضاءة والتعديل ما زال رخيصاً."
+          },
+          {
+            "title": "من ينفّذ الجناح؟",
+            "text": "التصنيع داخل الشركة أو بإدارة محكمة يعني مفاجآت أقل من سلسلة مقاولين من الباطن."
+          },
+          {
+            "title": "هل الصوتيات والمرئيات والإضاءة جزء من التصميم؟",
+            "text": "ينبغي تصميم جدران LED والشاشات والصوتيات والهوية المضاءة مع الجناح لا إضافتها في الموقع."
+          },
+          {
+            "title": "هل تعرف القاعة وقواعدها؟",
+            "text": "تختلف حدود الارتفاع والإنشاء والكهرباء من قاعة لأخرى، والخبرة في معرضك مهمة."
+          },
+          {
+            "title": "هل تعمل دولياً؟",
+            "text": "إذا كنت تشارك في عدة دول، يوفّر فريق واحد مع لوجستيات وشركاء محليين وقتاً كبيراً."
+          },
+          {
+            "title": "هل توجد جهة اتصال واحدة مسؤولة؟",
+            "text": "مسؤول مشروع واحد من الموجز إلى التفكيك يمنع ضياع الرسائل بين التصميم والتنفيذ والتركيب."
+          },
+          {
+            "title": "ماذا يحدث يوم المعرض؟",
+            "text": "اسأل من هو المتاح عند الطلب، ومن يعالج شاشة تعطّلت، وهل المحتوى والتغطية مشمولان."
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "title": "كيف تجيب EVENTS HUB عن كل نقطة",
+        "items": [
+          {
+            "title": "أجنحة منفّذة",
+            "text": "أربع عشرة صفحة مشروع، منها HiTech وSYRPETRO وTEXPO وDAMPHAD في دمشق، وGITEX في دبي، وISS في جوهانسبرغ وكوالالمبور."
+          },
+          {
+            "title": "ثلاثي الأبعاد أولاً",
+            "text": "كل جناح يبدأ تصميماً ثلاثي الأبعاد تستطيع الدوران حوله قبل بدء الإنتاج."
+          },
+          {
+            "title": "التنفيذ والصوتيات والمرئيات والترويج معاً",
+            "text": "التصميم والتصنيع وشاشات LED والهوية والضيافة والتغطية بعقد واحد."
+          },
+          {
+            "title": "حضور دولي",
+            "text": "مكاتب في دمشق وأتلانتا والقاهرة الجديدة، وأجنحة نُفّذت في الخليج ومصر وأفريقيا وآسيا."
+          },
+          {
+            "title": "مسؤول مشروع واحد",
+            "text": "ست مراحل من الموجز إلى التفكيك، وشخص واحد تعرف دائماً كيف تصل إليه."
+          }
+        ]
+      },
+      {
+        "type": "projects",
+        "title": "احكم من خلال الأعمال",
+        "intro": "افتح أي مشروع لترى الجناح والتفاصيل والمعرض.",
+        "slugs": [
+          "hitech-damascus",
+          "gitex-exhibition-dubai",
+          "world-defense-show-riyadh",
+          "iss-exhibition-johannesburg"
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "اختيار شركة أجنحة: إجابات سريعة",
+        "items": [
+          {
+            "q": "ما الذي يجعل شركة تصميم أجنحة المعارض جيدة؟",
+            "a": "أعمال قوية من أجنحة منفّذة، وتصوّر ثلاثي الأبعاد يُعتمد قبل الإنتاج، وتحكم في التصنيع والتركيب، وصوتيات ومرئيات وإضاءة مصمّمة مع الجناح، ودعم في أيام المعرض."
+          },
+          {
+            "q": "لماذا أطلب تصميماً ثلاثي الأبعاد قبل التنفيذ؟",
+            "a": "لأن الجولة ثلاثية الأبعاد تتيح لك مراجعة المخطط والهوية والإضاءة والتعديل ما زال سهلاً، فيطابق الجناح النهائي ما اعتمدته."
+          },
+          {
+            "q": "هل ينبغي أن تتولّى شركة واحدة التصميم والتنفيذ؟",
+            "a": "غالباً نعم. فريق واحد يعني جدولاً زمنياً واحداً ومسؤولية واحدة، ما يقلّل الفجوة بين ما صُمّم وما نُفّذ."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "services",
+      "syrian-international-stands",
+      "faq"
+    ],
+    "cta": {
+      "script": "علامتك",
+      "title": "قارنّا مع قائمتك المختصرة",
+      "text": "أرسل موجزك ونجيب عن كل نقطة في القائمة بما يخص معرضك.",
+      "primary": "اطلب عرض سعر",
+      "whatsapp": "تواصل عبر واتساب",
+      "whatsappText": "مرحباً EVENTS HUB، أريد مقارنة عرض سعر لجناح معرضي."
+    }
+  }
+}

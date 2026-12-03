@@ -17,6 +17,7 @@ const H = 630;
 const logoSrc = join(assets, "dash-hub-logo.png");
 const logo = await sharp(logoSrc).trim().png().toBuffer(); // 1768x444, white + lime on transparent
 const logoMeta = await sharp(logo).metadata();
+await sharp(logo).toFile(join(out, "logo-trim.png")); // trimmed logo, used by the PHP share-card generator (cms/)
 
 const resizedLogo = (width) => sharp(logo).resize({ width }).png().toBuffer();
 

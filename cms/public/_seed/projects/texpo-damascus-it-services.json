@@ -1,0 +1,305 @@
+{
+  "slug": "texpo-damascus-it-services",
+  "order": 8,
+  "published": true,
+  "status": "accomplished",
+  "en": {
+    "slug": "texpo-damascus-it-services",
+    "lang": "en",
+    "seo": {
+      "title": "TEXPO Damascus | National Authority for IT Services | EVENTS HUB",
+      "description": "National Authority for IT Services stand by Dash Marketing at TEXPO Exhibition - Damascus: blue and white reception, LED screens, a hanging sign and the Syrian flag beside the booth.",
+      "image": {
+        "src": "photos/texpo-damascus-it-services/national-authority-it-services-stand.jpg",
+        "alt": "National Authority for IT Services booth by Dash Marketing at TEXPO Exhibition - Damascus: blue and white reception, LED screens, hanging sign and the Syrian flag",
+        "width": 1024,
+        "height": 576
+      },
+      "breadcrumbName": "TEXPO Exhibition - Damascus"
+    },
+    "crumbs": {
+      "label": "Breadcrumb",
+      "home": "EVENTS HUB",
+      "projects": "Projects",
+      "current": "TEXPO Exhibition - Damascus"
+    },
+    "hero": {
+      "eyebrow": "Accomplished · Exhibition stand",
+      "title": "TEXPO Exhibition - Damascus",
+      "lede": "National Authority for IT Services stand by Dash Marketing at TEXPO Exhibition - Damascus.",
+      "specsLabel": "Accomplished",
+      "specs": [
+        {
+          "label": "Status",
+          "value": "Accomplished"
+        },
+        {
+          "label": "Event",
+          "value": "TEXPO"
+        },
+        {
+          "label": "City",
+          "value": "Damascus"
+        },
+        {
+          "label": "Produced by",
+          "value": "Dash Marketing"
+        }
+      ]
+    },
+    "galleryLabel": "TEXPO Exhibition - Damascus photos",
+    "gallery": [
+      {
+        "src": "photos/texpo-damascus-it-services/national-authority-it-services-stand.jpg",
+        "alt": "National Authority for IT Services booth by Dash Marketing at TEXPO Exhibition - Damascus: blue and white reception, LED screens, hanging sign and the Syrian flag",
+        "width": 1024,
+        "height": 576,
+        "layout": [
+          "full"
+        ],
+        "tag": "01 · Full stand",
+        "title": "TEXPO Exhibition - Damascus",
+        "kind": "National Authority for IT Services"
+      },
+      {
+        "src": "photos/texpo-damascus-it-services/event-brand.png",
+        "alt": "TEXPO Exhibition event brand graphic",
+        "width": 1620,
+        "height": 1215,
+        "layout": [
+          "full"
+        ],
+        "tag": "02 · Event brand",
+        "title": "TEXPO Exhibition",
+        "kind": "Brand sheet"
+      },
+      {
+        "src": "photos/texpo-damascus-it-services/mannai-information-technology-stand-design.jpg",
+        "alt": "Mannai Information Technology exhibition stand design sheet: 8.00 m by 6.00 m, 3.00 m high, with front elevation, floor plan, side elevation, furniture schedule and a white, blue and grey materials key",
+        "width": 1024,
+        "height": 682,
+        "layout": [
+          "full"
+        ],
+        "tag": "03 · Plan",
+        "title": "Mannai Information Technology · 8.00 m × 6.00 m",
+        "kind": "Design drawing"
+      },
+      {
+        "src": "photos/texpo-damascus-it-services/national-authority-it-services-front.jpg",
+        "alt": "Front view of the National Authority for IT Services stand at TEXPO Exhibition - Damascus across a purple carpet, with the lit reception counter and hanging sign",
+        "width": 576,
+        "height": 1024,
+        "layout": [
+          "third",
+          "tall"
+        ],
+        "tag": "04 · Front",
+        "title": "Stand from the aisle",
+        "kind": "TEXPO · Damascus"
+      },
+      {
+        "src": "photos/texpo-damascus-it-services/show-floor-lounge.jpg",
+        "alt": "A man in a navy suit seated in a white armchair at a lounge on the TEXPO show floor, with a table flag and an IT education banner behind him",
+        "width": 768,
+        "height": 1024,
+        "layout": [
+          "third",
+          "tall"
+        ],
+        "tag": "05 · Show floor",
+        "title": "Lounge on the floor",
+        "kind": "Photo"
+      }
+    ],
+    "sections": [
+      {
+        "type": "note",
+        "html": "The stand photos are the National Authority for IT Services booth at TEXPO Exhibition - Damascus, with the Syrian flag beside the reception. The lounge photo is from the show floor. The last image is a Mannai Information Technology stand design, 8.00 m × 6.00 m and 3.00 m high: a reception counter, a sofa, armchairs, a coffee table, a round meeting table with four chairs, a digital kiosk and planters, in white, blue and grey carpet. It is a design drawing."
+      }
+    ],
+    "cta": {
+      "script": "your brand",
+      "title": "Next stand on the floor?",
+      "text": "Send the floor plan and show dates. We reply with a concept direction.",
+      "primary": "Start a brief",
+      "whatsapp": "Message us on WhatsApp",
+      "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20TEXPO%20Exhibition%20-%20Damascus%20National%20Authority%20for%20IT%20Services%20stand%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
+    },
+    "more": [
+      {
+        "slug": "texpo-damascus",
+        "title": "TEXPO Exhibition - Damascus · AGT"
+      },
+      {
+        "slug": "hitech-damascus",
+        "title": "HiTech Exhibition - Damascus"
+      },
+      {
+        "slug": "ict-exhibition-cairo",
+        "title": "ICT Exhibition - Cairo"
+      }
+    ],
+    "card": {
+      "image": {
+        "src": "photos/texpo-damascus-it-services/national-authority-it-services-stand.jpg",
+        "alt": "National Authority for IT Services booth by Dash Marketing at TEXPO Exhibition - Damascus: blue and white reception, LED screens, hanging sign and the Syrian flag",
+        "width": 1024,
+        "height": 576
+      },
+      "tag": "Accomplished",
+      "title": "TEXPO Exhibition - Damascus",
+      "subtitle": "National Authority for IT Services"
+    }
+  },
+  "ar": {
+    "slug": "texpo-damascus-it-services",
+    "lang": "ar",
+    "seo": {
+      "title": "معرض TEXPO - دمشق | الهيئة الوطنية لخدمات تقانة المعلومات | EVENTS HUB",
+      "description": "جناح الهيئة الوطنية لخدمات تقانة المعلومات من داش ماركتنغ في معرض TEXPO - دمشق: استقبال أبيض وأزرق وشاشات LED ولافتة معلّقة والعلم السوري بجانب الجناح.",
+      "image": {
+        "src": "photos/texpo-damascus-it-services/national-authority-it-services-stand.jpg",
+        "alt": "جناح الهيئة الوطنية لخدمات تقانة المعلومات من داش ماركتنغ في معرض TEXPO - دمشق: استقبال أبيض وأزرق وشاشات LED ولافتة معلّقة والعلم السوري",
+        "width": 1024,
+        "height": 576
+      },
+      "breadcrumbName": "معرض TEXPO - دمشق"
+    },
+    "crumbs": {
+      "label": "مسار التنقل",
+      "home": "EVENTS HUB",
+      "projects": "أعمالنا",
+      "current": "معرض <bdi dir=\"ltr\">TEXPO</bdi> - دمشق"
+    },
+    "hero": {
+      "eyebrow": "منجز · جناح معرض",
+      "title": "معرض <bdi dir=\"ltr\">TEXPO</bdi> - دمشق",
+      "lede": "جناح الهيئة الوطنية لخدمات تقانة المعلومات من داش ماركتنغ في معرض <bdi dir=\"ltr\">TEXPO</bdi> - دمشق.",
+      "specsLabel": "منجز",
+      "specs": [
+        {
+          "label": "الحالة",
+          "value": "منجز"
+        },
+        {
+          "label": "المعرض",
+          "value": "TEXPO",
+          "dir": "ltr"
+        },
+        {
+          "label": "المدينة",
+          "value": "دمشق"
+        },
+        {
+          "label": "التنفيذ",
+          "value": "داش ماركتنغ"
+        }
+      ]
+    },
+    "galleryLabel": "صور معرض TEXPO في دمشق",
+    "gallery": [
+      {
+        "src": "photos/texpo-damascus-it-services/national-authority-it-services-stand.jpg",
+        "alt": "جناح الهيئة الوطنية لخدمات تقانة المعلومات من داش ماركتنغ في معرض TEXPO - دمشق: استقبال أبيض وأزرق وشاشات LED ولافتة معلّقة والعلم السوري",
+        "width": 1024,
+        "height": 576,
+        "layout": [
+          "full"
+        ],
+        "tag": "01 · الجناح كاملاً",
+        "title": "معرض TEXPO - دمشق",
+        "kind": "الهيئة الوطنية لخدمات تقانة المعلومات"
+      },
+      {
+        "src": "photos/texpo-damascus-it-services/event-brand.png",
+        "alt": "هوية معرض TEXPO",
+        "width": 1620,
+        "height": 1215,
+        "layout": [
+          "full"
+        ],
+        "tag": "02 · هوية المعرض",
+        "title": "معرض TEXPO",
+        "kind": "لوحة هوية"
+      },
+      {
+        "src": "photos/texpo-damascus-it-services/mannai-information-technology-stand-design.jpg",
+        "alt": "لوحة تصميم جناح المناعي لتقنية المعلومات: 8.00 م في 6.00 م وارتفاع 3.00 م، مع الواجهة الأمامية ومخطط الأرضية والواجهة الجانبية وجدول الأثاث ودليل مواد أبيض وأزرق ورمادي",
+        "width": 1024,
+        "height": 682,
+        "layout": [
+          "full"
+        ],
+        "tag": "03 · مخطط",
+        "title": "المناعي لتقنية المعلومات · 8.00 م × 6.00 م",
+        "kind": "رسم تصميمي"
+      },
+      {
+        "src": "photos/texpo-damascus-it-services/national-authority-it-services-front.jpg",
+        "alt": "واجهة جناح الهيئة الوطنية لخدمات تقانة المعلومات في معرض TEXPO - دمشق من الممر عبر سجادة بنفسجية، مع كونتر مضاء ولافتة معلّقة",
+        "width": 576,
+        "height": 1024,
+        "layout": [
+          "third",
+          "tall"
+        ],
+        "tag": "04 · الواجهة",
+        "title": "الجناح من الممر",
+        "kind": "معرض TEXPO · دمشق"
+      },
+      {
+        "src": "photos/texpo-damascus-it-services/show-floor-lounge.jpg",
+        "alt": "رجل ببدلة كحلية جالس على كرسي أبيض في جلسة على أرضية معرض TEXPO، مع علم طاولة ولافتة تعليم تقني في الخلف",
+        "width": 768,
+        "height": 1024,
+        "layout": [
+          "third",
+          "tall"
+        ],
+        "tag": "05 · أرضية المعرض",
+        "title": "جلسة في القاعة",
+        "kind": "صورة"
+      }
+    ],
+    "sections": [
+      {
+        "type": "note",
+        "html": "صور الجناح هي جناح الهيئة الوطنية لخدمات تقانة المعلومات في معرض TEXPO - دمشق، والعلم السوري بجانب الاستقبال. صورة الجلسة من أرضية المعرض. الصورة الأخيرة تصميم جناح المناعي لتقنية المعلومات، 8.00 م × 6.00 م وارتفاع 3.00 م: كونتر استقبال وأريكة وكراسي وطاولة قهوة وطاولة اجتماعات دائرية بأربعة كراسي وكشك رقمي وأحواض نبات، بالأبيض والأزرق وسجادة رمادية. وهي رسم تصميمي."
+      }
+    ],
+    "cta": {
+      "script": "علامتك",
+      "title": "جناحك القادم في المعرض؟",
+      "text": "أرسل مخطط الأرضية وتواريخ المعرض، ونعود إليك بتوجّه للتصميم.",
+      "primary": "ابدأ طلبك",
+      "whatsapp": "راسلنا عبر واتساب",
+      "whatsappHref": "https://wa.me/963983639859?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20EVENTS%20HUB%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%AC%D9%86%D8%A7%D8%AD%20%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9%20%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%AA%D9%82%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA%20%D9%81%D9%8A%20%D9%85%D8%B9%D8%B1%D8%B6%20TEXPO%20%D9%81%D9%8A%20%D8%AF%D9%85%D8%B4%D9%82%20%D9%88%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AC%D9%86%D8%A7%D8%AD."
+    },
+    "more": [
+      {
+        "slug": "texpo-damascus",
+        "title": "معرض <bdi dir=\"ltr\">TEXPO</bdi> - دمشق · <bdi dir=\"ltr\">AGT</bdi>"
+      },
+      {
+        "slug": "hitech-damascus",
+        "title": "معرض <bdi dir=\"ltr\">HiTech</bdi> - دمشق"
+      },
+      {
+        "slug": "ict-exhibition-cairo",
+        "title": "معرض ICT - القاهرة"
+      }
+    ],
+    "card": {
+      "image": {
+        "src": "photos/texpo-damascus-it-services/national-authority-it-services-stand.jpg",
+        "alt": "جناح الهيئة الوطنية لخدمات تقانة المعلومات من داش ماركتنغ في معرض TEXPO - دمشق: استقبال أبيض وأزرق وشاشات LED ولافتة معلّقة والعلم السوري",
+        "width": 1024,
+        "height": 576
+      },
+      "tag": "منجز",
+      "title": "معرض TEXPO - دمشق",
+      "subtitle": "الهيئة الوطنية لخدمات تقانة المعلومات"
+    }
+  }
+}

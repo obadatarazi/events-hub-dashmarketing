@@ -1,0 +1,328 @@
+{
+  "id": "services",
+  "order": 4,
+  "published": true,
+  "nav_title": {
+    "en": "Exhibition stand design and build services",
+    "ar": "خدمات تصميم وتنفيذ أجنحة المعارض"
+  },
+  "schema_service": "all",
+  "en": {
+    "id": "services",
+    "seo": {
+      "title": "Exhibition Stand Design & Build Services | EVENTS HUB",
+      "description": "Exhibition stand design, 3D visualization, fabrication, LED & AV, branding, hospitality, event reels and international events from EVENTS HUB.",
+      "breadcrumbName": "Exhibition stand design and build services",
+      "shareImage": "photos/events-hub-proposed-mockup/conference-room.jpg",
+      "shareAlt": "EVENTS HUB logo over the EVENTS HUB brand conference room concept"
+    },
+    "hero": {
+      "eyebrow": "Services",
+      "title": "Exhibition stand design <span class=\"script\">and build</span> services",
+      "lede": "EVENTS HUB by Dash Marketing offers exhibition stand design, 3D visualization, fabrication and build, LED and AV, branding, event marketing, international events, private events, hospitality and hostesses, and event reels, all from one team and one contract.",
+      "specsLabel": "At a glance",
+      "specs": [
+        {
+          "label": "Core",
+          "value": "Stand design, 3D, fabrication"
+        },
+        {
+          "label": "Extras",
+          "value": "LED &amp; AV, branding, hospitality"
+        },
+        {
+          "label": "Reach",
+          "value": "Syria and international shows"
+        },
+        {
+          "label": "Contract",
+          "value": "One brief, one team"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "type": "cards",
+        "title": "Everything the show floor needs",
+        "items": [
+          {
+            "title": "Exhibition stand design",
+            "text": "Concepts built around your goals, footfall and the hall’s sightlines."
+          },
+          {
+            "title": "3D visualization",
+            "text": "Photoreal renders and walk-arounds before a single panel is cut."
+          },
+          {
+            "title": "Fabrication and build",
+            "text": "Joinery, CNC, finishing and on-site install by our crew."
+          },
+          {
+            "title": "LED and AV",
+            "text": "LED walls, screens, sound and lighting design, plus the content loop."
+          },
+          {
+            "title": "Branding and graphics",
+            "text": "Backlit logos, large-format print and wayfinding that stays on-brand."
+          },
+          {
+            "title": "Event marketing and promotion",
+            "text": "Pre-show campaigns, social, invitations and on-site content capture."
+          },
+          {
+            "title": "International events",
+            "text": "Shows and summits abroad: logistics, local partners, freight and crew."
+          },
+          {
+            "title": "Custom and private events",
+            "text": "Launches, galas and private gatherings designed end to end."
+          },
+          {
+            "title": "Hospitality and hostesses",
+            "text": "Hospitality service, hostesses, ushers and reception staff who welcome and guide your guests."
+          },
+          {
+            "title": "Event reels and coverage",
+            "text": "Reels shooting, photo and video coverage, edited for your social media."
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "title": "Stand types and sizes we design",
+        "intro": "Our booth builder previews common formats in 3D before the brief reaches the team.",
+        "items": [
+          {
+            "title": "Inline / row stand",
+            "text": "One open side facing the aisle. Compact and efficient."
+          },
+          {
+            "title": "Corner stand",
+            "text": "Two open sides, for example 3 × 3 m or 6 × 3 m."
+          },
+          {
+            "title": "Semi-island stand",
+            "text": "Three open sides, more visibility and traffic flow."
+          },
+          {
+            "title": "Island stand",
+            "text": "Open on all four sides, such as 6 × 6 m or a 10 × 7 m island."
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "title": "From brief to dismantle",
+        "ordered": true,
+        "items": [
+          {
+            "title": "Brief",
+            "text": "Goals, floor plan, venue rules, budget and dates."
+          },
+          {
+            "title": "3D concept",
+            "text": "Renders and a walk-around you can comment on."
+          },
+          {
+            "title": "Production",
+            "text": "Shop drawings, fabrication, print and AV preparation."
+          },
+          {
+            "title": "Install",
+            "text": "Our crew builds, lights and tests on site."
+          },
+          {
+            "title": "Show day",
+            "text": "On-call support, content and live coverage."
+          },
+          {
+            "title": "Dismantle",
+            "text": "Clean teardown, storage or reuse of key pieces."
+          }
+        ]
+      },
+      {
+        "type": "projects",
+        "title": "See the services in finished stands",
+        "slugs": [
+          "hitech-damascus",
+          "syrpetro-damascus",
+          "gitex-exhibition-dubai",
+          "ict-exhibition-cairo"
+        ]
+      }
+    ],
+    "related": [
+      "exhibition-stand-design-syria",
+      "best-exhibition-stand-companies",
+      "faq"
+    ],
+    "cta": {
+      "script": "your brand",
+      "title": "Need a stand, AV or both?",
+      "text": "One brief covers design, build, AV and promotion.",
+      "primary": "Request a quote",
+      "whatsapp": "Chat on WhatsApp",
+      "whatsappText": "Hi EVENTS HUB, I'd like a quote for stand design and build services."
+    }
+  },
+  "ar": {
+    "id": "services",
+    "seo": {
+      "title": "خدمات تصميم وتنفيذ أجنحة المعارض | EVENTS HUB",
+      "description": "تصميم أجنحة المعارض، التصوّر ثلاثي الأبعاد، التصنيع، شاشات LED والصوتيات، الهوية، الضيافة، ريلز الفعاليات والفعاليات الدولية: كل خدمات EVENTS HUB من داش ماركتنغ.",
+      "breadcrumbName": "خدمات تصميم وتنفيذ أجنحة المعارض",
+      "shareImage": "photos/events-hub-proposed-mockup/conference-room.jpg",
+      "shareAlt": "شعار EVENTS HUB فوق تصوّر قاعة اجتماعات بهوية EVENTS HUB"
+    },
+    "hero": {
+      "eyebrow": "الخدمات",
+      "title": "خدمات تصميم <span class=\"script\">وتنفيذ</span> أجنحة المعارض",
+      "lede": "تقدّم EVENTS HUB من داش ماركتنغ تصميم أجنحة المعارض، والتصوّر ثلاثي الأبعاد، والتصنيع والتنفيذ، وشاشات LED والصوتيات، والهوية، وتسويق الفعاليات، والفعاليات الدولية والخاصة، والضيافة والمضيفات، وريلز الفعاليات، من فريق واحد وبعقد واحد.",
+      "specsLabel": "نظرة سريعة",
+      "specs": [
+        {
+          "label": "الأساس",
+          "value": "تصميم الجناح، ثلاثي الأبعاد، التصنيع"
+        },
+        {
+          "label": "الإضافات",
+          "value": "LED وصوتيات، هوية، ضيافة"
+        },
+        {
+          "label": "النطاق",
+          "value": "معارض سورية ودولية"
+        },
+        {
+          "label": "العقد",
+          "value": "موجز واحد، فريق واحد"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "type": "cards",
+        "title": "كل ما تحتاجه أرض المعرض",
+        "items": [
+          {
+            "title": "تصميم أجنحة المعارض",
+            "text": "أفكار مبنية على أهدافك وحركة الزوار وخطوط الرؤية داخل القاعة."
+          },
+          {
+            "title": "التصوّر ثلاثي الأبعاد",
+            "text": "صور واقعية وجولات حول الجناح قبل قصّ أي لوح."
+          },
+          {
+            "title": "التصنيع والتنفيذ",
+            "text": "نجارة وCNC وتشطيب وتركيب في الموقع على يد فريقنا."
+          },
+          {
+            "title": "شاشات LED والصوتيات",
+            "text": "جدران LED وشاشات وصوتيات وتصميم إضاءة، مع المحتوى المعروض."
+          },
+          {
+            "title": "الهوية والرسومات",
+            "text": "شعارات مضاءة وطباعة كبيرة وإرشادات تحافظ على هوية العلامة."
+          },
+          {
+            "title": "تسويق الفعاليات والترويج",
+            "text": "حملات قبل المعرض ووسائل التواصل والدعوات وتصوير المحتوى في الموقع."
+          },
+          {
+            "title": "الفعاليات الدولية",
+            "text": "معارض وقمم في الخارج: لوجستيات وشركاء محليون وشحن وفريق."
+          },
+          {
+            "title": "الفعاليات الخاصة والمخصّصة",
+            "text": "إطلاقات وحفلات ولقاءات خاصة تُصمَّم من الألف إلى الياء."
+          },
+          {
+            "title": "الضيافة والمضيفات",
+            "text": "خدمة ضيافة ومضيفات ومنظّمو استقبال يرحّبون بضيوفك ويرشدونهم."
+          },
+          {
+            "title": "ريلز الفعاليات والتغطية",
+            "text": "تصوير ريلز وتغطية بالصور والفيديو، مونتاج مناسب لوسائل التواصل."
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "title": "أنواع الأجنحة ومساحاتها التي نصمّمها",
+        "intro": "تعرض أداة بناء الجناح لدينا الأشكال الشائعة بالثلاثي الأبعاد قبل أن يصل الموجز إلى الفريق.",
+        "items": [
+          {
+            "title": "جناح صفّي",
+            "text": "جهة واحدة مفتوحة على الممر. مدمج وعملي."
+          },
+          {
+            "title": "جناح زاوية",
+            "text": "جهتان مفتوحتان، مثل 3 × 3 م أو 6 × 3 م."
+          },
+          {
+            "title": "جناح شبه جزيرة",
+            "text": "ثلاث جهات مفتوحة، ظهور أكبر وانسياب أفضل للزوار."
+          },
+          {
+            "title": "جناح جزيرة",
+            "text": "مفتوح من الجهات الأربع، مثل 6 × 6 م أو جزيرة 10 × 7 م."
+          }
+        ]
+      },
+      {
+        "type": "cards",
+        "title": "من الموجز إلى التفكيك",
+        "ordered": true,
+        "items": [
+          {
+            "title": "الموجز",
+            "text": "الأهداف ومخطط الأرضية وقواعد القاعة والميزانية والتواريخ."
+          },
+          {
+            "title": "التصوّر ثلاثي الأبعاد",
+            "text": "صور وجولة حول الجناح تستطيع التعليق عليها."
+          },
+          {
+            "title": "الإنتاج",
+            "text": "رسومات التنفيذ والتصنيع والطباعة وتجهيز الصوتيات والمرئيات."
+          },
+          {
+            "title": "التركيب",
+            "text": "يبني فريقنا الجناح ويضيئه ويختبره في الموقع."
+          },
+          {
+            "title": "يوم المعرض",
+            "text": "دعم عند الطلب ومحتوى وتغطية مباشرة."
+          },
+          {
+            "title": "التفكيك",
+            "text": "تفكيك منظّم وتخزين أو إعادة استخدام للقطع الأساسية."
+          }
+        ]
+      },
+      {
+        "type": "projects",
+        "title": "شاهد الخدمات في أجنحة منفّذة",
+        "slugs": [
+          "hitech-damascus",
+          "syrpetro-damascus",
+          "gitex-exhibition-dubai",
+          "ict-exhibition-cairo"
+        ]
+      }
+    ],
+    "related": [
+      "exhibition-stand-design-syria",
+      "best-exhibition-stand-companies",
+      "faq"
+    ],
+    "cta": {
+      "script": "علامتك",
+      "title": "تحتاج جناحاً أو صوتيات ومرئيات أو الاثنين؟",
+      "text": "موجز واحد يغطي التصميم والتنفيذ والصوتيات والمرئيات والترويج.",
+      "primary": "اطلب عرض سعر",
+      "whatsapp": "تواصل عبر واتساب",
+      "whatsappText": "مرحباً EVENTS HUB، أريد عرض سعر لخدمات تصميم وتنفيذ جناح."
+    }
+  }
+}

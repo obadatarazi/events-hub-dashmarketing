@@ -1,0 +1,398 @@
+{
+  "slug": "events-hub-proposed-mockup",
+  "order": 1,
+  "published": true,
+  "status": "proposed",
+  "en": {
+    "slug": "events-hub-proposed-mockup",
+    "lang": "en",
+    "seo": {
+      "title": "EVENTS HUB - Proposed Design | Brand kit | EVENTS HUB",
+      "description": "Proposed EVENTS HUB brand mockup by Dash Marketing: exhibition booth concept, business card phone stand, brochure, tech accessories, conference room, staff uniform and promo merchandise.",
+      "image": {
+        "src": "photos/events-hub-proposed-mockup/booth-corner.jpg",
+        "alt": "Proposed EVENTS HUB corner booth: black structure with lime LED edges, reception desk, lounge seating, glass meeting room and two LED screens",
+        "width": 1024,
+        "height": 571
+      },
+      "breadcrumbName": "EVENTS HUB - Proposed Design"
+    },
+    "crumbs": {
+      "label": "Breadcrumb",
+      "home": "EVENTS HUB",
+      "projects": "Projects",
+      "current": "EVENTS HUB - Proposed Design"
+    },
+    "hero": {
+      "eyebrow": "Proposed · Brand kit",
+      "title": "EVENTS HUB - Proposed Design",
+      "lede": "Brand and booth concept for EVENTS HUB by Dash Marketing: stand, print, tech kit, staff kit and promo items.",
+      "specsLabel": "Proposed",
+      "specs": [
+        {
+          "label": "Status",
+          "value": "Proposed"
+        },
+        {
+          "label": "Type",
+          "value": "Brand kit"
+        },
+        {
+          "label": "Studio",
+          "value": "Dash Marketing"
+        }
+      ]
+    },
+    "galleryLabel": "EVENTS HUB proposed brand mockup images",
+    "gallery": [
+      {
+        "src": "photos/events-hub-proposed-mockup/booth-corner.jpg",
+        "alt": "Proposed EVENTS HUB corner booth: black structure with lime LED edges, reception desk with two screens, lounge seating, glass meeting room and two LED screens showing a crowd",
+        "width": 1024,
+        "height": 571,
+        "layout": [
+          "full"
+        ],
+        "tag": "01 · Booth",
+        "title": "Corner stand concept",
+        "kind": "3D render"
+      },
+      {
+        "src": "photos/events-hub-proposed-mockup/business-card-phone-stand.jpg",
+        "alt": "EVENTS HUB foldable business card mockup: flat card with contact details and QR code, and the same card folded as a phone stand holding a black smartphone",
+        "width": 1024,
+        "height": 571,
+        "layout": [
+          "half"
+        ],
+        "tag": "02 · Card",
+        "title": "Business card phone stand",
+        "kind": "Brand mockup"
+      },
+      {
+        "src": "photos/events-hub-proposed-mockup/brochure-portfolio.jpg",
+        "alt": "EVENTS HUB tri-fold brochure and open portfolio book showing booth renders on black and light pages",
+        "width": 1024,
+        "height": 571,
+        "layout": [
+          "half"
+        ],
+        "tag": "03 · Print",
+        "title": "Brochure and portfolio",
+        "kind": "Brand mockup"
+      },
+      {
+        "src": "photos/events-hub-proposed-mockup/tech-accessories.jpg",
+        "alt": "EVENTS HUB branded tech kit: wireless charging pad with a lime LED ring, power bank, USB drive and a black mousepad with lime stitching",
+        "width": 1024,
+        "height": 571,
+        "layout": [
+          "half"
+        ],
+        "tag": "04 · Tech",
+        "title": "Charging pad, power bank, USB",
+        "kind": "Brand mockup"
+      },
+      {
+        "src": "photos/events-hub-proposed-mockup/conference-room.jpg",
+        "alt": "Proposed EVENTS HUB conference room: long black table with microphones, black chairs, a wall logo in a lime frame and a screen showing booth concepts",
+        "width": 1024,
+        "height": 571,
+        "layout": [
+          "half"
+        ],
+        "tag": "05 · Room",
+        "title": "Conference room concept",
+        "kind": "3D render"
+      },
+      {
+        "src": "photos/events-hub-proposed-mockup/staff-uniform.jpg",
+        "alt": "EVENTS HUB staff kit: black polo with lime collar and cuff trim, black cap with the logo, and an EVENT STAFF badge on a black lanyard",
+        "width": 1024,
+        "height": 764,
+        "layout": [
+          "half"
+        ],
+        "tag": "06 · Staff",
+        "title": "Polo, cap and staff badge",
+        "kind": "Brand mockup"
+      },
+      {
+        "src": "photos/events-hub-proposed-mockup/promo-merchandise.jpg",
+        "alt": "EVENTS HUB promo kit: black tote with lime handles, black water bottle, key lanyard and a black mug with a lime interior",
+        "width": 1024,
+        "height": 571,
+        "layout": [
+          "half"
+        ],
+        "tag": "07 · Promo",
+        "title": "Tote, bottle, mug and keyring",
+        "kind": "Brand mockup"
+      }
+    ],
+    "sections": [
+      {
+        "type": "materials",
+        "id": "p-incl",
+        "title": "What the kit includes",
+        "items": [
+          {
+            "title": "Exhibition booth",
+            "text": "Black corner stand with lime LED edges, reception, lounge, glass meeting room and LED screens"
+          },
+          {
+            "title": "Business card",
+            "text": "Foldable card that doubles as a phone stand, with QR and contact line"
+          },
+          {
+            "title": "Print set",
+            "text": "Tri-fold brochure and company portfolio book"
+          },
+          {
+            "title": "Tech accessories",
+            "text": "Wireless charging pad, power bank, USB drive and desk mat"
+          },
+          {
+            "title": "Conference room",
+            "text": "Meeting space with wall logo and booth concept screen"
+          },
+          {
+            "title": "Staff kit",
+            "text": "Polo, cap and EVENT STAFF badge"
+          },
+          {
+            "title": "Promo merchandise",
+            "text": "Tote, water bottle, mug and key lanyard"
+          }
+        ],
+        "note": "These images are proposed brand and booth mockups for EVENTS HUB by Dash Marketing. They are concept renders and product mockups, not photos of a built stand or finished merchandise."
+      }
+    ],
+    "cta": {
+      "script": "your brand",
+      "title": "Next stand on the floor?",
+      "text": "Send the floor plan and show dates. We reply with a concept direction.",
+      "primary": "Start a brief",
+      "whatsapp": "Message us on WhatsApp",
+      "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20EVENTS%20HUB%20-%20Proposed%20Design%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
+    },
+    "more": [
+      {
+        "slug": "meraki-derma-jeddah",
+        "title": "SAUDI Beauty - Jeddah"
+      },
+      {
+        "slug": "texpo-damascus",
+        "title": "TEXPO Exhibition - Damascus"
+      }
+    ],
+    "card": {
+      "image": {
+        "src": "photos/events-hub-proposed-mockup/booth-corner.jpg",
+        "alt": "Proposed EVENTS HUB corner booth: black structure with lime LED edges, reception desk, lounge seating, glass meeting room and two LED screens",
+        "width": 1024,
+        "height": 571
+      },
+      "tag": "Proposed",
+      "title": "EVENTS HUB - Proposed Design · Dash Marketing",
+      "subtitle": "Brand kit · Booth concept",
+      "blurb": "Booth, print, tech kit, staff kit and promo items."
+    }
+  },
+  "ar": {
+    "slug": "events-hub-proposed-mockup",
+    "lang": "ar",
+    "seo": {
+      "title": "EVENTS HUB - تصميم مقترح | هوية العلامة | EVENTS HUB",
+      "description": "تصوّر مقترح لهوية EVENTS HUB من داش ماركتنغ: مفهوم جناح معرض، بطاقة أعمال حامل هاتف، كتيّب، ملحقات تقنية، قاعة اجتماعات، زي فريق ومواد دعائية.",
+      "image": {
+        "src": "photos/events-hub-proposed-mockup/booth-corner.jpg",
+        "alt": "مفهوم جناح زاوية لـ EVENTS HUB: هيكل أسود بخطوط LED خضراء، مكتب استقبال، جلسة استراحة، غرفة اجتماعات زجاجية وشاشات LED",
+        "width": 1024,
+        "height": 571
+      },
+      "breadcrumbName": "EVENTS HUB - تصميم مقترح"
+    },
+    "crumbs": {
+      "label": "مسار التنقل",
+      "home": "EVENTS HUB",
+      "projects": "أعمالنا",
+      "current": "EVENTS HUB - تصميم مقترح"
+    },
+    "hero": {
+      "eyebrow": "مقترح · هوية العلامة",
+      "title": "<bdi dir=\"ltr\">EVENTS HUB</bdi> - تصميم مقترح",
+      "lede": "مفهوم للهوية والجناح لـ <bdi dir=\"ltr\">EVENTS HUB</bdi> من داش ماركتنغ: جناح، مطبوعات، طقم تقني، زي فريق ومواد دعائية.",
+      "specsLabel": "مقترح",
+      "specs": [
+        {
+          "label": "الحالة",
+          "value": "مقترح"
+        },
+        {
+          "label": "النوع",
+          "value": "هوية العلامة"
+        },
+        {
+          "label": "الاستوديو",
+          "value": "داش ماركتنغ"
+        }
+      ]
+    },
+    "galleryLabel": "صور تصوّر هوية EVENTS HUB المقترح",
+    "gallery": [
+      {
+        "src": "photos/events-hub-proposed-mockup/booth-corner.jpg",
+        "alt": "مفهوم جناح زاوية لـ EVENTS HUB: هيكل أسود بخطوط LED خضراء، مكتب استقبال بشاشتين، جلسة استراحة، غرفة اجتماعات زجاجية وشاشات LED تعرض حشداً",
+        "width": 1024,
+        "height": 571,
+        "layout": [
+          "full"
+        ],
+        "tag": "01 · الجناح",
+        "title": "مفهوم جناح زاوية",
+        "kind": "تصوّر ثلاثي الأبعاد"
+      },
+      {
+        "src": "photos/events-hub-proposed-mockup/business-card-phone-stand.jpg",
+        "alt": "تصوّر بطاقة أعمال قابلة للطي لـ EVENTS HUB: بطاقة مسطحة ببيانات الاتصال ورمز QR، ونفس البطاقة مطوية كحامل هاتف يحمل هاتفاً أسود",
+        "width": 1024,
+        "height": 571,
+        "layout": [
+          "half"
+        ],
+        "tag": "02 · البطاقة",
+        "title": "بطاقة أعمال حامل هاتف",
+        "kind": "تصوّر هوية"
+      },
+      {
+        "src": "photos/events-hub-proposed-mockup/brochure-portfolio.jpg",
+        "alt": "كتيّب ثلاثي الطي وكتاب محفظة مفتوح لـ EVENTS HUB يعرض تصوّرات الأجنحة على صفحات سوداء وفاتحة",
+        "width": 1024,
+        "height": 571,
+        "layout": [
+          "half"
+        ],
+        "tag": "03 · المطبوعات",
+        "title": "كتيّب ومحفظة أعمال",
+        "kind": "تصوّر هوية"
+      },
+      {
+        "src": "photos/events-hub-proposed-mockup/tech-accessories.jpg",
+        "alt": "طقم تقني بعلامة EVENTS HUB: قاعدة شحن لاسلكي بحلقة LED خضراء وبطارية محمولة وذاكرة USB وسجادة فأرة سوداء بخياطة خضراء",
+        "width": 1024,
+        "height": 571,
+        "layout": [
+          "half"
+        ],
+        "tag": "04 · التقنية",
+        "title": "شاحن وبطارية وUSB",
+        "kind": "تصوّر هوية"
+      },
+      {
+        "src": "photos/events-hub-proposed-mockup/conference-room.jpg",
+        "alt": "مفهوم قاعة اجتماعات لـ EVENTS HUB: طاولة سوداء طويلة بميكروفونات وكراسي سوداء وشعار جداري بإطار أخضر وشاشة تعرض مفاهيم أجنحة",
+        "width": 1024,
+        "height": 571,
+        "layout": [
+          "half"
+        ],
+        "tag": "05 · القاعة",
+        "title": "مفهوم قاعة اجتماعات",
+        "kind": "تصوّر ثلاثي الأبعاد"
+      },
+      {
+        "src": "photos/events-hub-proposed-mockup/staff-uniform.jpg",
+        "alt": "طقم فريق EVENTS HUB: قميص بولو أسود بحواف خضراء على الياقة والأكمام، قبعة سوداء بالشعار، وشارة EVENT STAFF على رباط أسود",
+        "width": 1024,
+        "height": 764,
+        "layout": [
+          "half"
+        ],
+        "tag": "06 · الفريق",
+        "title": "بولو وقبعة وشارة",
+        "kind": "تصوّر هوية"
+      },
+      {
+        "src": "photos/events-hub-proposed-mockup/promo-merchandise.jpg",
+        "alt": "طقم دعائي لـ EVENTS HUB: حقيبة قماش سوداء بمقابض خضراء، زجاجة ماء سوداء، رباط مفاتيح وكوب أسود بداخل أخضر",
+        "width": 1024,
+        "height": 571,
+        "layout": [
+          "half"
+        ],
+        "tag": "07 · الدعائي",
+        "title": "حقيبة وزجاجة وكوب",
+        "kind": "تصوّر هوية"
+      }
+    ],
+    "sections": [
+      {
+        "type": "materials",
+        "id": "p-incl",
+        "title": "ما يتضمنه الطقم",
+        "items": [
+          {
+            "title": "جناح المعرض",
+            "text": "جناح زاوية أسود بخطوط LED خضراء، استقبال، جلسة استراحة، غرفة اجتماعات زجاجية وشاشات LED"
+          },
+          {
+            "title": "بطاقة الأعمال",
+            "text": "بطاقة قابلة للطي تعمل أيضاً كحامل هاتف، مع رمز QR وخط تواصل"
+          },
+          {
+            "title": "طقم المطبوعات",
+            "text": "كتيّب ثلاثي الطي وكتاب محفظة الشركة"
+          },
+          {
+            "title": "الملحقات التقنية",
+            "text": "قاعدة شحن لاسلكي، بطارية محمولة، ذاكرة USB وسجادة مكتب"
+          },
+          {
+            "title": "قاعة الاجتماعات",
+            "text": "مساحة اجتماعات بشعار جداري وشاشة لمفاهيم الأجنحة"
+          },
+          {
+            "title": "طقم الفريق",
+            "text": "بولو وقبعة وشارة EVENT STAFF"
+          },
+          {
+            "title": "المواد الدعائية",
+            "text": "حقيبة وزجاجة ماء وكوب ورباط مفاتيح"
+          }
+        ],
+        "note": "هذه الصور تصوّرات مقترحة لهوية وجناح <bdi dir=\"ltr\">EVENTS HUB</bdi> من داش ماركتنغ. هي تصوّرات ثلاثية الأبعاد وتصوّرات منتجات، وليست صوراً لجناح مبني أو منتجات نهائية."
+      }
+    ],
+    "cta": {
+      "script": "علامتك",
+      "title": "جناحك القادم في المعرض؟",
+      "text": "أرسل مخطط الأرضية وتواريخ المعرض، ونعود إليك بتوجّه للتصميم.",
+      "primary": "ابدأ طلبك",
+      "whatsapp": "راسلنا عبر واتساب",
+      "whatsappHref": "https://wa.me/963983639859?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20EVENTS%20HUB%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%AA%D8%B5%D9%88%D9%91%D8%B1%20EVENTS%20HUB%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B1%D8%AD%20%D9%88%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AC%D9%86%D8%A7%D8%AD."
+    },
+    "more": [
+      {
+        "slug": "meraki-derma-jeddah",
+        "title": "SAUDI Beauty - جدة"
+      },
+      {
+        "slug": "texpo-damascus",
+        "title": "معرض TEXPO - دمشق"
+      }
+    ],
+    "card": {
+      "image": {
+        "src": "photos/events-hub-proposed-mockup/booth-corner.jpg",
+        "alt": "مفهوم جناح زاوية لـ EVENTS HUB: هيكل أسود بخطوط LED خضراء، مكتب استقبال، جلسة استراحة، غرفة اجتماعات زجاجية وشاشات LED",
+        "width": 1024,
+        "height": 571
+      },
+      "tag": "مقترح",
+      "title": "EVENTS HUB - تصميم مقترح · داش ماركتنغ",
+      "subtitle": "هوية العلامة · مفهوم جناح",
+      "blurb": "جناح، مطبوعات، طقم تقني، زي فريق ومواد دعائية."
+    }
+  }
+}

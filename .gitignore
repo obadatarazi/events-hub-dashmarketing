@@ -9,3 +9,17 @@ web/*.tsbuildinfo
 .env*
 events-hub-deploy-*/
 events-hub-deploy-*.zip
+events-hub-cms-deploy-*.zip
+# cms: synced from ../assets by cms/tools/sync.mjs, or created on the server
+cms/public/assets/photos/
+cms/public/assets/og/
+cms/public/assets/*.png
+cms/public/assets/*.ico
+cms/public/assets/*.jpg
+cms/public/assets/uploads/
+cms/public/_data/
+.devwww/
+.devdata/
+
+# CMS secrets
+cms/public/_app/setup.key

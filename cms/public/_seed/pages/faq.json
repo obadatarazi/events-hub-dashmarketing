@@ -1,0 +1,286 @@
+{
+  "id": "faq",
+  "order": 5,
+  "published": true,
+  "nav_title": {
+    "en": "Exhibition stand design FAQ",
+    "ar": "أسئلة شائعة عن تصميم أجنحة المعارض"
+  },
+  "schema_service": "",
+  "en": {
+    "id": "faq",
+    "seo": {
+      "title": "Exhibition Stand Design FAQ: Syria & International | EVENTS HUB",
+      "description": "Answers about exhibition stand design: what is included, 3D concepts, building in Syria, international shows, stand sizes and how to get a quote.",
+      "breadcrumbName": "Exhibition stand design FAQ",
+      "shareImage": "photos/events-hub-proposed-mockup/conference-room.jpg",
+      "shareAlt": "EVENTS HUB logo over the EVENTS HUB brand conference room concept"
+    },
+    "hero": {
+      "eyebrow": "FAQ",
+      "title": "Exhibition stand design: <span class=\"script\">your questions</span>",
+      "lede": "Short answers about exhibition stand design, building in Syria, international shows and working with EVENTS HUB by Dash Marketing. If your question is not here, message us on WhatsApp.",
+      "specsLabel": "Quick facts",
+      "specs": [
+        {
+          "label": "Company",
+          "value": "EVENTS HUB by Dash Marketing"
+        },
+        {
+          "label": "Based in",
+          "value": "Damascus, Syria"
+        },
+        {
+          "label": "Offices",
+          "value": "Damascus · Atlanta · New Cairo"
+        },
+        {
+          "label": "WhatsApp",
+          "value": "+963 983 639 859",
+          "dir": "ltr"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "type": "faq",
+        "title": "About EVENTS HUB",
+        "items": [
+          {
+            "q": "What is EVENTS HUB?",
+            "a": "EVENTS HUB is the exhibitions and events studio of Dash Marketing. It designs and builds exhibition stands and produces events, with offices in Damascus, Atlanta and New Cairo."
+          },
+          {
+            "q": "What services does EVENTS HUB offer?",
+            "a": "Exhibition stand design, 3D visualization, fabrication and build, LED and AV, branding and graphics, event marketing, international events, custom events, hospitality and hostesses, and event reels and coverage."
+          },
+          {
+            "q": "Where is EVENTS HUB based?",
+            "a": "The main studio is in Damascus, Syria. The company also has offices in Atlanta, Georgia (USA) and New Cairo (Egypt)."
+          },
+          {
+            "q": "Which languages do you work in?",
+            "a": "Arabic and English. This website, the quotes and the design materials are available in both."
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "Stand design and build",
+        "items": [
+          {
+            "q": "What does exhibition stand design include?",
+            "a": "A concept built around your goals and the hall’s sightlines, a 3D visualization, shop drawings, fabrication, branding and graphics, LED and AV, installation and show-day support."
+          },
+          {
+            "q": "What is a 3D stand concept?",
+            "a": "A photoreal render and walk-around of your stand, produced before building. You comment on layout, colours and lighting while changes are still easy."
+          },
+          {
+            "q": "What stand sizes and types can you design?",
+            "a": "Inline or row, corner, semi-island and island stands. Common sizes include 3 × 3 m, 6 × 3 m and 6 × 6 m, and custom sizes such as 10 × 7 m."
+          },
+          {
+            "q": "Do you build the stand yourselves?",
+            "a": "Yes. Joinery, CNC cutting, finishing and on-site installation are done by our own crew, so design and build stay aligned."
+          },
+          {
+            "q": "Can you handle LED screens, sound and lighting?",
+            "a": "Yes. LED walls, screens, sound and lighting are designed with the stand, and we produce the content that plays on them."
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "Shows in Syria and abroad",
+        "items": [
+          {
+            "q": "Who designs exhibition stands in Syria?",
+            "a": "EVENTS HUB by Dash Marketing designs and builds exhibition stands in Syria from Damascus, with stands built at HiTech, SYRPETRO, TEXPO and DAMPHAD."
+          },
+          {
+            "q": "Can you build stands for international exhibitions?",
+            "a": "Yes. The team has produced stands in Dubai, Riyadh, Cairo, Johannesburg and Kuala Lumpur and coordinates logistics, local partners and installation."
+          },
+          {
+            "q": "Can a Syrian company exhibit in the Gulf, Egypt, Africa or Asia through you?",
+            "a": "Yes. One project lead and one concept cover the design, build and installation, whichever city the show is in."
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "Quotes and process",
+        "items": [
+          {
+            "q": "How do I request a quote?",
+            "a": "Use the quote form on the website or message +963 983 639 859 on WhatsApp with the show name, dates, floor plan and stand size."
+          },
+          {
+            "q": "What happens after I send a brief?",
+            "a": "The team replies with questions, a concept direction and a timeline. Production starts after you approve the 3D concept."
+          },
+          {
+            "q": "Why is a price not listed on the website?",
+            "a": "Cost depends on size, materials, AV, venue rules and logistics. A quote is prepared after the brief so it reflects your actual show."
+          },
+          {
+            "q": "What are the stages of a stand project?",
+            "a": "Brief, 3D concept, production, install, show day and dismantle, with one project lead throughout."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "services",
+      "exhibition-stand-design-syria",
+      "best-exhibition-stand-companies"
+    ],
+    "cta": {
+      "script": "your brand",
+      "title": "Still have a question?",
+      "text": "Send it on WhatsApp. Our team answers you directly.",
+      "primary": "Request a quote",
+      "whatsapp": "Chat on WhatsApp",
+      "whatsappText": "Hi EVENTS HUB, I have a question about exhibition stand design."
+    }
+  },
+  "ar": {
+    "id": "faq",
+    "seo": {
+      "title": "أسئلة شائعة عن تصميم أجنحة المعارض | سوريا ودولياً | EVENTS HUB",
+      "description": "إجابات عن أسئلة تصميم أجنحة المعارض: ما الذي تشمله الخدمة، التصوّر ثلاثي الأبعاد، التنفيذ في سوريا، المعارض الدولية، مساحات الأجنحة وكيف تطلب عرض سعر من EVENTS HUB.",
+      "breadcrumbName": "أسئلة شائعة عن تصميم أجنحة المعارض",
+      "shareImage": "photos/events-hub-proposed-mockup/conference-room.jpg",
+      "shareAlt": "شعار EVENTS HUB فوق تصوّر قاعة اجتماعات بهوية EVENTS HUB"
+    },
+    "hero": {
+      "eyebrow": "أسئلة شائعة",
+      "title": "تصميم أجنحة المعارض: <span class=\"script\">أسئلتكم</span>",
+      "lede": "إجابات قصيرة عن تصميم أجنحة المعارض والتنفيذ في سوريا والمعارض الدولية والعمل مع EVENTS HUB من داش ماركتنغ. إن لم تجد سؤالك هنا، راسلنا على واتساب.",
+      "specsLabel": "معلومات سريعة",
+      "specs": [
+        {
+          "label": "الشركة",
+          "value": "EVENTS HUB من داش ماركتنغ"
+        },
+        {
+          "label": "المقر",
+          "value": "دمشق، سوريا"
+        },
+        {
+          "label": "المكاتب",
+          "value": "دمشق · أتلانتا · القاهرة الجديدة"
+        },
+        {
+          "label": "واتساب",
+          "value": "+963 983 639 859",
+          "dir": "ltr"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "type": "faq",
+        "title": "عن EVENTS HUB",
+        "items": [
+          {
+            "q": "ما هي EVENTS HUB؟",
+            "a": "EVENTS HUB هي استوديو المعارض والفعاليات التابع لداش ماركتنغ. تصمّم أجنحة المعارض وتنفّذها وتنتج الفعاليات، ولها مكاتب في دمشق وأتلانتا والقاهرة الجديدة."
+          },
+          {
+            "q": "ما الخدمات التي تقدّمها EVENTS HUB؟",
+            "a": "تصميم أجنحة المعارض، والتصوّر ثلاثي الأبعاد، والتصنيع والتنفيذ، وشاشات LED والصوتيات والمرئيات، والهوية والرسومات، وتسويق الفعاليات، والفعاليات الدولية والمخصّصة، والضيافة والمضيفات، وريلز الفعاليات وتغطيتها."
+          },
+          {
+            "q": "أين مقر EVENTS HUB؟",
+            "a": "المقر الرئيسي في دمشق، سوريا. وللشركة مكاتب أيضاً في أتلانتا بولاية جورجيا (الولايات المتحدة) وفي القاهرة الجديدة (مصر)."
+          },
+          {
+            "q": "ما اللغات التي تعملون بها؟",
+            "a": "العربية والإنجليزية. الموقع وعروض الأسعار ومواد التصميم متاحة باللغتين."
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "تصميم الجناح وتنفيذه",
+        "items": [
+          {
+            "q": "ماذا يشمل تصميم جناح المعرض؟",
+            "a": "فكرة مبنية على أهدافك وخطوط الرؤية في القاعة، وتصوّر ثلاثي الأبعاد، ورسومات تنفيذ، وتصنيع، وهوية ورسومات، وشاشات LED وصوتيات ومرئيات، وتركيب ودعم يوم المعرض."
+          },
+          {
+            "q": "ما هو التصوّر ثلاثي الأبعاد للجناح؟",
+            "a": "صورة واقعية وجولة حول جناحك تُنتج قبل البناء. تعلّق على المخطط والألوان والإضاءة والتعديل ما زال سهلاً."
+          },
+          {
+            "q": "ما أنواع الأجنحة ومساحاتها التي تصمّمونها؟",
+            "a": "جناح صفّي وزاوية وشبه جزيرة وجزيرة. من المساحات الشائعة 3 × 3 م و6 × 3 م و6 × 6 م، ومساحات مخصّصة مثل 10 × 7 م."
+          },
+          {
+            "q": "هل تنفّذون الجناح بأنفسكم؟",
+            "a": "نعم. النجارة وقصّ CNC والتشطيب والتركيب في الموقع على يد فريقنا، ليبقى التصميم والتنفيذ متوافقين."
+          },
+          {
+            "q": "هل تتولّون شاشات LED والصوتيات والإضاءة؟",
+            "a": "نعم. تُصمَّم جدران LED والشاشات والصوتيات والإضاءة مع الجناح، وننتج المحتوى المعروض عليها."
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "المعارض في سوريا وخارجها",
+        "items": [
+          {
+            "q": "من يصمّم أجنحة المعارض في سوريا؟",
+            "a": "تصمّم EVENTS HUB من داش ماركتنغ أجنحة المعارض في سوريا وتنفّذها من دمشق، وقد نفّذت أجنحة في معارض HiTech وSYRPETRO وTEXPO وDAMPHAD."
+          },
+          {
+            "q": "هل تنفّذون أجنحة للمعارض الدولية؟",
+            "a": "نعم. نفّذ الفريق أجنحة في دبي والرياض والقاهرة وجوهانسبرغ وكوالالمبور، وينسّق اللوجستيات والشركاء المحليين والتركيب."
+          },
+          {
+            "q": "هل تستطيع شركة سورية المشاركة في الخليج أو مصر أو أفريقيا أو آسيا عبركم؟",
+            "a": "نعم. مسؤول مشروع واحد وفكرة واحدة يغطيان التصميم والتنفيذ والتركيب، في أي مدينة يُقام فيها المعرض."
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "عروض الأسعار والمراحل",
+        "items": [
+          {
+            "q": "كيف أطلب عرض سعر؟",
+            "a": "استخدم نموذج الطلب في الموقع أو راسل الرقم +963 983 639 859 على واتساب مع اسم المعرض والتواريخ ومخطط الأرضية ومساحة الجناح."
+          },
+          {
+            "q": "ماذا يحدث بعد إرسال الموجز؟",
+            "a": "يردّ الفريق بأسئلة واتجاه للتصميم وجدول زمني. يبدأ الإنتاج بعد اعتمادك التصوّر ثلاثي الأبعاد."
+          },
+          {
+            "q": "لماذا لا تُذكر الأسعار في الموقع؟",
+            "a": "تعتمد التكلفة على المساحة والخامات والصوتيات والمرئيات وقواعد القاعة واللوجستيات، ويُعدّ عرض السعر بعد الموجز ليعكس معرضك الفعلي."
+          },
+          {
+            "q": "ما مراحل مشروع الجناح؟",
+            "a": "الموجز، التصوّر ثلاثي الأبعاد، الإنتاج، التركيب، يوم المعرض، ثم التفكيك، بمسؤول مشروع واحد طوال الوقت."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "services",
+      "exhibition-stand-design-syria",
+      "best-exhibition-stand-companies"
+    ],
+    "cta": {
+      "script": "علامتك",
+      "title": "لا يزال لديك سؤال؟",
+      "text": "أرسله على واتساب، ويجيبك فريقنا مباشرة.",
+      "primary": "اطلب عرض سعر",
+      "whatsapp": "تواصل عبر واتساب",
+      "whatsappText": "مرحباً EVENTS HUB، لدي سؤال عن تصميم أجنحة المعارض."
+    }
+  }
+}

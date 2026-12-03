@@ -1,0 +1,320 @@
+{
+  "id": "exhibition-stand-design-syria",
+  "order": 1,
+  "published": true,
+  "nav_title": {
+    "en": "Exhibition stand design in Syria",
+    "ar": "تصميم أجنحة المعارض في سوريا"
+  },
+  "schema_service": "syria",
+  "en": {
+    "id": "exhibition-stand-design-syria",
+    "seo": {
+      "title": "Exhibition Stand Design in Syria | Damascus | EVENTS HUB",
+      "description": "Exhibition stand design and build in Syria by EVENTS HUB, a Damascus team: 3D concept, fabrication, LED & AV and install for HiTech, SYRPETRO, TEXPO and DAMPHAD.",
+      "breadcrumbName": "Exhibition stand design in Syria",
+      "shareImage": "photos/events-hub-proposed-mockup/booth-corner.jpg",
+      "shareAlt": "EVENTS HUB logo over the EVENTS HUB brand exhibition booth concept, black with lime lighting"
+    },
+    "hero": {
+      "eyebrow": "Syria · Exhibition stands",
+      "title": "Exhibition stand design <span class=\"script\">in Syria</span>",
+      "lede": "EVENTS HUB by Dash Marketing designs and builds exhibition stands in Syria, with a team based in Damascus. We take a stand from 3D concept to fabrication, LED and AV, and on-site installation for Syrian and international exhibitors.",
+      "specsLabel": "At a glance",
+      "specs": [
+        {
+          "label": "Based in",
+          "value": "Damascus, Syria"
+        },
+        {
+          "label": "Syrian shows built",
+          "value": "HiTech, SYRPETRO, TEXPO, DAMPHAD"
+        },
+        {
+          "label": "Scope",
+          "value": "Design, 3D, build, LED &amp; AV, install"
+        },
+        {
+          "label": "Languages",
+          "value": "Arabic and English"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "title": "A local team for Syrian exhibitions",
+        "paragraphs": [
+          "Exhibiting in Syria means working with local venues, local suppliers and tight show calendars. EVENTS HUB runs from Damascus, so design, fabrication and installation are handled by one team close to the show floor instead of being outsourced.",
+          "We have built stands at Damascus shows including HiTech, SYRPETRO, TEXPO and DAMPHAD, for technology companies, energy companies and government bodies. Each project page below shows the finished stand.",
+          "Because the same team also produces stands abroad, a Syrian company can use one partner at home and in the Gulf, Africa, Asia and Egypt."
+        ]
+      },
+      {
+        "type": "cards",
+        "title": "What we deliver for a stand in Syria",
+        "items": [
+          {
+            "title": "Stand concept and layout",
+            "text": "A design built around your goals, the hall’s sightlines and the stand type: inline, corner, semi-island or island."
+          },
+          {
+            "title": "3D visualization",
+            "text": "Photoreal renders and a walk-around you approve before any panel is cut."
+          },
+          {
+            "title": "Fabrication and build",
+            "text": "Joinery, CNC cutting, finishing and installation by our own crew."
+          },
+          {
+            "title": "LED, AV and lighting",
+            "text": "LED walls, screens, sound and backlit branding, plus the content loop that plays on them."
+          },
+          {
+            "title": "Branding and print",
+            "text": "Backlit logos, large-format graphics, roll-ups and branded merchandise."
+          },
+          {
+            "title": "Hospitality and coverage",
+            "text": "Hostesses and ushers, plus reels and photo or video coverage for your social media."
+          }
+        ]
+      },
+      {
+        "type": "projects",
+        "title": "Stands we built in Damascus",
+        "intro": "Real stands at Syrian exhibitions, with photos and details.",
+        "slugs": [
+          "hitech-damascus",
+          "mannai-hitech-damascus",
+          "syrpetro-damascus",
+          "syrpetro-damascus-agt",
+          "damphad-exhibition-damascus",
+          "texpo-damascus",
+          "texpo-damascus-it-services"
+        ]
+      },
+      {
+        "type": "cards",
+        "title": "How a stand project runs, step by step",
+        "ordered": true,
+        "items": [
+          {
+            "title": "Brief",
+            "text": "Goals, floor plan, venue rules, budget and dates."
+          },
+          {
+            "title": "3D concept",
+            "text": "Renders and a walk-around you can comment on."
+          },
+          {
+            "title": "Production",
+            "text": "Shop drawings, fabrication, print and AV preparation."
+          },
+          {
+            "title": "Install",
+            "text": "Our crew builds, lights and tests the stand on site."
+          },
+          {
+            "title": "Show day",
+            "text": "On-call support, content and live coverage."
+          },
+          {
+            "title": "Dismantle",
+            "text": "Clean teardown, storage or reuse of key pieces."
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "Questions about exhibiting in Syria",
+        "items": [
+          {
+            "q": "Who designs and builds exhibition stands in Syria?",
+            "a": "EVENTS HUB by Dash Marketing designs and builds exhibition stands in Syria from Damascus. Its portfolio includes stands at HiTech, SYRPETRO, TEXPO and DAMPHAD in Damascus."
+          },
+          {
+            "q": "Can one company handle design, build, LED and installation?",
+            "a": "Yes. EVENTS HUB covers stand design, 3D visualization, fabrication, LED and AV, branding, installation and show-day support under one contract and one project lead."
+          },
+          {
+            "q": "Do you also build stands outside Syria for Syrian companies?",
+            "a": "Yes. The team has produced stands in Dubai, Riyadh, Cairo, Johannesburg and Kuala Lumpur, and has designed a 70 sqm island stand for Jeddah."
+          },
+          {
+            "q": "How do I get a quote for a stand in Damascus?",
+            "a": "Send the show name, dates, floor plan and stand size on WhatsApp at +963 983 639 859 or through the quote form. The team replies with questions, a concept direction and a timeline."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "syrian-international-stands",
+      "services",
+      "faq"
+    ],
+    "cta": {
+      "script": "your brand",
+      "title": "Exhibiting in Syria next?",
+      "text": "Send the floor plan and show dates. We reply with a concept direction.",
+      "primary": "Request a quote",
+      "whatsapp": "Chat on WhatsApp",
+      "whatsappText": "Hi EVENTS HUB, I'd like a quote for an exhibition stand in Syria."
+    }
+  },
+  "ar": {
+    "id": "exhibition-stand-design-syria",
+    "seo": {
+      "title": "تصميم أجنحة المعارض في سوريا | دمشق | EVENTS HUB",
+      "description": "تصميم وتنفيذ أجنحة المعارض في سوريا من EVENTS HUB، فريق مقرّه دمشق: تصوّر ثلاثي الأبعاد وتصنيع وشاشات LED وتركيب لمعارض مثل HiTech وSYRPETRO وTEXPO وDAMPHAD.",
+      "breadcrumbName": "تصميم أجنحة المعارض في سوريا",
+      "shareImage": "photos/events-hub-proposed-mockup/booth-corner.jpg",
+      "shareAlt": "شعار EVENTS HUB فوق تصوّر جناح هوية EVENTS HUB بالأسود والإضاءة الليمونية"
+    },
+    "hero": {
+      "eyebrow": "سوريا · أجنحة المعارض",
+      "title": "تصميم أجنحة المعارض <span class=\"script\">في سوريا</span>",
+      "lede": "تصمّم EVENTS HUB من داش ماركتنغ أجنحة المعارض في سوريا وتنفّذها عبر فريق مقرّه دمشق. نأخذ الجناح من التصوّر ثلاثي الأبعاد إلى التصنيع وشاشات LED والتركيب في موقع المعرض، للعارضين السوريين والدوليين.",
+      "specsLabel": "نظرة سريعة",
+      "specs": [
+        {
+          "label": "المقر",
+          "value": "دمشق، سوريا"
+        },
+        {
+          "label": "معارض سورية نفّذناها",
+          "value": "<bdi>HiTech</bdi>، <bdi>SYRPETRO</bdi>، <bdi>TEXPO</bdi>، <bdi>DAMPHAD</bdi>"
+        },
+        {
+          "label": "نطاق العمل",
+          "value": "تصميم، ثلاثي الأبعاد، تنفيذ، LED وصوتيات، تركيب"
+        },
+        {
+          "label": "اللغات",
+          "value": "العربية والإنجليزية"
+        }
+      ]
+    },
+    "blocks": [
+      {
+        "type": "text",
+        "title": "فريق محلي لمعارض سوريا",
+        "paragraphs": [
+          "المشاركة في معرض داخل سوريا تعني التعامل مع قاعات محلية وموردين محليين وجداول معارض ضيقة. تعمل EVENTS HUB من دمشق، فيتولّى فريق واحد قريب من أرض المعرض التصميم والتصنيع والتركيب بدل إسنادها إلى جهات خارجية.",
+          "نفّذنا أجنحة في معارض دمشق ومنها HiTech وSYRPETRO وTEXPO وDAMPHAD، لشركات تقنية وشركات طاقة وجهات حكومية. تعرض صفحات المشاريع أدناه الأجنحة بعد التنفيذ.",
+          "ولأن الفريق نفسه ينفّذ أجنحة خارج سوريا أيضاً، تستطيع الشركة السورية الاعتماد على شريك واحد داخل البلاد وفي الخليج وأفريقيا وآسيا ومصر."
+        ]
+      },
+      {
+        "type": "cards",
+        "title": "ما نقدّمه لجناحك في سوريا",
+        "items": [
+          {
+            "title": "فكرة الجناح والمخطط",
+            "text": "تصميم مبني على أهدافك وخطوط الرؤية داخل القاعة ونوع الجناح: صفّي أو زاوية أو شبه جزيرة أو جزيرة."
+          },
+          {
+            "title": "تصوّر ثلاثي الأبعاد",
+            "text": "صور واقعية وجولة حول الجناح تعتمدها قبل قصّ أي لوح."
+          },
+          {
+            "title": "التصنيع والتنفيذ",
+            "text": "نجارة وقصّ CNC وتشطيب وتركيب على يد فريقنا."
+          },
+          {
+            "title": "شاشات LED والصوتيات والإضاءة",
+            "text": "جدران LED وشاشات وصوتيات وهوية مضاءة من الخلف، مع المحتوى الذي يُعرض عليها."
+          },
+          {
+            "title": "الهوية والطباعة",
+            "text": "شعارات مضاءة وطباعة كبيرة وروول أب ومواد دعائية."
+          },
+          {
+            "title": "الضيافة والتغطية",
+            "text": "مضيفات ومنظّمو استقبال، وتصوير ريلز وتغطية بالصور والفيديو لحساباتك على وسائل التواصل."
+          }
+        ]
+      },
+      {
+        "type": "projects",
+        "title": "أجنحة نفّذناها في دمشق",
+        "intro": "أجنحة حقيقية في معارض سورية، مع الصور والتفاصيل.",
+        "slugs": [
+          "hitech-damascus",
+          "mannai-hitech-damascus",
+          "syrpetro-damascus",
+          "syrpetro-damascus-agt",
+          "damphad-exhibition-damascus",
+          "texpo-damascus",
+          "texpo-damascus-it-services"
+        ]
+      },
+      {
+        "type": "cards",
+        "title": "كيف يسير مشروع الجناح خطوة بخطوة",
+        "ordered": true,
+        "items": [
+          {
+            "title": "الموجز",
+            "text": "الأهداف ومخطط الأرضية وقواعد القاعة والميزانية والتواريخ."
+          },
+          {
+            "title": "التصوّر ثلاثي الأبعاد",
+            "text": "صور وجولة حول الجناح تستطيع التعليق عليها."
+          },
+          {
+            "title": "الإنتاج",
+            "text": "رسومات التنفيذ والتصنيع والطباعة وتجهيز الصوتيات والمرئيات."
+          },
+          {
+            "title": "التركيب",
+            "text": "يبني فريقنا الجناح ويضيئه ويختبره في الموقع."
+          },
+          {
+            "title": "يوم المعرض",
+            "text": "دعم عند الطلب ومحتوى وتغطية مباشرة."
+          },
+          {
+            "title": "التفكيك",
+            "text": "تفكيك منظّم وتخزين أو إعادة استخدام للقطع الأساسية."
+          }
+        ]
+      },
+      {
+        "type": "faq",
+        "title": "أسئلة عن المشاركة في معارض سوريا",
+        "items": [
+          {
+            "q": "من يصمّم وينفّذ أجنحة المعارض في سوريا؟",
+            "a": "تصمّم EVENTS HUB من داش ماركتنغ أجنحة المعارض في سوريا وتنفّذها من دمشق، وتضم أعمالها أجنحة في معارض HiTech وSYRPETRO وTEXPO وDAMPHAD في دمشق."
+          },
+          {
+            "q": "هل تتولّى شركة واحدة التصميم والتنفيذ وشاشات LED والتركيب؟",
+            "a": "نعم. تغطي EVENTS HUB تصميم الجناح والتصوّر ثلاثي الأبعاد والتصنيع وشاشات LED والصوتيات والهوية والتركيب ودعم يوم المعرض بعقد واحد ومسؤول مشروع واحد."
+          },
+          {
+            "q": "هل تنفّذون أجنحة خارج سوريا لشركات سورية؟",
+            "a": "نعم. نفّذ الفريق أجنحة في دبي والرياض والقاهرة وجوهانسبرغ وكوالالمبور، وصمّم جناح جزيرة بمساحة 70 م² لمدينة جدة."
+          },
+          {
+            "q": "كيف أحصل على عرض سعر لجناح في دمشق؟",
+            "a": "أرسل اسم المعرض والتواريخ ومخطط الأرضية ومساحة الجناح عبر واتساب على الرقم +963 983 639 859 أو عبر نموذج الطلب، ويردّ الفريق بأسئلة واتجاه للتصميم وجدول زمني."
+          }
+        ]
+      }
+    ],
+    "related": [
+      "syrian-international-stands",
+      "services",
+      "faq"
+    ],
+    "cta": {
+      "script": "علامتك",
+      "title": "معرضك القادم في سوريا؟",
+      "text": "أرسل مخطط الأرضية وتواريخ المعرض، ونردّ باتجاه للتصميم.",
+      "primary": "اطلب عرض سعر",
+      "whatsapp": "تواصل عبر واتساب",
+      "whatsappText": "مرحباً EVENTS HUB، أريد عرض سعر لجناح معرض في سوريا."
+    }
+  }
+}

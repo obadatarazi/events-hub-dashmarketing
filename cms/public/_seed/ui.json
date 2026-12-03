@@ -1,0 +1,887 @@
+{
+  "en": {
+    "lang": "en",
+    "dir": "ltr",
+    "locale": "en_US",
+    "altLocale": "ar_SY",
+    "meta": {
+      "title": "Exhibition Stand Design in Syria & Worldwide | EVENTS HUB",
+      "description": "EVENTS HUB by Dash Marketing: exhibition stand design and build for Syrian and international shows. 3D concepts, fabrication, LED & AV. Damascus, Dubai, Riyadh, Cairo.",
+      "ogTitle": "Exhibition Stand Design in Syria & Worldwide | EVENTS HUB"
+    },
+    "skip": "Skip to content",
+    "loaderSub": "Building your stand",
+    "header": {
+      "logoLabel": "EVENTS HUB by Dash Marketing, home",
+      "navLabel": "Primary",
+      "nav": {
+        "configure": "Build a booth",
+        "projects": "Projects",
+        "services": "Services",
+        "process": "Process",
+        "contact": "Contact"
+      },
+      "langLabel": "Language",
+      "cta": "Get a quote",
+      "openMenu": "Open menu"
+    },
+    "hero": {
+      "canvasLabel": "Interactive 3D exhibition stand. Drag to explore.",
+      "fallbackAlt": "3D render of an EVENTS HUB exhibition stand with a curved reception desk, LED wall and hanging logo cube",
+      "hotspots": [
+        {
+          "anchor": "desk",
+          "title": "Reception",
+          "body": "A curved, seamless reception counter with a split LED band and backlit logo. CNC-cut, wrapped and finished in our workshop. The first handshake of your stand."
+        },
+        {
+          "anchor": "ledwall",
+          "title": "LED Wall",
+          "body": "Modular LED video wall sized to your sightlines. We produce the loop content too: product films, motion graphics and live feeds."
+        },
+        {
+          "anchor": "kiosks",
+          "title": "Product PODs",
+          "body": "Demo totems with screens, glass shelves and partner graphics, each one a mini stage for a product or partner."
+        },
+        {
+          "anchor": "lighting",
+          "title": "Brand Lighting",
+          "body": "Flowing LED lines, backlit fascias and a warm floor-edge strip that pulls visitors in from the aisle. Lighting is designed in the 3D concept, not added on site."
+        }
+      ],
+      "cardKicker": "Stand anatomy",
+      "cardClose": "Close",
+      "cardLink": "Configure yours →",
+      "eyebrow": "EVENTS HUB · Exhibitions &amp; Events Studio",
+      "title": "Stands that <span class=\"script\">ignite</span><br>the show floor",
+      "lede": "We don’t just build booths. We ignite brands. Stand design, 3D visualization, fabrication, LED &amp; AV, hospitality and international event production, from one team.",
+      "ctaBuild": "Build your booth",
+      "ctaQuote": "Request a quote",
+      "hint": "Drag to explore · tap the hotspots",
+      "scrollCue": "Scroll down"
+    },
+    "marquee": [
+      "Exhibition stands",
+      "3D visualization",
+      "Fabrication & build",
+      "LED & AV",
+      "International events",
+      "Custom events",
+      "Hospitality & hostesses",
+      "Event reels"
+    ],
+    "intro": {
+      "kicker": "The studio",
+      "statement": "From the first sketch to the last screw on show day, EVENTS HUB designs, builds and runs the spaces where your brand meets its audience: <span class=\"hl\">booths, exhibitions and events</span> that people walk into, not past."
+    },
+    "config": {
+      "kicker": "Build your booth",
+      "title": "Sketch your stand <span class=\"script\">live</span>",
+      "sub": "Pick a size, a brand colour and the modules you need. It updates in 3D, then sends the spec straight to our team.",
+      "canvasLabel": "3D preview of your configured booth",
+      "fallbackAlt": "Booth preview",
+      "tip": "Drag to rotate · scroll/pinch to zoom",
+      "dragHint": "Drag items to rearrange",
+      "reset": "Reset layout",
+      "legends": [
+        "1 · Booth size",
+        "2 · Brand accent",
+        "3 · Modules"
+      ],
+      "sizeButtons": {
+        "3x3": "3×3",
+        "6x3": "6×3",
+        "6x6": "6×6",
+        "island": "Island"
+      },
+      "swatches": [
+        {
+          "value": "#BEFA02",
+          "title": "Dash lime"
+        },
+        {
+          "value": "#18E0FF",
+          "title": "Electric cyan"
+        },
+        {
+          "value": "#FF3B3B",
+          "title": "Signal red"
+        },
+        {
+          "value": "#FFB020",
+          "title": "Amber"
+        },
+        {
+          "value": "#A35BFF",
+          "title": "Violet"
+        }
+      ],
+      "customTitle": "Custom colour",
+      "customLabel": "Custom accent colour",
+      "modules": {
+        "desk": "Reception desk",
+        "ledwall": "LED wall",
+        "kiosks": "Product PODs",
+        "sign": "Hanging sign",
+        "meeting": "Meeting area"
+      },
+      "request": "Request this booth →",
+      "fine": "Concept preview only. Final design, materials and pricing come from our 3D team after the brief.",
+      "summary": {
+        "size": "Size",
+        "accent": "Accent",
+        "modules": "Modules",
+        "shellOnly": "Shell only",
+        "sep": ", ",
+        "sizes": {
+          "3x3": "3 × 3 m · corner",
+          "6x3": "6 × 3 m · corner",
+          "6x6": "6 × 6 m · corner",
+          "island": "Island · 4 sides open"
+        }
+      }
+    },
+    "showcase": {
+      "kicker": "Selected work",
+      "title": "Designed. Lit. <span class=\"script\">Live.</span>",
+      "sub": "Damascus · Dubai · Cairo · Riyadh · Jeddah · Johannesburg · Kuala Lumpur",
+      "go": "View project →",
+      "cta": {
+        "script": "your brand",
+        "title": "Next stand on the floor?",
+        "text": "Send the floor plan and show dates. We reply with a concept direction.",
+        "button": "Start a brief"
+      }
+    },
+    "r2r": {
+      "kicker": "Render → Reality",
+      "title": "What you approve is <span class=\"script\">what you get</span>",
+      "sub": "Every stand starts as a 3D design you can walk around. Drag the handle: on the left, the 3D model of the SAUDI Beauty stand; on the right, the SAUDI Beauty stand itself.",
+      "realAlt": "Meraki Derma 70 sqm island stand in Jeddah, front view",
+      "renderAlt": "3D model of the Meraki Derma island stand: raised white floor, curved canopy, product shelves, LED wall and curved reception desk",
+      "labelL": "3D concept",
+      "labelR": "SAUDI Beauty",
+      "rangeLabel": "Reveal render or real photo",
+      "fine": "The 3D model on the left was built for this page from the stand’s plan and renders. You can walk around it on the SAUDI Beauty project page."
+    },
+    "services": {
+      "kicker": "Services",
+      "title": "Everything the floor <span class=\"script\">needs</span>",
+      "sub": "One brief, one team, one accountable partner, from concept render to the final dismantle.",
+      "items": [
+        {
+          "title": "Exhibition stand design",
+          "text": "Concepts built around your goals, footfall and the hall’s sightlines."
+        },
+        {
+          "title": "3D visualization",
+          "text": "Photoreal renders and walk-arounds before a single panel is cut."
+        },
+        {
+          "title": "Fabrication &amp; build",
+          "text": "Joinery, CNC, finishing and on-site install by our crew."
+        },
+        {
+          "title": "LED &amp; AV",
+          "text": "LED walls, screens, sound and lighting design, plus the content loop."
+        },
+        {
+          "title": "Branding &amp; graphics",
+          "text": "Backlit logos, large-format print and wayfinding that stays on-brand."
+        },
+        {
+          "title": "Event marketing &amp; promotion",
+          "text": "Pre-show campaigns, social, invitations and on-site content capture."
+        },
+        {
+          "title": "International events",
+          "text": "Shows and summits abroad: logistics, local partners, freight and crew."
+        },
+        {
+          "title": "Custom / private events",
+          "text": "Launches, galas and private gatherings designed end to end."
+        },
+        {
+          "title": "Hospitality &amp; Hostesses",
+          "text": "Hospitality service, hostesses and ushers, and reception staff who welcome and guide your guests."
+        },
+        {
+          "title": "Event Reels &amp; Coverage",
+          "text": "Reels shooting, photo and video coverage, edited for your social media."
+        }
+      ]
+    },
+    "process": {
+      "kicker": "Process",
+      "title": "Brief to <span class=\"script\">dismantle</span>",
+      "sub": "Six clear stages, one project lead. You always know what happens next.",
+      "steps": [
+        {
+          "title": "Brief",
+          "text": "Goals, floor plan, rules of the venue, budget and dates."
+        },
+        {
+          "title": "3D Concept",
+          "text": "Renders and a walk-around you can comment on."
+        },
+        {
+          "title": "Production",
+          "text": "Shop drawings, fabrication, print and AV prep."
+        },
+        {
+          "title": "Install",
+          "text": "Our crew builds, lights and tests on site."
+        },
+        {
+          "title": "Show day",
+          "text": "On-call support, content and live coverage."
+        },
+        {
+          "title": "Dismantle",
+          "text": "Clean teardown, storage or reuse of key pieces."
+        }
+      ]
+    },
+    "stats": [
+      {
+        "count": 35,
+        "suffix": "+",
+        "label": "Successful Events"
+      },
+      {
+        "count": 5,
+        "suffix": "+",
+        "label": "Countries"
+      }
+    ],
+    "info": {
+      "kicker": "About EVENTS HUB",
+      "title": "Exhibition stand design in <span class=\"script\">Syria and worldwide</span>",
+      "paragraphs": [
+        "EVENTS HUB is the exhibitions and events studio of Dash Marketing. From Damascus, we design and build exhibition stands for Syrian and international shows: a 3D concept first, then fabrication, LED and AV, installation and show-day support.",
+        "Our portfolio includes stands at HiTech, SYRPETRO, TEXPO and DAMPHAD in Damascus, GITEX in Dubai, World Defense Show in Riyadh, ICT in Cairo, and ISS in Johannesburg and Kuala Lumpur."
+      ],
+      "faqTitle": "Quick answers",
+      "faq": [
+        {
+          "q": "Who designs and builds exhibition stands in Syria?",
+          "a": "EVENTS HUB by Dash Marketing designs and builds exhibition stands in Syria from Damascus, with stands built at HiTech, SYRPETRO, TEXPO and DAMPHAD."
+        },
+        {
+          "q": "Can you build stands for international exhibitions?",
+          "a": "Yes. The team has produced stands in Dubai, Riyadh, Cairo, Johannesburg and Kuala Lumpur and coordinates logistics, local partners and installation."
+        },
+        {
+          "q": "What does exhibition stand design include?",
+          "a": "A concept, a 3D visualization, fabrication, branding, LED and AV, installation and show-day support, under one contract."
+        },
+        {
+          "q": "How do I get a quote?",
+          "a": "Use the quote form below or message +963 983 639 859 on WhatsApp with the show name, dates and stand size."
+        }
+      ],
+      "guidesTitle": "Guides"
+    },
+    "quote": {
+      "kicker": "Get a quote",
+      "title": "Let’s ignite your <span class=\"script\">next show</span>",
+      "sub": "Share the basics. Our team replies with questions, a concept direction and a timeline.",
+      "points": [
+        "3D concept before production",
+        "Design, build, AV and promotion in one contract",
+        "Local and international shows"
+      ],
+      "waInline": "Chat on WhatsApp",
+      "offices": "Damascus, Syria · Atlanta, Georgia USA · New Cairo, Egypt",
+      "form": {
+        "name": "Name",
+        "namePh": "Your name",
+        "company": "Company",
+        "companyPh": "Brand / company",
+        "email": "Email",
+        "emailPh": "you@company.com",
+        "phone": "Phone / WhatsApp",
+        "phonePh": "+963 …",
+        "type": "Project type",
+        "types": [
+          "Exhibition stand",
+          "International event",
+          "Custom / private event",
+          "Branding & AV only"
+        ],
+        "size": "Stand type / size",
+        "sizeGroups": [
+          {
+            "options": [
+              {
+                "value": "",
+                "label": "Not sure yet"
+              }
+            ]
+          },
+          {
+            "label": "Stand type",
+            "options": [
+              {
+                "value": "inline-row",
+                "label": "Inline / Row Stand"
+              },
+              {
+                "value": "corner",
+                "label": "Corner Stand"
+              },
+              {
+                "value": "semi-island",
+                "label": "Semi-island Stand"
+              },
+              {
+                "value": "island-stand",
+                "label": "Island Stand"
+              }
+            ]
+          },
+          {
+            "label": "Size",
+            "options": [
+              {
+                "value": "3x3",
+                "label": "3 × 3 m"
+              },
+              {
+                "value": "6x3",
+                "label": "6 × 3 m"
+              },
+              {
+                "value": "6x6",
+                "label": "6 × 6 m"
+              },
+              {
+                "value": "custom",
+                "label": "Custom size…"
+              }
+            ]
+          }
+        ],
+        "customSize": "Your booth size",
+        "customSizePh": "e.g. 10 × 7 m",
+        "event": "Exhibition / event",
+        "eventPh": "Show name & city",
+        "dates": "Show dates",
+        "datesPh": "e.g. May 2027",
+        "msg": "Anything else?",
+        "msgPh": "Goals, references, budget range…",
+        "send": "Send via WhatsApp"
+      },
+      "wa": {
+        "hi": "Hi EVENTS HUB, I'd like a quote.",
+        "fields": {
+          "name": "Name",
+          "company": "Company",
+          "email": "Email",
+          "phone": "Phone",
+          "type": "Type",
+          "event": "Event",
+          "dates": "Dates"
+        },
+        "boothLine": "Booth: {size} · accent {accent} · {mods}",
+        "boothSize": "Booth size: {v}",
+        "needName": "Please add your name first.",
+        "needCustomSize": "Please enter your booth size.",
+        "opening": "Opening WhatsApp with your details…",
+        "carryTitle": "Your configured booth",
+        "accentWord": "accent"
+      }
+    },
+    "footer": {
+      "big": "We don’t just build stands. <span class=\"script\">We’re your partners in success.</span>",
+      "cta": "Start a project",
+      "blurb": "The events &amp; exhibitions studio of <a class=\"u\" href=\"https://dashmarketing.us/\" target=\"_blank\" rel=\"noopener\">Dash Marketing</a>.",
+      "explore": "Explore",
+      "contact": "Contact",
+      "whatsapp": "WhatsApp",
+      "officesTitle": "Offices",
+      "offices": [
+        "Damascus, Syria",
+        "Atlanta, Georgia USA",
+        "New Cairo, Egypt"
+      ],
+      "guides": "Guides",
+      "follow": "Follow",
+      "social": {
+        "instagram": "Instagram",
+        "facebook": "Facebook",
+        "linkedin": "LinkedIn",
+        "youtube": "YouTube"
+      }
+    },
+    "waFloat": "Chat with Dash on WhatsApp",
+    "project": {
+      "moreKicker": "More work",
+      "arrow": "→",
+      "lightbox": {
+        "label": "Project photo",
+        "close": "Close",
+        "prev": "Previous",
+        "next": "Next"
+      }
+    },
+    "pagesUi": {
+      "crumbsLabel": "Breadcrumb",
+      "home": "EVENTS HUB",
+      "relatedKicker": "Keep reading",
+      "go": "→",
+      "viewProject": "View project →"
+    },
+    "notFound": {
+      "title": "Page not found | EVENTS HUB",
+      "eyebrow": "Error 404",
+      "heading": "This page does not exist",
+      "text": "The link may be old or mistyped. Start from the homepage or pick one of our guides below.",
+      "home": "Back to the homepage"
+    }
+  },
+  "ar": {
+    "lang": "ar",
+    "dir": "rtl",
+    "locale": "ar_SY",
+    "altLocale": "en_US",
+    "meta": {
+      "title": "تصميم أجنحة المعارض في سوريا والعالم | EVENTS HUB",
+      "description": "EVENTS HUB من داش ماركتنغ: تصميم وتنفيذ أجنحة المعارض السورية والدولية، تصوّر ثلاثي الأبعاد، تصنيع، شاشات LED. دمشق، دبي، الرياض، القاهرة.",
+      "ogTitle": "تصميم أجنحة المعارض في سوريا والعالم | EVENTS HUB"
+    },
+    "skip": "تخطَّ إلى المحتوى",
+    "loaderSub": "نبني جناحك",
+    "header": {
+      "logoLabel": "EVENTS HUB من داش ماركتنغ، الرئيسية",
+      "navLabel": "القائمة الرئيسية",
+      "nav": {
+        "configure": "ابنِ جناحك",
+        "projects": "أعمالنا",
+        "services": "خدماتنا",
+        "process": "مراحل العمل",
+        "contact": "تواصل معنا"
+      },
+      "langLabel": "اللغة",
+      "cta": "اطلب عرض سعر",
+      "openMenu": "فتح القائمة"
+    },
+    "hero": {
+      "canvasLabel": "جناح معرض تفاعلي ثلاثي الأبعاد. اسحب للاستكشاف.",
+      "fallbackAlt": "تصور ثلاثي الأبعاد لجناح معرض من EVENTS HUB بمكتب استقبال منحنٍ وجدار LED ومكعب شعار معلّق",
+      "hotspots": [
+        {
+          "anchor": "desk",
+          "title": "الاستقبال",
+          "body": "مكتب استقبال منحنٍ بسلاسة، بشريط LED مقسوم وشعار مضاء من الخلف. يُقطع بالـCNC ويُغلَّف ويُشطَّب في ورشتنا. هو أول مصافحة لجناحك."
+        },
+        {
+          "anchor": "ledwall",
+          "title": "شاشة LED",
+          "body": "جدار شاشات LED معياري بمقاس يناسب زوايا الرؤية في جناحك. وننتج أيضاً محتوى العرض: أفلام المنتجات والموشن غرافيك والبث المباشر."
+        },
+        {
+          "anchor": "kiosks",
+          "title": "PODs",
+          "body": "أعمدة عرض بشاشات ورفوف زجاجية وهوية الشركاء، وكل واحد منها منصة صغيرة لمنتج أو شريك."
+        },
+        {
+          "anchor": "lighting",
+          "title": "إضاءة الهوية",
+          "body": "خطوط LED متدفقة وواجهات مضاءة من الخلف وشريط دافئ على حافة الأرضية يجذب الزوار من الممر. نصمّم الإضاءة ضمن التصور ثلاثي الأبعاد، ولا نضيفها في الموقع."
+        }
+      ],
+      "cardKicker": "تشريح الجناح",
+      "cardClose": "إغلاق",
+      "cardLink": "خصّص جناحك ←",
+      "eyebrow": "EVENTS HUB · استوديو المعارض والفعاليات",
+      "title": "أجنحة <span class=\"script\">تُشعل</span><br>أرض المعرض",
+      "lede": "لا نكتفي ببناء الأجنحة، نحن نُشعل العلامات التجارية. تصميم الأجنحة، التصور ثلاثي الأبعاد، التصنيع، شاشات LED والصوتيات والمرئيات، الضيافة، وإنتاج الفعاليات الدولية، كل ذلك من فريق واحد.",
+      "ctaBuild": "ابنِ جناحك",
+      "ctaQuote": "اطلب عرض سعر",
+      "hint": "اسحب للاستكشاف · المس النقاط التفاعلية",
+      "scrollCue": "مرّر للأسفل"
+    },
+    "marquee": [
+      "أجنحة المعارض",
+      "التصور ثلاثي الأبعاد",
+      "التصنيع والتنفيذ",
+      "شاشات LED والصوتيات",
+      "الفعاليات الدولية",
+      "الفعاليات الخاصة",
+      "الضيافة والمضيفات",
+      "ريلز الفعاليات"
+    ],
+    "intro": {
+      "kicker": "الاستوديو",
+      "statement": "من أول فكرة مرسومة حتى آخر برغي في يوم المعرض، يصمّم EVENTS HUB ويبني ويدير المساحات التي تلتقي فيها علامتك بجمهورها: <span class=\"hl\">أجنحة ومعارض وفعاليات</span> يدخلها الناس ولا يمرّون بجانبها."
+    },
+    "config": {
+      "kicker": "ابنِ جناحك",
+      "title": "ارسم جناحك <span class=\"script\">مباشرةً</span>",
+      "sub": "اختر المساحة ولون العلامة والعناصر التي تحتاجها. يتحدّث المجسّم ثلاثي الأبعاد فوراً، ثم نرسل المواصفات مباشرة إلى فريقنا.",
+      "canvasLabel": "معاينة ثلاثية الأبعاد لجناحك",
+      "fallbackAlt": "معاينة الجناح",
+      "tip": "اسحب للتدوير · مرّر أو اقرص للتقريب",
+      "dragHint": "اسحب العناصر لإعادة ترتيبها",
+      "reset": "إعادة ضبط الترتيب",
+      "legends": [
+        "1 · مساحة الجناح",
+        "2 · لون العلامة",
+        "3 · العناصر"
+      ],
+      "sizeButtons": {
+        "3x3": "3×3",
+        "6x3": "6×3",
+        "6x6": "6×6",
+        "island": "جزيرة"
+      },
+      "swatches": [
+        {
+          "value": "#BEFA02",
+          "title": "أخضر داش"
+        },
+        {
+          "value": "#18E0FF",
+          "title": "سماوي كهربائي"
+        },
+        {
+          "value": "#FF3B3B",
+          "title": "أحمر"
+        },
+        {
+          "value": "#FFB020",
+          "title": "عنبري"
+        },
+        {
+          "value": "#A35BFF",
+          "title": "بنفسجي"
+        }
+      ],
+      "customTitle": "لون مخصص",
+      "customLabel": "لون مخصص",
+      "modules": {
+        "desk": "مكتب استقبال",
+        "ledwall": "شاشة LED",
+        "kiosks": "PODs",
+        "sign": "لافتة معلّقة",
+        "meeting": "ركن اجتماعات"
+      },
+      "request": "اطلب هذا الجناح ←",
+      "fine": "معاينة تصورية فقط. التصميم النهائي والمواد والأسعار تأتي من فريق التصميم ثلاثي الأبعاد بعد استلام طلبك.",
+      "summary": {
+        "size": "المساحة",
+        "accent": "اللون",
+        "modules": "العناصر",
+        "shellOnly": "الهيكل فقط",
+        "sep": "، ",
+        "sizes": {
+          "3x3": "3 × 3 م · زاوية",
+          "6x3": "6 × 3 م · زاوية",
+          "6x6": "6 × 6 م · زاوية",
+          "island": "جزيرة · أربعة جوانب مفتوحة"
+        }
+      }
+    },
+    "showcase": {
+      "kicker": "أعمال مختارة",
+      "title": "صَمِّم. أُضيء. <span class=\"script\">انطلق.</span>",
+      "sub": "دمشق · دبي · القاهرة · الرياض · جدة · جوهانسبرغ · كوالالمبور",
+      "go": "عرض المشروع ←",
+      "cta": {
+        "script": "علامتك",
+        "title": "جناحك القادم في المعرض؟",
+        "text": "أرسل مخطط الأرضية وتواريخ المعرض، ونعود إليك بتوجّه للتصميم.",
+        "button": "ابدأ طلبك"
+      }
+    },
+    "r2r": {
+      "kicker": "من التصور إلى الواقع",
+      "title": "ما توافق عليه <span class=\"script\">هو ما تحصل عليه</span>",
+      "sub": "كل جناح يبدأ بتصميم ثلاثي الأبعاد يمكنك التجوّل فيه. حرّك المقبض: على اليسار النموذج ثلاثي الأبعاد لجناح SAUDI Beauty، وعلى اليمين جناح SAUDI Beauty نفسه.",
+      "realAlt": "جناح جزيرة بمساحة 70 م² لشركة Meraki Derma في جدة، المنظر الأمامي",
+      "renderAlt": "نموذج ثلاثي الأبعاد لجناح الجزيرة Meraki Derma: أرضية بيضاء مرتفعة ومظلة منحنية ورفوف منتجات وجدار LED ومكتب استقبال منحنٍ",
+      "labelL": "تصور ثلاثي الأبعاد",
+      "labelR": "SAUDI Beauty",
+      "rangeLabel": "اكشف التصور أو الصورة الحقيقية",
+      "fine": "النموذج ثلاثي الأبعاد على اليسار مبني لهذه الصفحة انطلاقاً من مخطط الجناح وصوره. يمكنك التجوّل حوله في صفحة مشروع SAUDI Beauty."
+    },
+    "services": {
+      "kicker": "خدماتنا",
+      "title": "كل ما يحتاجه جناحك <span class=\"script\">في المعرض</span>",
+      "sub": "ملف واحد، وفريق واحد، وشريك واحد مسؤول، من التصور الأول حتى تفكيك الجناح.",
+      "items": [
+        {
+          "title": "تصميم أجنحة المعارض",
+          "text": "مفاهيم تصميم مبنية على أهدافك وحركة الزوار وزوايا الرؤية داخل القاعة."
+        },
+        {
+          "title": "التصور ثلاثي الأبعاد",
+          "text": "صور واقعية وجولات افتراضية قبل قصّ أي لوح."
+        },
+        {
+          "title": "التصنيع والتنفيذ",
+          "text": "نجارة وCNC وتشطيب وتركيب في الموقع على يد طاقمنا."
+        },
+        {
+          "title": "شاشات LED والصوتيات والمرئيات",
+          "text": "جدران LED وشاشات وصوتيات وتصميم إضاءة، مع محتوى العرض."
+        },
+        {
+          "title": "الهوية والمطبوعات",
+          "text": "شعارات مضاءة ومطبوعات كبيرة ولوحات إرشاد تحافظ على هوية علامتك."
+        },
+        {
+          "title": "التسويق والترويج للفعاليات",
+          "text": "حملات ما قبل المعرض، ومنصات التواصل، والدعوات، وتوثيق المحتوى في الموقع."
+        },
+        {
+          "title": "الفعاليات الدولية",
+          "text": "معارض وقمم خارج البلاد: لوجستيات وشركاء محليون وشحن وطواقم."
+        },
+        {
+          "title": "الفعاليات الخاصة والمخصّصة",
+          "text": "إطلاقات وحفلات وتجمعات خاصة نصمّمها وننفّذها من الفكرة حتى الختام."
+        },
+        {
+          "title": "الضيافة والمضيفات",
+          "text": "خدمة ضيافة، ومضيفات ومنظّمو استقبال، وطاقم استقبال يرحّب بضيوفك ويرشدهم."
+        },
+        {
+          "title": "ريلز الفعاليات والتغطية",
+          "text": "تصوير ريلز، وتغطية بالصور والفيديو، ومونتاج جاهز لمنصات التواصل."
+        }
+      ]
+    },
+    "process": {
+      "kicker": "مراحل العمل",
+      "title": "من الطلب إلى <span class=\"script\">التفكيك</span>",
+      "sub": "ست مراحل واضحة ومسؤول مشروع واحد. تعرف دائماً ما الخطوة التالية.",
+      "steps": [
+        {
+          "title": "الطلب",
+          "text": "الأهداف، مخطط الأرضية، شروط القاعة، الميزانية والمواعيد."
+        },
+        {
+          "title": "التصور ثلاثي الأبعاد",
+          "text": "تصاميم وجولة افتراضية يمكنك التعليق عليها."
+        },
+        {
+          "title": "الإنتاج",
+          "text": "مخططات تنفيذية وتصنيع وطباعة وتجهيز الصوتيات والمرئيات."
+        },
+        {
+          "title": "التركيب",
+          "text": "يبني طاقمنا الجناح ويضيئه ويختبره في الموقع."
+        },
+        {
+          "title": "يوم المعرض",
+          "text": "دعم فوري، ومحتوى، وتغطية مباشرة."
+        },
+        {
+          "title": "التفكيك",
+          "text": "تفكيك منظّم، وتخزين القطع المهمة أو إعادة استخدامها."
+        }
+      ]
+    },
+    "stats": [
+      {
+        "count": 35,
+        "suffix": "+",
+        "label": "فعالية ناجحة"
+      },
+      {
+        "count": 5,
+        "suffix": "+",
+        "label": "دول"
+      }
+    ],
+    "info": {
+      "kicker": "عن EVENTS HUB",
+      "title": "تصميم أجنحة المعارض <span class=\"script\">في سوريا والعالم</span>",
+      "paragraphs": [
+        "EVENTS HUB هي استوديو المعارض والفعاليات التابع لداش ماركتنغ. من دمشق نصمّم أجنحة المعارض السورية والدولية وننفّذها: تصوّر ثلاثي الأبعاد أولاً، ثم التصنيع وشاشات LED والصوتيات والتركيب ودعم يوم المعرض.",
+        "تضم أعمالنا أجنحة في معارض HiTech وSYRPETRO وTEXPO وDAMPHAD في دمشق، وGITEX في دبي، وWorld Defense Show في الرياض، وICT في القاهرة، وISS في جوهانسبرغ وكوالالمبور."
+      ],
+      "faqTitle": "إجابات سريعة",
+      "faq": [
+        {
+          "q": "من يصمّم وينفّذ أجنحة المعارض في سوريا؟",
+          "a": "تصمّم EVENTS HUB من داش ماركتنغ أجنحة المعارض في سوريا وتنفّذها من دمشق، وقد نفّذت أجنحة في معارض HiTech وSYRPETRO وTEXPO وDAMPHAD."
+        },
+        {
+          "q": "هل تنفّذون أجنحة للمعارض الدولية؟",
+          "a": "نعم. نفّذ الفريق أجنحة في دبي والرياض والقاهرة وجوهانسبرغ وكوالالمبور، وينسّق اللوجستيات والشركاء المحليين والتركيب."
+        },
+        {
+          "q": "ماذا يشمل تصميم جناح المعرض؟",
+          "a": "فكرة وتصوّر ثلاثي الأبعاد وتصنيع وهوية وشاشات LED وصوتيات وتركيب ودعم يوم المعرض، بعقد واحد."
+        },
+        {
+          "q": "كيف أحصل على عرض سعر؟",
+          "a": "استخدم نموذج الطلب أدناه أو راسل الرقم +963 983 639 859 على واتساب مع اسم المعرض والتواريخ ومساحة الجناح."
+        }
+      ],
+      "guidesTitle": "أدلة"
+    },
+    "quote": {
+      "kicker": "اطلب عرض سعر",
+      "title": "لنُشعل <span class=\"script\">معرضك القادم</span>",
+      "sub": "شاركنا الأساسيات، وسيرد فريقنا بأسئلة وتوجّه للتصميم وجدول زمني.",
+      "points": [
+        "تصور ثلاثي الأبعاد قبل الإنتاج",
+        "التصميم والتنفيذ والصوتيات والمرئيات والترويج في عقد واحد",
+        "معارض محلية ودولية"
+      ],
+      "waInline": "تواصل عبر واتساب",
+      "offices": "دمشق، سوريا · أتلانتا، جورجيا، الولايات المتحدة · القاهرة الجديدة، مصر",
+      "form": {
+        "name": "الاسم",
+        "namePh": "اسمك",
+        "company": "الشركة",
+        "companyPh": "العلامة التجارية / الشركة",
+        "email": "البريد الإلكتروني",
+        "emailPh": "you@company.com",
+        "phone": "الهاتف / واتساب",
+        "phonePh": "+963 …",
+        "type": "نوع المشروع",
+        "types": [
+          "جناح معرض",
+          "فعالية دولية",
+          "فعالية خاصة / مخصّصة",
+          "الهوية والصوتيات والمرئيات فقط"
+        ],
+        "size": "نوع الجناح / المساحة",
+        "sizeGroups": [
+          {
+            "options": [
+              {
+                "value": "",
+                "label": "لم أحدد بعد"
+              }
+            ]
+          },
+          {
+            "label": "نوع الجناح",
+            "options": [
+              {
+                "value": "inline-row",
+                "label": "جناح صفّي"
+              },
+              {
+                "value": "corner",
+                "label": "جناح زاوية"
+              },
+              {
+                "value": "semi-island",
+                "label": "جناح شبه جزيرة"
+              },
+              {
+                "value": "island-stand",
+                "label": "جناح جزيرة"
+              }
+            ]
+          },
+          {
+            "label": "المساحة",
+            "options": [
+              {
+                "value": "3x3",
+                "label": "3 × 3 م"
+              },
+              {
+                "value": "6x3",
+                "label": "6 × 3 م"
+              },
+              {
+                "value": "6x6",
+                "label": "6 × 6 م"
+              },
+              {
+                "value": "custom",
+                "label": "مساحة مخصّصة…"
+              }
+            ]
+          }
+        ],
+        "customSize": "مساحة جناحك",
+        "customSizePh": "مثال: 10 × 7 م",
+        "event": "المعرض / الفعالية",
+        "eventPh": "اسم المعرض والمدينة",
+        "dates": "تواريخ المعرض",
+        "datesPh": "مثال: أيار 2027",
+        "msg": "هل من تفاصيل أخرى؟",
+        "msgPh": "الأهداف، مراجع، حدود الميزانية…",
+        "send": "أرسل عبر واتساب"
+      },
+      "wa": {
+        "hi": "مرحباً EVENTS HUB، أودّ الحصول على عرض سعر.",
+        "fields": {
+          "name": "الاسم",
+          "company": "الشركة",
+          "email": "البريد الإلكتروني",
+          "phone": "الهاتف",
+          "type": "نوع المشروع",
+          "event": "المعرض / الفعالية",
+          "dates": "التواريخ"
+        },
+        "boothLine": "الجناح: {size} · اللون {accent} · العناصر: {mods}",
+        "boothSize": "مساحة الجناح: {v}",
+        "needName": "يرجى كتابة اسمك أولاً.",
+        "needCustomSize": "يرجى إدخال مساحة الجناح.",
+        "opening": "جارٍ فتح واتساب مع بياناتك…",
+        "carryTitle": "جناحك المُعدّ",
+        "accentWord": "اللون"
+      }
+    },
+    "footer": {
+      "big": "لا نبني الأجنحة فحسب. <span class=\"script\">نحن شركاؤكم في النجاح</span>",
+      "cta": "ابدأ مشروعك",
+      "brandDir": "ltr",
+      "blurb": "استوديو المعارض والفعاليات التابع لـ<a class=\"u\" href=\"https://dashmarketing.us/\" target=\"_blank\" rel=\"noopener\">داش ماركتنغ</a>.",
+      "explore": "استكشف",
+      "contact": "تواصل معنا",
+      "whatsapp": "واتساب",
+      "officesTitle": "مقارّنا",
+      "offices": [
+        "دمشق، سوريا",
+        "أتلانتا، جورجيا، الولايات المتحدة",
+        "القاهرة الجديدة، مصر"
+      ],
+      "guides": "أدلة",
+      "follow": "تابعنا",
+      "social": {
+        "instagram": "إنستغرام",
+        "facebook": "فيسبوك",
+        "linkedin": "لينكدإن",
+        "youtube": "يوتيوب"
+      }
+    },
+    "waFloat": "تواصل مع داش عبر واتساب",
+    "project": {
+      "moreKicker": "المزيد من الأعمال",
+      "arrow": "←",
+      "lightbox": {
+        "label": "صورة المشروع",
+        "close": "إغلاق",
+        "prev": "السابق",
+        "next": "التالي"
+      }
+    },
+    "pagesUi": {
+      "crumbsLabel": "مسار التنقل",
+      "home": "EVENTS HUB",
+      "relatedKicker": "تابع القراءة",
+      "go": "←",
+      "viewProject": "عرض المشروع ←"
+    },
+    "notFound": {
+      "title": "الصفحة غير موجودة | EVENTS HUB",
+      "eyebrow": "خطأ 404",
+      "heading": "هذه الصفحة غير موجودة",
+      "text": "قد يكون الرابط قديماً أو مكتوباً بشكل خاطئ. ابدأ من الصفحة الرئيسية أو اختر أحد أدلتنا أدناه.",
+      "home": "العودة إلى الصفحة الرئيسية"
+    }
+  }
+}

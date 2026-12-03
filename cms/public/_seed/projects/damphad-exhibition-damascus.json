@@ -1,0 +1,335 @@
+{
+  "slug": "damphad-exhibition-damascus",
+  "order": 5,
+  "published": true,
+  "status": "accomplished",
+  "en": {
+    "slug": "damphad-exhibition-damascus",
+    "lang": "en",
+    "seo": {
+      "title": "DAMPHAD Exhibition - Damascus | Miamed | EVENTS HUB",
+      "description": "Miamed stand by Dash Marketing at DAMPHAD Exhibition - Damascus: reception counter, digital screen, roll-up banners, branded merchandise, and a 30 sqm stand design.",
+      "image": {
+        "src": "photos/damphad-exhibition-damascus/miamed-booth-counter.jpg",
+        "alt": "Miamed reception counter at DAMPHAD Exhibition - Damascus: white counter with the Miamed mark, a portrait digital screen, two roll-up banners and a side table on red carpet",
+        "width": 1024,
+        "height": 512
+      },
+      "breadcrumbName": "DAMPHAD Exhibition - Damascus"
+    },
+    "crumbs": {
+      "label": "Breadcrumb",
+      "home": "EVENTS HUB",
+      "projects": "Projects",
+      "current": "DAMPHAD Exhibition - Damascus"
+    },
+    "hero": {
+      "eyebrow": "Accomplished · Exhibition stand",
+      "title": "DAMPHAD Exhibition - Damascus",
+      "lede": "Miamed stand by Dash Marketing at DAMPHAD Exhibition - Damascus.",
+      "specsLabel": "Accomplished",
+      "specs": [
+        {
+          "label": "Status",
+          "value": "Accomplished"
+        },
+        {
+          "label": "Event",
+          "value": "DAMPHAD Exhibition"
+        },
+        {
+          "label": "City",
+          "value": "Damascus"
+        }
+      ]
+    },
+    "galleryLabel": "DAMPHAD Exhibition Damascus photos and stand design",
+    "gallery": [
+      {
+        "src": "photos/damphad-exhibition-damascus/miamed-booth-counter.jpg",
+        "alt": "Miamed reception counter at DAMPHAD Exhibition - Damascus: white counter with the Miamed mark, a portrait digital screen, two roll-up banners and a side table on red carpet",
+        "width": 1024,
+        "height": 512,
+        "layout": [
+          "full"
+        ],
+        "tag": "01 · Booth",
+        "title": "DAMPHAD Exhibition - Damascus",
+        "kind": "Miamed stand · Photo"
+      },
+      {
+        "src": "photos/damphad-exhibition-damascus/miamed-team.jpg",
+        "alt": "Six people at the Miamed stand during DAMPHAD Exhibition - Damascus, in front of roll-up banners, with table flags and an IV bag sample",
+        "width": 1024,
+        "height": 768,
+        "layout": [
+          "half"
+        ],
+        "tag": "02 · Team",
+        "title": "Team at the stand",
+        "kind": "Photo"
+      },
+      {
+        "src": "photos/damphad-exhibition-damascus/30sqm-stand-design.jpg",
+        "alt": "Miamed exhibition stand design sheet: 30 sqm, 6 m by 5 m, with front, side and top views, 4 m high, plus a materials key for white laminate, brand blue and wood floor",
+        "width": 1024,
+        "height": 682,
+        "layout": [
+          "full"
+        ],
+        "tag": "03 · Plan",
+        "title": "30 sqm stand, 6 m × 5 m",
+        "kind": "Design drawing"
+      },
+      {
+        "src": "photos/damphad-exhibition-damascus/miamed-branded-merchandise.jpg",
+        "alt": "Miamed branded merchandise: a wooden gift box, an IV bag, a mug and a shopping bag on a glass table",
+        "width": 1024,
+        "height": 576,
+        "layout": [
+          "half"
+        ],
+        "tag": "04 · Brand kit",
+        "title": "Bag, mug and gift box",
+        "kind": "Photo"
+      },
+      {
+        "src": "photos/damphad-exhibition-damascus/miamed-stand-renders.jpg",
+        "alt": "Two 3D renders of a Miamed exhibition stand: a curved booth reading Advancing healthcare through trust and innovation, and a rectangular booth reading Your partner in healthcare innovation",
+        "width": 1024,
+        "height": 576,
+        "layout": [
+          "full"
+        ],
+        "tag": "05 · Concepts",
+        "title": "Two stand concepts",
+        "kind": "3D render"
+      }
+    ],
+    "sections": [
+      {
+        "type": "materials",
+        "id": "p-incl",
+        "title": "What the stand includes",
+        "items": [
+          {
+            "title": "Reception counter",
+            "text": "White counter with the Miamed mark"
+          },
+          {
+            "title": "Digital screen",
+            "text": "Portrait screen between the two roll-up banners"
+          },
+          {
+            "title": "Roll-up banners",
+            "text": "Miamed banners for the team and the product lines"
+          },
+          {
+            "title": "Side table",
+            "text": "White cloth printed with the Miamed name"
+          },
+          {
+            "title": "Table dressing",
+            "text": "Two Miamed flags, an IV bag sample, and branded merchandise: a bag, a mug and a wooden gift box"
+          }
+        ],
+        "note": "Miamed is the brand on the stand. The last two images are a 30 sqm (6.00 m × 5.00 m) stand design, 4.00 m high: curved reception, a large LED screen, product shelves and an open meeting area, in white laminate, brand blue and a wood floor. They are a 3D render and a design drawing of that stand."
+      }
+    ],
+    "cta": {
+      "script": "your brand",
+      "title": "Next stand on the floor?",
+      "text": "Send the floor plan and show dates. We reply with a concept direction.",
+      "primary": "Start a brief",
+      "whatsapp": "Message us on WhatsApp",
+      "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20DAMPHAD%20Exhibition%20-%20Damascus%20stand%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
+    },
+    "more": [
+      {
+        "slug": "ict-exhibition-cairo",
+        "title": "ICT Exhibition - Cairo"
+      },
+      {
+        "slug": "gitex-exhibition-dubai",
+        "title": "GITEX Exhibition - Dubai"
+      }
+    ],
+    "card": {
+      "image": {
+        "src": "photos/damphad-exhibition-damascus/miamed-booth-counter.jpg",
+        "alt": "Miamed reception counter at DAMPHAD Exhibition - Damascus: white counter with the Miamed mark, a portrait digital screen, two roll-up banners and a side table on red carpet",
+        "width": 1024,
+        "height": 512
+      },
+      "tag": "Accomplished",
+      "title": "DAMPHAD Exhibition - Damascus",
+      "subtitle": "Miamed stand",
+      "blurb": "Exhibition stand in Damascus."
+    }
+  },
+  "ar": {
+    "slug": "damphad-exhibition-damascus",
+    "lang": "ar",
+    "seo": {
+      "title": "معرض DAMPHAD - دمشق | Miamed | EVENTS HUB",
+      "description": "جناح Miamed من داش ماركتنغ في معرض DAMPHAD - دمشق: مكتب استقبال وشاشة رقمية ولافتات رول أب ومواد دعائية وتصميم جناح بمساحة 30 م².",
+      "image": {
+        "src": "photos/damphad-exhibition-damascus/miamed-booth-counter.jpg",
+        "alt": "مكتب استقبال Miamed في معرض DAMPHAD - دمشق: مكتب أبيض بشعار Miamed وشاشة رقمية عمودية ولافتتا رول أب وطاولة جانبية على سجادة حمراء",
+        "width": 1024,
+        "height": 512
+      },
+      "breadcrumbName": "معرض DAMPHAD - دمشق"
+    },
+    "crumbs": {
+      "label": "مسار التنقل",
+      "home": "EVENTS HUB",
+      "projects": "أعمالنا",
+      "current": "معرض DAMPHAD - دمشق"
+    },
+    "hero": {
+      "eyebrow": "منجز · جناح معرض",
+      "title": "معرض <bdi dir=\"ltr\">DAMPHAD</bdi> - دمشق",
+      "lede": "جناح <bdi dir=\"ltr\">Miamed</bdi> من داش ماركتنغ في معرض <bdi dir=\"ltr\">DAMPHAD</bdi> - دمشق.",
+      "specsLabel": "منجز",
+      "specs": [
+        {
+          "label": "الحالة",
+          "value": "منجز"
+        },
+        {
+          "label": "المعرض",
+          "value": "DAMPHAD Exhibition",
+          "dir": "ltr"
+        },
+        {
+          "label": "المدينة",
+          "value": "دمشق"
+        }
+      ]
+    },
+    "galleryLabel": "صور معرض DAMPHAD في دمشق وتصميم الجناح",
+    "gallery": [
+      {
+        "src": "photos/damphad-exhibition-damascus/miamed-booth-counter.jpg",
+        "alt": "مكتب استقبال Miamed في معرض DAMPHAD - دمشق: مكتب أبيض بشعار Miamed وشاشة رقمية عمودية ولافتتا رول أب وطاولة جانبية على سجادة حمراء",
+        "width": 1024,
+        "height": 512,
+        "layout": [
+          "full"
+        ],
+        "tag": "01 · الجناح",
+        "title": "معرض DAMPHAD - دمشق",
+        "kind": "جناح Miamed · صورة"
+      },
+      {
+        "src": "photos/damphad-exhibition-damascus/miamed-team.jpg",
+        "alt": "ستة أشخاص عند جناح Miamed خلال معرض DAMPHAD - دمشق، أمام لافتات رول أب، مع أعلام على الطاولة وعيّنة كيس تسريب",
+        "width": 1024,
+        "height": 768,
+        "layout": [
+          "half"
+        ],
+        "tag": "02 · الفريق",
+        "title": "الفريق عند الجناح",
+        "kind": "صورة"
+      },
+      {
+        "src": "photos/damphad-exhibition-damascus/30sqm-stand-design.jpg",
+        "alt": "لوحة تصميم جناح Miamed: 30 م²، 6 م في 5 م، مع الواجهة والجانب والمسقط العلوي، بارتفاع 4 م، ومفتاح مواد للّامينيت الأبيض والأزرق والأرضية الخشبية",
+        "width": 1024,
+        "height": 682,
+        "layout": [
+          "full"
+        ],
+        "tag": "03 · مخطط",
+        "title": "جناح 30 م²، <span dir=\"ltr\">6 m × 5 m</span>",
+        "kind": "رسم تصميمي"
+      },
+      {
+        "src": "photos/damphad-exhibition-damascus/miamed-branded-merchandise.jpg",
+        "alt": "مواد دعائية لعلامة Miamed: صندوق خشبي وكيس تسريب وكوب وحقيبة تسوق على طاولة زجاجية",
+        "width": 1024,
+        "height": 576,
+        "layout": [
+          "half"
+        ],
+        "tag": "04 · المواد الدعائية",
+        "title": "حقيبة وكوب وصندوق",
+        "kind": "صورة"
+      },
+      {
+        "src": "photos/damphad-exhibition-damascus/miamed-stand-renders.jpg",
+        "alt": "تصوّران ثلاثيّا الأبعاد لجناح Miamed: جناح منحنٍ يحمل عبارة Advancing healthcare through trust and innovation، وجناح مستطيل يحمل عبارة Your partner in healthcare innovation",
+        "width": 1024,
+        "height": 576,
+        "layout": [
+          "full"
+        ],
+        "tag": "05 · التصوّرات",
+        "title": "تصوّران للجناح",
+        "kind": "تصوّر ثلاثي الأبعاد"
+      }
+    ],
+    "sections": [
+      {
+        "type": "materials",
+        "id": "p-incl",
+        "title": "ما يتضمنه الجناح",
+        "items": [
+          {
+            "title": "مكتب الاستقبال",
+            "text": "مكتب أبيض بشعار <bdi dir=\"ltr\">Miamed</bdi>"
+          },
+          {
+            "title": "شاشة رقمية",
+            "text": "شاشة عمودية بين لافتتَي الرول أب"
+          },
+          {
+            "title": "لافتات رول أب",
+            "text": "لافتات <bdi dir=\"ltr\">Miamed</bdi> للفريق وخطوط المنتجات"
+          },
+          {
+            "title": "طاولة جانبية",
+            "text": "غطاء أبيض مطبوع باسم <bdi dir=\"ltr\">Miamed</bdi>"
+          },
+          {
+            "title": "تجهيز الطاولة",
+            "text": "علمان لـ<bdi dir=\"ltr\">Miamed</bdi>، وعيّنة كيس تسريب، ومواد دعائية: حقيبة وكوب وصندوق خشبي"
+          }
+        ],
+        "note": "<bdi dir=\"ltr\">Miamed</bdi> هي العلامة على الجناح. الصورة الأولى لصحن الجامع الأموي في دمشق. الصورتان الأخيرتان تصميم جناح بمساحة 30 م² (<span dir=\"ltr\">6.00 m × 5.00 m</span>) بارتفاع <span dir=\"ltr\">4.00 m</span>: استقبال منحنٍ وشاشة LED كبيرة ورفوف منتجات وركن اجتماعات مفتوح، بلامينيت أبيض وأزرق العلامة وأرضية خشبية. هما تصوّر ثلاثي الأبعاد ورسم تصميمي لذلك الجناح."
+      }
+    ],
+    "cta": {
+      "script": "علامتك",
+      "title": "جناحك القادم في المعرض؟",
+      "text": "أرسل مخطط الأرضية وتواريخ المعرض، ونعود إليك بتوجّه للتصميم.",
+      "primary": "ابدأ طلبك",
+      "whatsapp": "راسلنا عبر واتساب",
+      "whatsappHref": "https://wa.me/963983639859?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20EVENTS%20HUB%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D9%85%D8%B9%D8%B1%D8%B6%20DAMPHAD%20%D9%81%D9%8A%20%D8%AF%D9%85%D8%B4%D9%82%20%D9%88%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AC%D9%86%D8%A7%D8%AD."
+    },
+    "more": [
+      {
+        "slug": "ict-exhibition-cairo",
+        "title": "معرض ICT - القاهرة"
+      },
+      {
+        "slug": "gitex-exhibition-dubai",
+        "title": "معرض GITEX - دبي"
+      }
+    ],
+    "card": {
+      "image": {
+        "src": "photos/damphad-exhibition-damascus/miamed-booth-counter.jpg",
+        "alt": "مكتب استقبال Miamed في معرض DAMPHAD - دمشق: مكتب أبيض بشعار Miamed وشاشة رقمية عمودية ولافتتا رول أب وطاولة جانبية على سجادة حمراء",
+        "width": 1024,
+        "height": 512
+      },
+      "tag": "منجز",
+      "title": "معرض DAMPHAD - دمشق",
+      "subtitle": "جناح Miamed",
+      "blurb": "جناح معرض في دمشق."
+    }
+  }
+}
