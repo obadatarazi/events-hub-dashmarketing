@@ -49,9 +49,9 @@ export function SiteHeader({ dict, page }: { dict: Dict; page: PageRef }) {
           {NAV.map((id) => <SiteLink key={id} href={hash(id)}>{label(id)}</SiteLink>)}
         </nav>
         <div className="lang-switch" role="group" aria-label={dict.header.langLabel}>
-          {(["en", "ar"] as const).map((l) => (
+          {(["ar", "en"] as const).map((l) => (
             <Link key={l} className={l === lang ? "is-on" : undefined} href={pathFor(l)} hrefLang={l} lang={l}
-              aria-current={l === lang ? "true" : undefined} title={l === "ar" && lang === "en" ? "العربية" : undefined}>
+              aria-current={l === lang ? "true" : undefined} title={l === "ar" ? "العربية" : "English"}>
               {l.toUpperCase()}
             </Link>
           ))}

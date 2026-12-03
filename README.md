@@ -10,10 +10,10 @@ The brand name on this site is **EVENTS HUB by Dash Marketing**. Use that wordin
 
 | Language | URL |
 | --- | --- |
-| English (default) | https://dashmarketing.us/events/ |
-| Arabic (RTL, Damascus-facing) | https://dashmarketing.us/events/ar/ |
-| Project pages (English) | `https://dashmarketing.us/events/projects/<slug>/` |
-| Project pages (Arabic) | `https://dashmarketing.us/events/ar/projects/<slug>/` |
+| Arabic (default, RTL, Damascus-facing) | https://dashmarketing.us/events/ |
+| English | https://dashmarketing.us/events/en/ |
+| Project pages (Arabic) | `https://dashmarketing.us/events/projects/<slug>/` |
+| Project pages (English) | `https://dashmarketing.us/events/en/projects/<slug>/` |
 
 The main Dash Marketing WordPress site lives at the domain root (`https://dashmarketing.us/`). This project is only the `/events` folder. Do not change files above that folder.
 
@@ -44,8 +44,9 @@ events-hub-dashmarketing/
 │   ├── public/               synced assets land here before build
 │   ├── out/                  static export (gitignored; deploy this)
 │   └── src/
-│       ├── app/(en)/…        English routes
-│       ├── app/(ar)/ar/…     Arabic routes
+│       ├── app/(ar)/…        Arabic routes (default, unprefixed)
+│       ├── app/(en)/en/…     English routes
+│       ├── app/(legacy)/ar/… old /ar URLs, redirect to Arabic
 │       ├── components/       layout, home, project, motion, 3D wrappers
 │       ├── content/          EN/AR dictionaries + typed project data
 │       ├── styles/           styles.css, rtl.css
@@ -100,11 +101,11 @@ Order on both the English and Arabic home pages:
 
 ## Bilingual setup
 
-Arabic is a second route tree under `/ar`, not a runtime translation.
+Arabic is the default route tree. English lives under `/en`. Copy is not swapped at runtime.
 
 | Piece | How it works |
 | --- | --- |
-| Routes | English: `/`, `/projects/<slug>/`. Arabic: `/ar/`, `/ar/projects/<slug>/` (all under basePath `/events`). |
+| Routes | Arabic: `/`, `/projects/<slug>/`. English: `/en/`, `/en/projects/<slug>/` (all under basePath `/events`). Old `/ar/…` URLs redirect to the Arabic pages. |
 | Copy | `src/content/dict/en.ts` and `ar.ts` for shared UI; `src/content/projects/en|ar/<slug>.ts` per job. |
 | Styles | Shared `styles.css`, then `rtl.css` on Arabic layouts. |
 | Fonts | Cairo on Arabic pages. `rtl.css` turns off letter-spacing and forced uppercase. |
@@ -176,7 +177,7 @@ Work in `web/`. The root `index.html` / `ar/` / `projects/` tree is a pre-conver
 1. Add photos under `assets/photos/<project-slug>/`.
 2. Add `web/src/content/projects/en/<slug>.ts` and `ar/<slug>.ts` (copy an existing job as the pattern).
 3. Register both in `web/src/content/projects/index.ts` (rail order).
-4. Run `npm run build` and check the new routes under `/events/projects/<slug>/` and `/events/ar/projects/<slug>/`.
+4. Run `npm run build` and check the new routes under `/events/projects/<slug>/` and `/events/en/projects/<slug>/`.
 
 Captions must stay honest: only show a brand as client work if the job was delivered. No em dashes in visitor copy.
 
@@ -193,7 +194,7 @@ cd web
 npm run dev
 ```
 
-Open `http://localhost:3000/events/` (English) and `http://localhost:3000/events/ar/` (Arabic).
+Open `http://localhost:3000/events/` (Arabic) and `http://localhost:3000/events/en/` (English).
 
 **Production-like static export:**
 
@@ -238,9 +239,10 @@ Rules:
 3. Back up the live `events` folder.
 4. Unpack / sync `web/out/` **inside** `public_html/events`, and ensure `.htaccess` is present.
 5. In a private window, tick off:
-   - `/events/` and `/events/ar/`
+   - `/events/` (Arabic) and `/events/en/`
    - `/events/#quote` and `/events/#projects`
-   - Several `/events/projects/<slug>/` pages and their `/ar/` twins
+   - Several `/events/projects/<slug>/` pages and their `/en/` twins
+   - `/events/ar/` still opens the Arabic home
    - Meraki 3D drag + view buttons
    - `/events/projects/` redirect back to Projects
 6. Check once on a real iPhone (Safari) and an Android phone.

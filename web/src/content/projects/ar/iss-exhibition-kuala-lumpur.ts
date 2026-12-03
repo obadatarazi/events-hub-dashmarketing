@@ -5,24 +5,24 @@ const project: Project = {
   "lang": "ar",
   "seo": {
     "title": "معرض ISS في كوالالمبور | EVENTS HUB",
-    "description": "جناح AGT في معرض ISS في كوالالمبور. مشروع من داش ماركتنغ: مكتب استقبال مضاء وشاشة LED وركن جلوس وجدار بخطوط دوائر.",
+    "description": "جناح AGT في معرض ISS في كوالالمبور: مكتب استقبال مضاء وشاشة LED وركن جلوس وجدار بخطوط دوائر.",
     "image": {
-      "src": "photos/iss-exhibition-kuala-lumpur/kuala-lumpur-skyline.jpg",
-      "alt": "أفق كوالالمبور عند الغسق: برجا بتروناس فوق المدينة وحديقة KLCC",
+      "src": "photos/iss-exhibition-kuala-lumpur/led-wall.jpg",
+      "alt": "شاشة LED تعرض AGT From Germany بجانب ركن جلوس أبيض وجدار بخطوط دوائر في معرض ISS في كوالالمبور",
       "width": 1024,
-      "height": 858
+      "height": 768
     },
-    "breadcrumbName": "معرض ISS، كوالالمبور"
+    "breadcrumbName": "معرض ISS - كوالالمبور"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "معرض ISS، كوالالمبور"
+    "current": "معرض ISS - كوالالمبور"
   },
   "hero": {
     "eyebrow": "منجز · معرض",
-    "title": "معرض <bdi dir=\"ltr\">ISS</bdi>",
+    "title": "معرض <bdi dir=\"ltr\">ISS</bdi> - كوالالمبور",
     "lede": "جناح AGT من داش ماركتنغ في معرض ISS في كوالالمبور.",
     "specsLabel": "منجز",
     "specs": [
@@ -48,16 +48,16 @@ const project: Project = {
   "galleryLabel": "صور معرض ISS في كوالالمبور",
   "gallery": [
     {
-      "src": "photos/iss-exhibition-kuala-lumpur/kuala-lumpur-skyline.jpg",
-      "alt": "أفق كوالالمبور عند الغسق: برجا بتروناس فوق المدينة وحديقة KLCC",
+      "src": "photos/iss-exhibition-kuala-lumpur/led-wall.jpg",
+      "alt": "شاشة LED تعرض AGT From Germany بجانب ركن جلوس أبيض وجدار بخطوط دوائر في معرض ISS في كوالالمبور",
       "width": 1024,
-      "height": 858,
+      "height": 768,
       "layout": [
         "full"
       ],
-      "tag": "01 · كوالالمبور",
+      "tag": "01 · شاشة LED",
       "title": "معرض ISS · كوالالمبور",
-      "kind": "المدينة"
+      "kind": "جناح AGT"
     },
     {
       "src": "photos/iss-exhibition-kuala-lumpur/agt-booth.jpg",
@@ -65,11 +65,23 @@ const project: Project = {
       "width": 1024,
       "height": 768,
       "layout": [
-        "full"
+        "half"
       ],
       "tag": "02 · الجناح كاملاً",
-      "title": "معرض ISS · كوالالمبور",
+      "title": "نظرة عامة على الجناح",
       "kind": "جناح AGT"
+    },
+    {
+      "src": "photos/iss-exhibition-kuala-lumpur/event-brand.png",
+      "alt": "هوية معرض ISS في كوالالمبور",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+        "half"
+      ],
+      "tag": "03 · هوية المعرض",
+      "title": "ISS Kuala Lumpur",
+      "kind": "لوحة هوية"
     },
     {
       "src": "photos/iss-exhibition-kuala-lumpur/reception.jpg",
@@ -77,22 +89,10 @@ const project: Project = {
       "width": 1024,
       "height": 768,
       "layout": [
-        "third"
+        "half"
       ],
-      "tag": "03 · الاستقبال",
+      "tag": "04 · الاستقبال",
       "title": "مكتب AGT المضاء",
-      "kind": "معرض ISS"
-    },
-    {
-      "src": "photos/iss-exhibition-kuala-lumpur/led-wall.jpg",
-      "alt": "شاشة LED تعرض AGT From Germany بجانب ركن جلوس أبيض وجدار بخطوط دوائر في معرض ISS في كوالالمبور",
-      "width": 1024,
-      "height": 768,
-      "layout": [
-        "third"
-      ],
-      "tag": "04 · شاشة LED",
-      "title": "AGT, from Germany",
       "kind": "معرض ISS"
     },
     {
@@ -101,7 +101,7 @@ const project: Project = {
       "width": 1024,
       "height": 768,
       "layout": [
-        "third"
+        "half"
       ],
       "tag": "05 · ركن الجلوس",
       "title": "ركن الاجتماعات",
@@ -139,7 +139,7 @@ const project: Project = {
           "text": "ألوان علم ألمانيا على حافة الجدار"
         }
       ],
-      "note": "AGT عميل لدى داش ماركتنغ. الصورة الأولى لأفق كوالالمبور. صور الجناح من جناح AGT في معرض ISS في كوالالمبور. شعارات الأجنحة المجاورة التي تظهر في الصور تعود إلى عارضين آخرين."
+      "note": "AGT عميل لدى داش ماركتنغ. صور الجناح من جناح AGT في معرض ISS في كوالالمبور. شعارات الأجنحة المجاورة التي تظهر في الصور تعود إلى عارضين آخرين."
     }
   ],
   "cta": {
@@ -153,30 +153,30 @@ const project: Project = {
   "more": [
     {
       "slug": "iss-exhibition-johannesburg",
-      "title": "معرض ISS، جوهانسبرغ"
+      "title": "معرض ISS - جوهانسبرغ"
     },
     {
       "slug": "ict-exhibition-cairo",
-      "title": "معرض ICT، القاهرة"
+      "title": "معرض ICT - القاهرة"
     },
     {
       "slug": "texpo-damascus",
-      "title": "معرض TEXPO، دمشق"
+      "title": "معرض TEXPO - دمشق"
     },
     {
       "slug": "meraki-derma-jeddah",
-      "title": "Meraki Derma، جدة"
+      "title": "SAUDI Beauty - جدة"
     }
   ],
   "card": {
     "image": {
-      "src": "photos/iss-exhibition-kuala-lumpur/kuala-lumpur-skyline.jpg",
-      "alt": "أفق كوالالمبور عند الغسق: برجا بتروناس فوق المدينة وحديقة KLCC",
+      "src": "photos/iss-exhibition-kuala-lumpur/led-wall.jpg",
+      "alt": "شاشة LED تعرض AGT From Germany بجانب ركن جلوس أبيض وجدار بخطوط دوائر في معرض ISS في كوالالمبور",
       "width": 1024,
-      "height": 858
+      "height": 768
     },
     "tag": "منجز",
-    "title": "معرض ISS · مشروع من داش ماركتنغ",
+    "title": "معرض ISS - كوالالمبور",
     "subtitle": "كوالالمبور",
     "blurb": "جناح AGT في معرض ISS في كوالالمبور."
   }

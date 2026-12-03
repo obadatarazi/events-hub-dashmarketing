@@ -7,3 +7,5 @@ web/public/assets/
 web/*.tsbuildinfo
 *.log
 .env*
+events-hub-deploy-*/
+events-hub-deploy-*.zip

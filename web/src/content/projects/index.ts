@@ -30,8 +30,8 @@ import ar_damphadExhibitionDamascus from "./ar/damphad-exhibition-damascus";
 
 /** Projects in homepage rail order. */
 export const projects: Record<Lang, Project[]> = {
-  en: [en_eventsHubProposedMockup, en_merakiDermaJeddah, en_texpoDamascus, en_texpoDamascusItServices, en_hitechDamascus, en_mannaiHitechDamascus, en_syrpetroDamascus, en_syrpetroDamascusAgt, en_worldDefenseShowRiyadh, en_ictExhibitionCairo, en_issExhibitionKualaLumpur, en_issExhibitionJohannesburg, en_gitexExhibitionDubai, en_damphadExhibitionDamascus],
-  ar: [ar_eventsHubProposedMockup, ar_merakiDermaJeddah, ar_texpoDamascus, ar_texpoDamascusItServices, ar_hitechDamascus, ar_mannaiHitechDamascus, ar_syrpetroDamascus, ar_syrpetroDamascusAgt, ar_worldDefenseShowRiyadh, ar_ictExhibitionCairo, ar_issExhibitionKualaLumpur, ar_issExhibitionJohannesburg, ar_gitexExhibitionDubai, ar_damphadExhibitionDamascus],
+  en: [en_eventsHubProposedMockup, en_gitexExhibitionDubai, en_hitechDamascus, en_syrpetroDamascus, en_damphadExhibitionDamascus, en_worldDefenseShowRiyadh, en_merakiDermaJeddah, en_texpoDamascusItServices, en_issExhibitionJohannesburg, en_texpoDamascus, en_syrpetroDamascusAgt, en_issExhibitionKualaLumpur, en_ictExhibitionCairo, en_mannaiHitechDamascus],
+  ar: [ar_eventsHubProposedMockup, ar_gitexExhibitionDubai, ar_hitechDamascus, ar_syrpetroDamascus, ar_damphadExhibitionDamascus, ar_worldDefenseShowRiyadh, ar_merakiDermaJeddah, ar_texpoDamascusItServices, ar_issExhibitionJohannesburg, ar_texpoDamascus, ar_syrpetroDamascusAgt, ar_issExhibitionKualaLumpur, ar_ictExhibitionCairo, ar_mannaiHitechDamascus],
 };
 
 export const projectSlugs = projects.en.map((p) => p.slug);

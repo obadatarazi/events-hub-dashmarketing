@@ -6,9 +6,9 @@ export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
 /** URL of a file in public/assets, for <img src> and other non-<Link> attributes. */
 export const asset = (path: string) => `${BASE_PATH}/assets/${path}`;
 
-/** Router paths (no basePath: next/link adds it). */
-export const homePath = (lang: Lang) => (lang === "ar" ? "/ar/" : "/");
-export const projectPath = (lang: Lang, slug: string) => `${lang === "ar" ? "/ar" : ""}/projects/${slug}/`;
+/** Router paths (no basePath: next/link adds it). Arabic is the default, unprefixed route. */
+export const homePath = (lang: Lang) => (lang === "en" ? "/en/" : "/");
+export const projectPath = (lang: Lang, slug: string) => `${lang === "en" ? "/en" : ""}/projects/${slug}/`;
 
 /** Absolute public URLs for canonical, hreflang and Open Graph tags. */
 export const absolute = (path: string) => `${SITE_URL}${path}`;

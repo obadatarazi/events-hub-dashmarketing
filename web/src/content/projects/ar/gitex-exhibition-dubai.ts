@@ -5,25 +5,25 @@ const project: Project = {
   "lang": "ar",
   "seo": {
     "title": "معرض GITEX في دبي | EVENTS HUB",
-    "description": "معرض GITEX في دبي. مشروع من داش ماركتنغ عبر EVENTS HUB: قاعة المعرض، وجناح حكومة دبي الذكية، وجدار علامات بتقنية LED، ودبي الذكية.",
+    "description": "معرض GITEX في دبي عبر EVENTS HUB: قاعة المعرض، وجناح حكومة دبي الذكية، وجدار علامات بتقنية LED، ودبي الذكية.",
     "image": {
-      "src": "photos/gitex-exhibition-dubai/dubai-skyline.jpg",
-      "alt": "أفق دبي عند الغسق: برج خليفة فوق المدينة والبحيرة عند قاعدته",
+      "src": "photos/gitex-exhibition-dubai/brand-led-wall.jpg",
+      "alt": "جدار علامات بإضاءة LED ملوّنة في معرض GITEX دبي يعرض PORT وEnergizer وprince وRazer وLUXA2 وIntel على سجادة بنفسجية",
       "width": 1024,
-      "height": 858
+      "height": 768
     },
-    "breadcrumbName": "معرض GITEX، دبي"
+    "breadcrumbName": "معرض GITEX - دبي"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "معرض GITEX، دبي"
+    "current": "معرض GITEX - دبي"
   },
   "hero": {
     "eyebrow": "منجز · معرض",
-    "title": "معرض <bdi dir=\"ltr\">GITEX</bdi>",
-    "lede": "مشروع من داش ماركتنغ. معرض GITEX. دبي.",
+    "title": "معرض <bdi dir=\"ltr\">GITEX</bdi> - دبي",
+    "lede": "معرض GITEX. دبي.",
     "specsLabel": "منجز",
     "specs": [
       {
@@ -47,16 +47,16 @@ const project: Project = {
   "galleryLabel": "صور معرض GITEX دبي",
   "gallery": [
     {
-      "src": "photos/gitex-exhibition-dubai/dubai-skyline.jpg",
-      "alt": "أفق دبي عند الغسق: برج خليفة فوق المدينة والبحيرة عند قاعدته",
+      "src": "photos/gitex-exhibition-dubai/brand-led-wall.jpg",
+      "alt": "جدار علامات بإضاءة LED ملوّنة في معرض GITEX دبي يعرض PORT وEnergizer وprince وRazer وLUXA2 وIntel على سجادة بنفسجية",
       "width": 1024,
-      "height": 858,
+      "height": 768,
       "layout": [
         "full"
       ],
-      "tag": "01 · دبي",
-      "title": "معرض GITEX · دبي",
-      "kind": "المدينة"
+      "tag": "01 · جدار العلامات",
+      "title": "معرض GITEX - دبي",
+      "kind": "صورة"
     },
     {
       "src": "photos/gitex-exhibition-dubai/exhibition-hall.jpg",
@@ -67,8 +67,20 @@ const project: Project = {
         "half"
       ],
       "tag": "02 · قاعة المعرض",
-      "title": "قاعة العرض",
+      "title": "قاعة المعرض",
       "kind": "صورة"
+    },
+    {
+      "src": "photos/gitex-exhibition-dubai/event-brand.png",
+      "alt": "هوية معرض GITEX GLOBAL مع شعار المعرض وأفق دبي",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+        "half"
+      ],
+      "tag": "03 · هوية المعرض",
+      "title": "GITEX GLOBAL",
+      "kind": "لوحة هوية"
     },
     {
       "src": "photos/gitex-exhibition-dubai/dubai-smart-gov-stand.jpg",
@@ -78,20 +90,8 @@ const project: Project = {
       "layout": [
         "half"
       ],
-      "tag": "03 · حكومة دبي الذكية",
+      "tag": "04 · حكومة دبي الذكية",
       "title": "جناح حكومة دبي الذكية",
-      "kind": "صورة"
-    },
-    {
-      "src": "photos/gitex-exhibition-dubai/brand-led-wall.jpg",
-      "alt": "جدار علامات بإضاءة LED ملوّنة في معرض GITEX دبي يعرض PORT وEnergizer وprince وRazer وLUXA2 وIntel على سجادة بنفسجية",
-      "width": 1024,
-      "height": 768,
-      "layout": [
-        "half"
-      ],
-      "tag": "04 · جدار العلامات",
-      "title": "جدار LED للعلامات",
       "kind": "صورة"
     },
     {
@@ -110,7 +110,7 @@ const project: Project = {
   "sections": [
     {
       "type": "note",
-      "html": "الصورة الأولى لأفق دبي. الصور الأخرى من معرض GITEX دبي. الشعارات والأجنحة التي تظهر داخل الصور تعود إلى العارضين في المعرض."
+      "html": "الصور من معرض GITEX دبي. الشعارات والأجنحة التي تظهر داخل الصور تعود إلى العارضين في المعرض."
     }
   ],
   "cta": {
@@ -124,26 +124,26 @@ const project: Project = {
   "more": [
     {
       "slug": "damphad-exhibition-damascus",
-      "title": "معرض DAMPHAD، دمشق"
+      "title": "معرض DAMPHAD - دمشق"
     },
     {
       "slug": "ict-exhibition-cairo",
-      "title": "معرض ICT، القاهرة"
+      "title": "معرض ICT - القاهرة"
     },
     {
       "slug": "meraki-derma-jeddah",
-      "title": "Meraki Derma، جدة"
+      "title": "SAUDI Beauty - جدة"
     }
   ],
   "card": {
     "image": {
-      "src": "photos/gitex-exhibition-dubai/dubai-skyline.jpg",
-      "alt": "أفق دبي عند الغسق: برج خليفة فوق المدينة والبحيرة عند قاعدته",
+      "src": "photos/gitex-exhibition-dubai/brand-led-wall.jpg",
+      "alt": "جدار علامات بإضاءة LED ملوّنة في معرض GITEX دبي يعرض PORT وEnergizer وprince وRazer وLUXA2 وIntel على سجادة بنفسجية",
       "width": 1024,
-      "height": 858
+      "height": 768
     },
     "tag": "منجز",
-    "title": "معرض GITEX · مشروع من داش ماركتنغ",
+    "title": "معرض GITEX - دبي",
     "subtitle": "دبي",
     "blurb": "معرض GITEX في دبي."
   }

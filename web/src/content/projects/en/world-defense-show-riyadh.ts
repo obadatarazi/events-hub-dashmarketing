@@ -23,7 +23,7 @@ const project: Project = {
   "hero": {
     "eyebrow": "Accomplished · Exhibition stand",
     "title": "World Defense Show - Riyadh",
-    "lede": "AGT stand by Dash Marketing at World Defense Show, Riyadh.",
+    "lede": "AGT stand by Dash Marketing at World Defense Show - Riyadh.",
     "specsLabel": "Accomplished",
     "specs": [
       {
@@ -55,12 +55,12 @@ const project: Project = {
         "full"
       ],
       "tag": "01 · Show floor",
-      "title": "World Defense Show - Riyadh · Dash Marketing project",
+      "title": "World Defense Show - Riyadh",
       "kind": "AGT stand · Tech &amp; Security"
     },
     {
       "src": "photos/world-defense-show-riyadh/meeting-room.jpg",
-      "alt": "Glass meeting room at the AGT stand, World Defense Show, Riyadh: wood wall reading German technology and expertise, 360-degree bespoke security, with the AGT logo on the fascia",
+      "alt": "Glass meeting room at the AGT stand, World Defense Show - Riyadh: wood wall reading German technology and expertise, 360-degree bespoke security, with the AGT logo on the fascia",
       "width": 768,
       "height": 1024,
       "layout": [
@@ -72,6 +72,18 @@ const project: Project = {
       "kind": "AGT stand"
     },
     {
+      "src": "photos/world-defense-show-riyadh/stand-design.jpg",
+      "alt": "AGT stand design drawing for World Defense Show - Riyadh: 8,000 by 6,000 mm floor plan, 3,000 mm elevations, 3D view, furniture schedule and materials",
+      "width": 1024,
+      "height": 682,
+      "layout": [
+        "full"
+      ],
+      "tag": "03 · Plan",
+      "title": "Design drawing · 8 × 6 m",
+      "kind": "3 m high"
+    },
+    {
       "src": "photos/world-defense-show-riyadh/hanging-sign.jpg",
       "alt": "Hanging AGT Advanced German Technology sign above the open floor at World Defense Show in Riyadh, with a UAV on a lattice stand",
       "width": 576,
@@ -80,7 +92,7 @@ const project: Project = {
         "third",
         "tall"
       ],
-      "tag": "03 · Hanging sign",
+      "tag": "04 · Hanging sign",
       "title": "AGT sign over the floor",
       "kind": "World Defense Show"
     },
@@ -93,7 +105,7 @@ const project: Project = {
         "third",
         "tall"
       ],
-      "tag": "04 · On the floor",
+      "tag": "05 · On the floor",
       "title": "Presenter at the stand",
       "kind": "World Defense Show"
     },
@@ -106,7 +118,7 @@ const project: Project = {
         "third",
         "tall"
       ],
-      "tag": "05 · Display",
+      "tag": "06 · Display",
       "title": "Solar-wing UAV",
       "kind": "Show floor"
     },
@@ -119,7 +131,7 @@ const project: Project = {
         "third",
         "tall"
       ],
-      "tag": "06 · Display",
+      "tag": "07 · Display",
       "title": "UAV on an XSUN stand",
       "kind": "Show floor"
     },
@@ -132,21 +144,9 @@ const project: Project = {
         "third",
         "tall"
       ],
-      "tag": "07 · Display",
+      "tag": "08 · Display",
       "title": "Sensor unit and screen",
       "kind": "Show floor"
-    },
-    {
-      "src": "photos/world-defense-show-riyadh/stand-design.jpg",
-      "alt": "AGT stand design drawing for World Defense Show, Riyadh: 8,000 by 6,000 mm floor plan, 3,000 mm elevations, 3D view, furniture schedule and materials",
-      "width": 1024,
-      "height": 682,
-      "layout": [
-        "full"
-      ],
-      "tag": "08 · Design",
-      "title": "Design drawing · 8 × 6 m",
-      "kind": "3 m high"
     }
   ],
   "sections": [
@@ -194,15 +194,15 @@ const project: Project = {
   "more": [
     {
       "slug": "hitech-damascus",
-      "title": "HiTech - Damascus"
+      "title": "HiTech Exhibition - Damascus"
     },
     {
       "slug": "texpo-damascus",
-      "title": "TEXPO - Damascus"
+      "title": "TEXPO Exhibition - Damascus"
     },
     {
       "slug": "iss-exhibition-kuala-lumpur",
-      "title": "ISS Exhibition, Kuala Lumpur"
+      "title": "ISS Exhibition - Kuala Lumpur"
     }
   ],
   "card": {
@@ -213,7 +213,7 @@ const project: Project = {
       "height": 576
     },
     "tag": "Accomplished",
-    "title": "World Defense Show - Riyadh · Dash Marketing project",
+    "title": "World Defense Show - Riyadh",
     "subtitle": "AGT stand · Tech &amp; Security"
   }
 };

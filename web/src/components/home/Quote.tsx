@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState, type FormEvent, type MouseEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent, type MouseEvent } from "react";
 import type { Dict } from "@/content/dict";
 import type { QuoteField } from "@/content/dict/types";
 import { EMAIL, PHONE, WA_URL } from "@/content/site";
@@ -20,9 +20,16 @@ export function Quote({ dict }: { dict: Dict }) {
   const formRef = useRef<HTMLFormElement>(null);
   const carryRef = useRef<HTMLDivElement>(null);
   const waRef = useRef<HTMLAnchorElement>(null);
+  const customRef = useRef<HTMLInputElement>(null);
   const [note, setNote] = useState<{ text: string; error: boolean } | null>(null);
   const [nameInvalid, setNameInvalid] = useState(false);
+  const [customSize, setCustomSize] = useState(false);
   const booth = request;
+  const f = q.form;
+  const sizeLabels = useMemo(
+    () => Object.fromEntries(f.sizeGroups.flatMap((g) => g.options.map((o) => [o.value, o.label] as const))),
+    [f.sizeGroups],
+  );
 
   const waText = useCallback((b: BoothRequest | null) => {
     const form = formRef.current;
@@ -32,10 +39,14 @@ export function Quote({ dict }: { dict: Dict }) {
     const lines = [q.wa.hi];
     FIELDS.forEach((k) => get(k) && lines.push(`${q.wa.fields[k]}: ${get(k)}`));
     if (b) lines.push(fill(q.wa.boothLine, { size: b.text.size, accent: b.text.accent, mods: b.text.mods }));
-    else if (get("size")) lines.push(fill(q.wa.boothSize, { v: get("size") }));
+    else {
+      const size = get("size");
+      const sizeVal = size === "custom" ? get("sizeCustom").trim() : (sizeLabels[size] || size);
+      if (sizeVal) lines.push(fill(q.wa.boothSize, { v: sizeVal }));
+    }
     if (get("msg")) lines.push(get("msg"));
     return `${WA_URL}?text=${encodeURIComponent(lines.join("\n"))}`;
-  }, [q]);
+  }, [q, sizeLabels]);
 
   // The href depends on live form values, so it is written to the DOM rather than kept in state.
   const refresh = useCallback(() => {
@@ -43,13 +54,21 @@ export function Quote({ dict }: { dict: Dict }) {
   }, [waText, booth]);
   useEffect(refresh, [refresh]);
 
+  useEffect(() => {
+    if (!customSize) return;
+    customRef.current?.focus();
+  }, [customSize]);
+
   // "Request this booth" from the configurator
   useEffect(() => {
     if (!request) return;
     const form = formRef.current;
     if (!form) return;
     (form.elements.namedItem("type") as HTMLSelectElement).selectedIndex = 0;
-    (form.elements.namedItem("size") as HTMLSelectElement).value = request.size;
+    const sizeEl = form.elements.namedItem("size") as HTMLSelectElement;
+    // Configurator still uses "island"; quote form uses "island-stand".
+    sizeEl.value = request.size === "island" ? "island-stand" : request.size;
+    setCustomSize(false);
     refresh();
     scrollToEl(document.getElementById("quote"));
     const t = setTimeout(() => {
@@ -67,11 +86,15 @@ export function Quote({ dict }: { dict: Dict }) {
     const bad = !name.value.trim();
     setNameInvalid(bad);
     if (bad) { setNote({ text: q.wa.needName, error: true }); name.focus(); return; }
+    if (customSize && !customRef.current?.value.trim()) {
+      setNote({ text: q.wa.needCustomSize, error: true });
+      customRef.current?.focus();
+      return;
+    }
     setNote({ text: q.wa.opening, error: false });
     window.open(waText(booth), "_blank", "noopener");
   };
 
-  const f = q.form;
   return (
     <section className="section quote" id="quote">
       <div className="wrap quote-grid">
@@ -111,9 +134,37 @@ export function Quote({ dict }: { dict: Dict }) {
               <select name="type" id="q-type">{f.types.map((t) => <option key={t}>{t}</option>)}</select>
             </label>
             <label>{f.size}
-              <select name="size" id="q-size">{f.sizeOptions.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}</select>
+              <select
+                name="size"
+                id="q-size"
+                onChange={(e) => setCustomSize(e.target.value === "custom")}
+              >
+                {f.sizeGroups.map((group, i) =>
+                  group.label ? (
+                    <optgroup key={group.label} label={group.label}>
+                      {group.options.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
+                    </optgroup>
+                  ) : (
+                    group.options.map((o) => <option key={o.value || `empty-${i}`} value={o.value}>{o.label}</option>)
+                  ),
+                )}
+              </select>
             </label>
           </div>
+          {customSize && (
+            <label>
+              {f.customSize}
+              <input
+                ref={customRef}
+                name="sizeCustom"
+                id="q-size-custom"
+                placeholder={f.customSizePh}
+                autoComplete="off"
+                dir="ltr"
+                required
+              />
+            </label>
+          )}
           <div className="row2">
             <label>{f.event}<input name="event" placeholder={f.eventPh} /></label>
             <label>{f.dates}<input name="dates" placeholder={f.datesPh} /></label>

@@ -35,7 +35,7 @@ function build({ lang, pathFor, title, description, ogTitle, image, siteName }: 
     icons,
     alternates: {
       canonical: url,
-      languages: { en: absolute(pathFor("en")), ar: absolute(pathFor("ar")), "x-default": absolute(pathFor("en")) },
+      languages: { en: absolute(pathFor("en")), ar: absolute(pathFor("ar")), "x-default": absolute(pathFor("ar")) },
     },
     openGraph: {
       title: ogTitle,

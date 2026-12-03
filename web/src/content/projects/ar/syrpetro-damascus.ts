@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "syrpetro-damascus",
   "lang": "ar",
   "seo": {
-    "title": "معرض SYRPETRO، دمشق | Bluestone Energy | EVENTS HUB",
-    "description": "جناح Bluestone Energy من داش ماركتنغ في معرض SYRPETRO، دمشق: جناح أبيض بمساحة 48 م² وجدار LED كبير ومنطقة جلوس ومكتب استقبال وهوية مضاءة من الخلف.",
+    "title": "معرض SYRPETRO - دمشق | Bluestone Energy | EVENTS HUB",
+    "description": "جناح Bluestone Energy من داش ماركتنغ في معرض SYRPETRO - دمشق: جناح أبيض بمساحة 48 م² وجدار LED كبير ومنطقة جلوس ومكتب استقبال وهوية مضاءة من الخلف.",
     "image": {
       "src": "photos/syrpetro-damascus/full-stand.jpg",
-      "alt": "جناح Bluestone Energy من داش ماركتنغ في معرض SYRPETRO، دمشق: جناح أبيض وجدار LED ومنطقة جلوس وعلما الولايات المتحدة وسوريا",
+      "alt": "جناح Bluestone Energy من داش ماركتنغ في معرض SYRPETRO - دمشق: جناح أبيض وجدار LED ومنطقة جلوس وعلما الولايات المتحدة وسوريا",
       "width": 1024,
       "height": 682
     },
-    "breadcrumbName": "معرض SYRPETRO، دمشق"
+    "breadcrumbName": "معرض SYRPETRO - دمشق"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi>، دمشق"
+    "current": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi> - دمشق"
   },
   "hero": {
     "eyebrow": "منجز · جناح معرض",
-    "title": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi>، دمشق",
-    "lede": "جناح <bdi dir=\"ltr\">Bluestone Energy</bdi> من داش ماركتنغ في معرض <bdi dir=\"ltr\">SYRPETRO</bdi>، دمشق.",
+    "title": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi> - دمشق",
+    "lede": "جناح <bdi dir=\"ltr\">Bluestone Energy</bdi> من داش ماركتنغ في معرض <bdi dir=\"ltr\">SYRPETRO</bdi> - دمشق.",
     "specsLabel": "منجز",
     "specs": [
       {
@@ -49,49 +49,73 @@ const project: Project = {
   "gallery": [
     {
       "src": "photos/syrpetro-damascus/full-stand.jpg",
-      "alt": "جناح Bluestone Energy من داش ماركتنغ في معرض SYRPETRO، دمشق: جناح أبيض وجدار LED ومنطقة جلوس وعلما الولايات المتحدة وسوريا",
+      "alt": "جناح Bluestone Energy من داش ماركتنغ في معرض SYRPETRO - دمشق: جناح أبيض وجدار LED ومنطقة جلوس وعلما الولايات المتحدة وسوريا",
       "width": 1024,
       "height": 682,
       "layout": [
         "full"
       ],
       "tag": "01 · الجناح كاملاً",
-      "title": "معرض SYRPETRO، دمشق · مشروع من داش ماركتنغ",
+      "title": "معرض SYRPETRO - دمشق",
       "kind": "Bluestone Energy · Oil &amp; Energy"
     },
     {
-      "src": "photos/syrpetro-damascus/show-floor.jpg",
-      "alt": "جناح Bluestone Energy في معرض SYRPETRO، دمشق مع زوار عند الاستقبال ومنطقة جلوس وجدار LED يعرض The Journey of Modern Energy Begins",
+      "src": "photos/syrpetro-damascus/event-brand.png",
+      "alt": "هوية معرض SYRPETRO",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+        "full"
+      ],
+      "tag": "02 · هوية المعرض",
+      "title": "معرض SYRPETRO",
+      "kind": "لوحة هوية"
+    },
+    {
+      "src": "photos/syrpetro-damascus/stand-design.jpg",
+      "alt": "تصميم مقترح لجناح Bluestone Energy في معرض SYRPETRO - دمشق: تصور ثلاثي الأبعاد وواجهات ومخطط أرضية 8.00 × 6.00 م",
       "width": 1024,
       "height": 682,
       "layout": [
         "full"
       ],
-      "tag": "02 · أرضية المعرض",
+      "tag": "03 · مخطط",
+      "title": "الجناح المقترح · 48 م²",
+      "kind": "معرض SYRPETRO · دمشق"
+    },
+    {
+      "src": "photos/syrpetro-damascus/show-floor.jpg",
+      "alt": "جناح Bluestone Energy في معرض SYRPETRO - دمشق مع زوار عند الاستقبال ومنطقة جلوس وجدار LED يعرض The Journey of Modern Energy Begins",
+      "width": 1024,
+      "height": 682,
+      "layout": [
+        "full"
+      ],
+      "tag": "04 · أرضية المعرض",
       "title": "الاستقبال والجلوس وجدار LED",
       "kind": "معرض SYRPETRO · دمشق"
     },
     {
       "src": "photos/syrpetro-damascus/led-wall.jpg",
-      "alt": "جدار LED لجناح Bluestone Energy في معرض SYRPETRO، دمشق يعرض Engineering Without Borders فوق صورة لمنشأة صناعية",
+      "alt": "جدار LED لجناح Bluestone Energy في معرض SYRPETRO - دمشق يعرض Engineering Without Borders فوق صورة لمنشأة صناعية",
       "width": 1024,
       "height": 682,
       "layout": [
         "half"
       ],
-      "tag": "03 · جدار LED",
+      "tag": "05 · جدار LED",
       "title": "Engineering Without Borders",
       "kind": "معرض SYRPETRO · دمشق"
     },
     {
       "src": "photos/syrpetro-damascus/branding-wall.jpg",
-      "alt": "جدار شعار Bluestone Energy المضاء من الخلف في معرض SYRPETRO، دمشق مع كراسي بيضاء وعلمي الولايات المتحدة وسوريا على المكتب",
+      "alt": "جدار شعار Bluestone Energy المضاء من الخلف في معرض SYRPETRO - دمشق مع كراسي بيضاء وعلمي الولايات المتحدة وسوريا على المكتب",
       "width": 1024,
       "height": 682,
       "layout": [
         "half"
       ],
-      "tag": "04 · جدار الهوية",
+      "tag": "06 · جدار الهوية",
       "title": "الشعار المضاء والأعلام",
       "kind": "معرض SYRPETRO · دمشق"
     },
@@ -103,7 +127,7 @@ const project: Project = {
       "layout": [
         "half"
       ],
-      "tag": "05 · الاجتماع",
+      "tag": "07 · الاجتماع",
       "title": "محادثات على أرضية المعرض",
       "kind": "معرض SYRPETRO · دمشق"
     },
@@ -116,20 +140,8 @@ const project: Project = {
         "third",
         "tall"
       ],
-      "tag": "06 · منطقة الجلوس",
+      "tag": "08 · منطقة الجلوس",
       "title": "الجلوس وجدار العلامة",
-      "kind": "معرض SYRPETRO · دمشق"
-    },
-    {
-      "src": "photos/syrpetro-damascus/stand-design.jpg",
-      "alt": "تصميم مقترح لجناح Bluestone Energy في معرض SYRPETRO، دمشق: تصور ثلاثي الأبعاد وواجهات ومخطط أرضية 8.00 × 6.00 م",
-      "width": 1024,
-      "height": 682,
-      "layout": [
-        "full"
-      ],
-      "tag": "07 · التصميم",
-      "title": "الجناح المقترح · 48 م²",
       "kind": "معرض SYRPETRO · دمشق"
     }
   ],
@@ -150,30 +162,30 @@ const project: Project = {
   "more": [
     {
       "slug": "syrpetro-damascus-agt",
-      "title": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi>، دمشق · AGT"
+      "title": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi> - دمشق · AGT"
     },
     {
       "slug": "hitech-damascus",
-      "title": "معرض <bdi dir=\"ltr\">HiTech</bdi>، دمشق"
+      "title": "معرض <bdi dir=\"ltr\">HiTech</bdi> - دمشق"
     },
     {
       "slug": "texpo-damascus",
-      "title": "معرض TEXPO، دمشق"
+      "title": "معرض TEXPO - دمشق"
     },
     {
       "slug": "damphad-exhibition-damascus",
-      "title": "معرض DAMPHAD، دمشق"
+      "title": "معرض DAMPHAD - دمشق"
     }
   ],
   "card": {
     "image": {
       "src": "photos/syrpetro-damascus/full-stand.jpg",
-      "alt": "جناح Bluestone Energy من داش ماركتنغ في معرض SYRPETRO، دمشق: جناح أبيض وجدار LED ومنطقة جلوس وعلما الولايات المتحدة وسوريا",
+      "alt": "جناح Bluestone Energy من داش ماركتنغ في معرض SYRPETRO - دمشق: جناح أبيض وجدار LED ومنطقة جلوس وعلما الولايات المتحدة وسوريا",
       "width": 1024,
       "height": 682
     },
     "tag": "منجز",
-    "title": "معرض SYRPETRO، دمشق · مشروع من داش ماركتنغ",
+    "title": "معرض SYRPETRO - دمشق",
     "subtitle": "Bluestone Energy · Oil &amp; Energy",
     "subtitleDir": "ltr"
   }

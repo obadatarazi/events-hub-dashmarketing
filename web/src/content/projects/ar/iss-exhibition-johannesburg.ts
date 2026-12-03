@@ -5,24 +5,24 @@ const project: Project = {
   "lang": "ar",
   "seo": {
     "title": "معرض ISS في جوهانسبرغ | EVENTS HUB",
-    "description": "جناح AGT في معرض ISS في جوهانسبرغ. مشروع من داش ماركتنغ: مكتب استقبال مضاء وشاشات على الجدار وركن جلوس وفريق AGT على الجناح.",
+    "description": "جناح AGT في معرض ISS في جوهانسبرغ: مكتب استقبال مضاء وشاشات على الجدار وركن جلوس وفريق AGT على الجناح.",
     "image": {
-      "src": "photos/iss-exhibition-johannesburg/team.jpg",
-      "alt": "فريق من خمسة أشخاص أمام جناح Advanced German Technology في معرض ISS في جوهانسبرغ",
-      "width": 1024,
-      "height": 576
+      "src": "photos/iss-exhibition-johannesburg/lounge.jpg",
+      "alt": "مقاعد بيضاء وعلامة AGT في ركن جلوس جناح AGT في معرض ISS في جوهانسبرغ",
+      "width": 960,
+      "height": 540
     },
-    "breadcrumbName": "معرض ISS، جوهانسبرغ"
+    "breadcrumbName": "معرض ISS - جوهانسبرغ"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "معرض ISS، جوهانسبرغ"
+    "current": "معرض ISS - جوهانسبرغ"
   },
   "hero": {
     "eyebrow": "منجز · معرض",
-    "title": "معرض <bdi dir=\"ltr\">ISS</bdi>",
+    "title": "معرض <bdi dir=\"ltr\">ISS</bdi> - جوهانسبرغ",
     "lede": "جناح AGT من داش ماركتنغ في معرض ISS في جوهانسبرغ.",
     "specsLabel": "منجز",
     "specs": [
@@ -48,16 +48,40 @@ const project: Project = {
   "galleryLabel": "صور معرض ISS في جوهانسبرغ",
   "gallery": [
     {
+      "src": "photos/iss-exhibition-johannesburg/lounge.jpg",
+      "alt": "مقاعد بيضاء وعلامة AGT في ركن جلوس جناح AGT في معرض ISS في جوهانسبرغ",
+      "width": 960,
+      "height": 540,
+      "layout": [
+        "full"
+      ],
+      "tag": "01 · ركن الجلوس",
+      "title": "معرض ISS · جوهانسبرغ",
+      "kind": "جناح AGT"
+    },
+    {
       "src": "photos/iss-exhibition-johannesburg/team.jpg",
       "alt": "خمسة أشخاص أمام جناح Advanced German Technology في معرض ISS في جوهانسبرغ، مع علم AGT وشاشة لوحية على المنصة",
       "width": 1024,
       "height": 576,
       "layout": [
-        "full"
+        "half"
       ],
-      "tag": "01 · على الجناح",
-      "title": "معرض ISS · جوهانسبرغ",
+      "tag": "02 · على الجناح",
+      "title": "الفريق على الجناح",
       "kind": "جناح AGT"
+    },
+    {
+      "src": "photos/iss-exhibition-johannesburg/event-brand.png",
+      "alt": "هوية معرض ISS في جوهانسبرغ",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+        "half"
+      ],
+      "tag": "03 · هوية المعرض",
+      "title": "ISS Johannesburg",
+      "kind": "لوحة هوية"
     },
     {
       "src": "photos/iss-exhibition-johannesburg/full-stand.jpg",
@@ -67,7 +91,7 @@ const project: Project = {
       "layout": [
         "full"
       ],
-      "tag": "02 · الجناح كاملاً",
+      "tag": "04 · الجناح كاملاً",
       "title": "معرض ISS · جوهانسبرغ",
       "kind": "جناح AGT"
     },
@@ -77,22 +101,10 @@ const project: Project = {
       "width": 960,
       "height": 540,
       "layout": [
-        "third"
+        "half"
       ],
-      "tag": "03 · الاستقبال",
+      "tag": "05 · الاستقبال",
       "title": "مكتب AGT المضاء",
-      "kind": "معرض ISS"
-    },
-    {
-      "src": "photos/iss-exhibition-johannesburg/lounge.jpg",
-      "alt": "مقاعد بيضاء وعلامة AGT في ركن جلوس جناح AGT في معرض ISS في جوهانسبرغ",
-      "width": 960,
-      "height": 540,
-      "layout": [
-        "third"
-      ],
-      "tag": "04 · ركن الجلوس",
-      "title": "ركن الاجتماعات",
       "kind": "معرض ISS"
     },
     {
@@ -101,9 +113,9 @@ const project: Project = {
       "width": 960,
       "height": 540,
       "layout": [
-        "third"
+        "half"
       ],
-      "tag": "05 · التركيب",
+      "tag": "06 · التركيب",
       "title": "الجناح أثناء التركيب",
       "kind": "معرض ISS"
     }
@@ -149,26 +161,26 @@ const project: Project = {
   "more": [
     {
       "slug": "iss-exhibition-kuala-lumpur",
-      "title": "معرض ISS، كوالالمبور"
+      "title": "معرض ISS - كوالالمبور"
     },
     {
       "slug": "ict-exhibition-cairo",
-      "title": "معرض ICT، القاهرة"
+      "title": "معرض ICT - القاهرة"
     },
     {
       "slug": "texpo-damascus",
-      "title": "معرض TEXPO، دمشق"
+      "title": "معرض TEXPO - دمشق"
     }
   ],
   "card": {
     "image": {
-      "src": "photos/iss-exhibition-johannesburg/team.jpg",
-      "alt": "فريق AGT أمام جناح AGT في معرض ISS في جوهانسبرغ",
-      "width": 1024,
-      "height": 576
+      "src": "photos/iss-exhibition-johannesburg/lounge.jpg",
+      "alt": "مقاعد بيضاء وعلامة AGT في ركن جلوس جناح AGT في معرض ISS في جوهانسبرغ",
+      "width": 960,
+      "height": 540
     },
     "tag": "منجز",
-    "title": "معرض ISS · مشروع من داش ماركتنغ",
+    "title": "معرض ISS - جوهانسبرغ",
     "subtitle": "جوهانسبرغ",
     "blurb": "جناح AGT في معرض ISS في جوهانسبرغ."
   }

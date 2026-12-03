@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "syrpetro-damascus-agt",
   "lang": "en",
   "seo": {
-    "title": "SYRPETRO - Damascus | AGT Stand | EVENTS HUB",
-    "description": "AGT stand by Dash Marketing at SYRPETRO - Damascus: a white stand with backlit AGT branding, a large LED wall, lounge seating and a hanging ring sign.",
+    "title": "SYRPETRO Exhibition - Damascus | AGT Stand | EVENTS HUB",
+    "description": "AGT stand by Dash Marketing at SYRPETRO Exhibition - Damascus: a white stand with backlit AGT branding, a large LED wall, lounge seating and a hanging ring sign.",
     "image": {
       "src": "photos/syrpetro-damascus-agt/full-stand.jpg",
-      "alt": "AGT exhibition booth by Dash Marketing at SYRPETRO - Damascus: white stand with backlit AGT logo panels, LED screen, lounge chairs and visitors",
+      "alt": "AGT exhibition booth by Dash Marketing at SYRPETRO Exhibition - Damascus: white stand with backlit AGT logo panels, LED screen, lounge chairs and visitors",
       "width": 1024,
       "height": 682
     },
-    "breadcrumbName": "SYRPETRO - Damascus | AGT"
+    "breadcrumbName": "SYRPETRO Exhibition - Damascus"
   },
   "crumbs": {
     "label": "Breadcrumb",
     "home": "EVENTS HUB",
     "projects": "Projects",
-    "current": "SYRPETRO - Damascus | AGT"
+    "current": "SYRPETRO Exhibition - Damascus"
   },
   "hero": {
     "eyebrow": "Accomplished · Exhibition stand",
-    "title": "SYRPETRO - Damascus",
-    "lede": "AGT stand by Dash Marketing at SYRPETRO - Damascus.",
+    "title": "SYRPETRO Exhibition - Damascus",
+    "lede": "AGT stand by Dash Marketing at SYRPETRO Exhibition - Damascus.",
     "specsLabel": "Accomplished",
     "specs": [
       {
@@ -44,90 +44,102 @@ const project: Project = {
       }
     ]
   },
-  "galleryLabel": "SYRPETRO - Damascus AGT photos",
+  "galleryLabel": "SYRPETRO Exhibition - Damascus AGT photos",
   "gallery": [
     {
       "src": "photos/syrpetro-damascus-agt/full-stand.jpg",
-      "alt": "AGT exhibition booth by Dash Marketing at SYRPETRO - Damascus: white stand with backlit AGT logo panels, a lit LED screen reading SUPPORTING, lounge chairs and visitors",
+      "alt": "AGT exhibition booth by Dash Marketing at SYRPETRO Exhibition - Damascus: white stand with backlit AGT logo panels, a lit LED screen reading SUPPORTING, lounge chairs and visitors",
       "width": 1024,
       "height": 682,
       "layout": [
         "full"
       ],
       "tag": "01 · Full stand",
-      "title": "SYRPETRO - Damascus · Dash Marketing project",
+      "title": "SYRPETRO Exhibition - Damascus",
       "kind": "AGT stand · Tech &amp; Security"
     },
     {
+      "src": "photos/syrpetro-damascus-agt/event-brand.png",
+      "alt": "SYRPETRO Exhibition event brand graphic",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+        "full"
+      ],
+      "tag": "02 · Event brand",
+      "title": "SYRPETRO Exhibition",
+      "kind": "Brand sheet"
+    },
+    {
+      "src": "photos/syrpetro-damascus-agt/stand-design.jpg",
+      "alt": "Proposed AGT stand for SYRPETRO Exhibition - Damascus, angled 3D render: white walls with AGT panels, lounge sofas, round reception desk and dark LED wall",
+      "width": 1024,
+      "height": 576,
+      "layout": [
+        "full"
+      ],
+      "tag": "03 · Plan",
+      "title": "Proposed stand, angled view",
+      "kind": "3D render"
+    },
+    {
       "src": "photos/syrpetro-damascus-agt/led-wall.jpg",
-      "alt": "AGT stand at SYRPETRO - Damascus: LED wall showing Able To Operate between AGT logo panels and the hanging ring sign",
+      "alt": "AGT stand at SYRPETRO Exhibition - Damascus: LED wall showing Able To Operate between AGT logo panels and the hanging ring sign",
       "width": 1024,
       "height": 682,
       "layout": [
         "half"
       ],
-      "tag": "02 · LED wall",
+      "tag": "04 · LED wall",
       "title": "Able To Operate",
       "kind": "SYRPETRO · Damascus"
     },
     {
       "src": "photos/syrpetro-damascus-agt/build-fascia.jpg",
-      "alt": "AGT stand being fitted out at SYRPETRO - Damascus: two installers on ladders beside the white fascia and AGT logo wall, with carpet and cables on the floor",
+      "alt": "AGT stand being fitted out at SYRPETRO Exhibition - Damascus: two installers on ladders beside the white fascia and AGT logo wall, with carpet and cables on the floor",
       "width": 1024,
       "height": 576,
       "layout": [
         "half"
       ],
-      "tag": "03 · Install",
+      "tag": "05 · Install",
       "title": "Fascia going up",
       "kind": "SYRPETRO · Damascus"
     },
     {
       "src": "photos/syrpetro-damascus-agt/press-interview.jpg",
-      "alt": "Press interview under the AGT hanging ring sign at SYRPETRO - Damascus, with camera crews and microphones in front of the LED wall",
+      "alt": "Press interview under the AGT hanging ring sign at SYRPETRO Exhibition - Damascus, with camera crews and microphones in front of the LED wall",
       "width": 768,
       "height": 1024,
       "layout": [
         "third",
         "tall"
       ],
-      "tag": "04 · Press",
+      "tag": "06 · Press",
       "title": "Interview under the ring sign",
       "kind": "SYRPETRO · Damascus"
     },
     {
       "src": "photos/syrpetro-damascus-agt/led-wall-build.jpg",
-      "alt": "AGT stand during the build at SYRPETRO - Damascus: black LED panel, foam packing and the hanging AGT ring sign before the show opened",
+      "alt": "AGT stand during the build at SYRPETRO Exhibition - Damascus: black LED panel, foam packing and the hanging AGT ring sign before the show opened",
       "width": 1024,
       "height": 768,
       "layout": [
         "third"
       ],
-      "tag": "05 · Build",
+      "tag": "07 · Build",
       "title": "Before opening",
       "kind": "SYRPETRO · Damascus"
     },
     {
-      "src": "photos/syrpetro-damascus-agt/stand-design.jpg",
-      "alt": "Proposed AGT stand for SYRPETRO - Damascus, angled 3D render: white walls with AGT panels, lounge sofas, round reception desk and dark LED wall",
-      "width": 1024,
-      "height": 576,
-      "layout": [
-        "third"
-      ],
-      "tag": "06 · Design",
-      "title": "Proposed stand, angled view",
-      "kind": "3D render"
-    },
-    {
       "src": "photos/syrpetro-damascus-agt/stand-design-front.jpg",
-      "alt": "Proposed AGT stand for SYRPETRO - Damascus, front 3D render: round hanging sign, dark LED wall, lounge sofas and a round reception desk on a grey floor",
+      "alt": "Proposed AGT stand for SYRPETRO Exhibition - Damascus, front 3D render: round hanging sign, dark LED wall, lounge sofas and a round reception desk on a grey floor",
       "width": 1024,
       "height": 576,
       "layout": [
         "full"
       ],
-      "tag": "07 · Design",
+      "tag": "08 · Design",
       "title": "Proposed stand, front view",
       "kind": "3D render"
     }
@@ -144,31 +156,31 @@ const project: Project = {
     "text": "Send the floor plan and show dates. We reply with a concept direction.",
     "primary": "Start a brief",
     "whatsapp": "Message us on WhatsApp",
-    "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20AGT%20stand%20at%20SYRPETRO%20-%20Damascus%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
+    "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20AGT%20stand%20at%20SYRPETRO%20Exhibition%20-%20Damascus%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
   },
   "more": [
     {
       "slug": "syrpetro-damascus",
-      "title": "SYRPETRO - Damascus · Bluestone Energy"
+      "title": "SYRPETRO Exhibition - Damascus · Bluestone Energy"
     },
     {
       "slug": "texpo-damascus",
-      "title": "TEXPO - Damascus"
+      "title": "TEXPO Exhibition - Damascus"
     },
     {
       "slug": "hitech-damascus",
-      "title": "HiTech - Damascus"
+      "title": "HiTech Exhibition - Damascus"
     }
   ],
   "card": {
     "image": {
       "src": "photos/syrpetro-damascus-agt/full-stand.jpg",
-      "alt": "AGT exhibition booth by Dash Marketing at SYRPETRO - Damascus: white stand with backlit AGT logo panels, LED screen, lounge chairs and visitors",
+      "alt": "AGT exhibition booth by Dash Marketing at SYRPETRO Exhibition - Damascus: white stand with backlit AGT logo panels, LED screen, lounge chairs and visitors",
       "width": 1024,
       "height": 682
     },
     "tag": "Accomplished",
-    "title": "SYRPETRO - Damascus · Dash Marketing project",
+    "title": "SYRPETRO Exhibition - Damascus",
     "subtitle": "AGT stand · Tech &amp; Security"
   }
 };

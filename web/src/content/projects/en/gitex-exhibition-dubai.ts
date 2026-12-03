@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "gitex-exhibition-dubai",
   "lang": "en",
   "seo": {
-    "title": "GITEX Exhibition, Dubai | EVENTS HUB",
-    "description": "GITEX Exhibition in Dubai. A Dash Marketing project by EVENTS HUB: the show floor, the Dubai Smart Gov stand, a brand LED wall, and Smart Dubai.",
+    "title": "GITEX Exhibition - Dubai | EVENTS HUB",
+    "description": "GITEX Exhibition in Dubai by EVENTS HUB: the show floor, the Dubai Smart Gov stand, a brand LED wall, and Smart Dubai.",
     "image": {
-      "src": "photos/gitex-exhibition-dubai/dubai-skyline.jpg",
-      "alt": "Dubai skyline at dusk: Burj Khalifa above the city and the lake at its base",
+      "src": "photos/gitex-exhibition-dubai/brand-led-wall.jpg",
+      "alt": "Color LED brand wall at GITEX Dubai with PORT, Energizer, prince, Razer, LUXA2 and Intel displays on a purple carpet",
       "width": 1024,
-      "height": 858
+      "height": 768
     },
-    "breadcrumbName": "GITEX Exhibition, Dubai"
+    "breadcrumbName": "GITEX Exhibition - Dubai"
   },
   "crumbs": {
     "label": "Breadcrumb",
     "home": "EVENTS HUB",
     "projects": "Projects",
-    "current": "GITEX Exhibition, Dubai"
+    "current": "GITEX Exhibition - Dubai"
   },
   "hero": {
     "eyebrow": "Accomplished · Exhibition",
-    "title": "GITEX Exhibition",
-    "lede": "Dash Marketing project. GITEX Exhibition. Dubai.",
+    "title": "GITEX Exhibition - Dubai",
+    "lede": "GITEX Exhibition. Dubai.",
     "specsLabel": "Accomplished",
     "specs": [
       {
@@ -47,16 +47,16 @@ const project: Project = {
   "galleryLabel": "GITEX Dubai photos",
   "gallery": [
     {
-      "src": "photos/gitex-exhibition-dubai/dubai-skyline.jpg",
-      "alt": "Dubai skyline at dusk: Burj Khalifa above the city and the lake at its base",
+      "src": "photos/gitex-exhibition-dubai/brand-led-wall.jpg",
+      "alt": "Color LED brand wall at GITEX Dubai with PORT, Energizer, prince, Razer, LUXA2 and Intel displays on a purple carpet",
       "width": 1024,
-      "height": 858,
+      "height": 768,
       "layout": [
         "full"
       ],
-      "tag": "01 · Dubai",
-      "title": "GITEX Exhibition · Dubai",
-      "kind": "City"
+      "tag": "01 · Brand wall",
+      "title": "GITEX Exhibition - Dubai",
+      "kind": "Photo"
     },
     {
       "src": "photos/gitex-exhibition-dubai/exhibition-hall.jpg",
@@ -71,6 +71,18 @@ const project: Project = {
       "kind": "Photo"
     },
     {
+      "src": "photos/gitex-exhibition-dubai/event-brand.png",
+      "alt": "GITEX GLOBAL event brand graphic with the exhibition mark and Dubai skyline",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+        "half"
+      ],
+      "tag": "03 · Event brand",
+      "title": "GITEX GLOBAL",
+      "kind": "Brand sheet"
+    },
+    {
       "src": "photos/gitex-exhibition-dubai/dubai-smart-gov-stand.jpg",
       "alt": "Crowd at the Dubai Smart Gov stand during GITEX Dubai: backlit logo, traditional facade and a solar-panel roof",
       "width": 1024,
@@ -78,20 +90,8 @@ const project: Project = {
       "layout": [
         "half"
       ],
-      "tag": "03 · Dubai Smart Gov",
+      "tag": "04 · Dubai Smart Gov",
       "title": "Dubai Smart Gov stand",
-      "kind": "Photo"
-    },
-    {
-      "src": "photos/gitex-exhibition-dubai/brand-led-wall.jpg",
-      "alt": "Color LED brand wall at GITEX Dubai with PORT, Energizer, prince, Razer, LUXA2 and Intel displays on a purple carpet",
-      "width": 1024,
-      "height": 768,
-      "layout": [
-        "half"
-      ],
-      "tag": "04 · Brand wall",
-      "title": "LED brand wall",
       "kind": "Photo"
     },
     {
@@ -110,7 +110,7 @@ const project: Project = {
   "sections": [
     {
       "type": "note",
-      "html": "The first image is the Dubai skyline. The other photos are from GITEX Dubai. Logos and stands that appear in the photos belong to the exhibitors at the show."
+      "html": "The other photos are from GITEX Dubai. Logos and stands that appear in the photos belong to the exhibitors at the show."
     }
   ],
   "cta": {
@@ -124,26 +124,26 @@ const project: Project = {
   "more": [
     {
       "slug": "damphad-exhibition-damascus",
-      "title": "DAMPHAD Exhibition, Damascus"
+      "title": "DAMPHAD Exhibition - Damascus"
     },
     {
       "slug": "ict-exhibition-cairo",
-      "title": "ICT Exhibition, Cairo"
+      "title": "ICT Exhibition - Cairo"
     },
     {
       "slug": "meraki-derma-jeddah",
-      "title": "Meraki Derma, Jeddah"
+      "title": "SAUDI Beauty - Jeddah"
     }
   ],
   "card": {
     "image": {
-      "src": "photos/gitex-exhibition-dubai/dubai-skyline.jpg",
-      "alt": "Dubai skyline at dusk: Burj Khalifa above the city and the lake at its base",
+      "src": "photos/gitex-exhibition-dubai/brand-led-wall.jpg",
+      "alt": "Color LED brand wall at GITEX Dubai with PORT, Energizer, prince, Razer, LUXA2 and Intel displays on a purple carpet",
       "width": 1024,
-      "height": 858
+      "height": 768
     },
     "tag": "Accomplished",
-    "title": "GITEX Exhibition · Dash Marketing project",
+    "title": "GITEX Exhibition - Dubai",
     "subtitle": "Dubai",
     "blurb": "GITEX Exhibition in Dubai."
   }

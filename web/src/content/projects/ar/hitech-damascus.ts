@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "hitech-damascus",
   "lang": "ar",
   "seo": {
-    "title": "معرض HiTech، دمشق | جناح AGT | EVENTS HUB",
-    "description": "جناح AGT من داش ماركتنغ في معرض HiTech، دمشق: جناح جزيرة أبيض بلافتة AGT معلّقة وشرائط LED على الأرضية ومحطات للشركاء ومكعب LED معلّق.",
+    "title": "معرض HiTech - دمشق | جناح AGT | EVENTS HUB",
+    "description": "جناح AGT من داش ماركتنغ في معرض HiTech - دمشق: جناح جزيرة أبيض بلافتة AGT معلّقة وشرائط LED على الأرضية ومحطات للشركاء ومكعب LED معلّق.",
     "image": {
       "src": "photos/hitech-damascus/full-stand.jpg",
-      "alt": "جناح AGT من داش ماركتنغ في معرض HiTech، دمشق: جناح جزيرة أبيض بلافتة AGT معلّقة ومحطات للشركاء وشرائط LED على الأرضية وزوّار في القاعة",
+      "alt": "جناح AGT من داش ماركتنغ في معرض HiTech - دمشق: جناح جزيرة أبيض بلافتة AGT معلّقة ومحطات للشركاء وشرائط LED على الأرضية وزوّار في القاعة",
       "width": 1024,
       "height": 576
     },
-    "breadcrumbName": "معرض HiTech، دمشق"
+    "breadcrumbName": "معرض HiTech - دمشق"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "معرض <bdi dir=\"ltr\">HiTech</bdi>، دمشق"
+    "current": "معرض <bdi dir=\"ltr\">HiTech</bdi> - دمشق"
   },
   "hero": {
     "eyebrow": "منجز · جناح معرض",
-    "title": "معرض <bdi dir=\"ltr\">HiTech</bdi>، دمشق",
-    "lede": "جناح AGT من داش ماركتنغ في معرض <bdi dir=\"ltr\">HiTech</bdi>، دمشق.",
+    "title": "معرض <bdi dir=\"ltr\">HiTech</bdi> - دمشق",
+    "lede": "جناح AGT من داش ماركتنغ في معرض <bdi dir=\"ltr\">HiTech</bdi> - دمشق.",
     "specsLabel": "منجز",
     "specs": [
       {
@@ -49,47 +49,47 @@ const project: Project = {
   "gallery": [
     {
       "src": "photos/hitech-damascus/full-stand.jpg",
-      "alt": "جناح AGT من داش ماركتنغ في معرض HiTech، دمشق: جناح جزيرة أبيض بلافتة AGT معلّقة ومحطات للشركاء وشرائط LED على الأرضية وزوّار في القاعة",
+      "alt": "جناح AGT من داش ماركتنغ في معرض HiTech - دمشق: جناح جزيرة أبيض بلافتة AGT معلّقة ومحطات للشركاء وشرائط LED على الأرضية وزوّار في القاعة",
       "width": 1024,
       "height": 576,
       "layout": [
-        "full"
+      "full"
       ],
       "tag": "01 · الجناح كاملاً",
-      "title": "معرض HiTech، دمشق · مشروع من داش ماركتنغ",
+      "title": "معرض HiTech - دمشق",
       "kind": "جناح AGT · التقنية والأمن"
     },
     {
-      "src": "photos/hitech-damascus/show-floor.jpg",
-      "alt": "قاعة معرض HiTech في دمشق مع جناح AGT وشاشة Finastra والأكشاك المجاورة",
-      "width": 1024,
-      "height": 576,
+      "src": "photos/hitech-damascus/event-brand.png",
+      "alt": "هوية معرض HiTech / Syria HiTech ICT Exhibition مع أرض المعارض",
+      "width": 1620,
+      "height": 1215,
       "layout": [
-        "full"
+      "full"
       ],
-      "tag": "02 · أرضية المعرض",
-      "title": "جناح AGT بين الممرات",
-      "kind": "معرض HiTech · دمشق"
+      "tag": "02 · هوية المعرض",
+      "title": "معرض HiTech",
+      "kind": "لوحة هوية"
     },
     {
-      "src": "photos/hitech-damascus/hall.jpg",
-      "alt": "منظر علوي لجناح AGT في معرض HiTech، دمشق بجانب عروض HPE وFinastra",
+      "src": "photos/hitech-damascus/stand-design.jpg",
+      "alt": "تصميم مقترح لجناح AGT في معرض HiTech - دمشق: تصور ثلاثي الأبعاد وواجهات ومخطط أرضية 10.00 × 7.25 م",
       "width": 1024,
-      "height": 576,
+      "height": 682,
       "layout": [
-        "half"
+      "full"
       ],
-      "tag": "03 · القاعة",
-      "title": "AGT مع HPE وFinastra",
+      "tag": "03 · مخطط",
+      "title": "الجناح المقترح · 72.5 م²",
       "kind": "معرض HiTech · دمشق"
     },
     {
       "src": "photos/hitech-damascus/reception.jpg",
-      "alt": "مكاتبا استقبال AGT وMannai Tech Hub في معرض HiTech، دمشق مع شاشات TrendAI وSADAD",
+      "alt": "مكاتبا استقبال AGT وMannai Tech Hub في معرض HiTech - دمشق مع شاشات TrendAI وSADAD",
       "width": 1024,
       "height": 682,
       "layout": [
-        "half"
+      "half"
       ],
       "tag": "04 · الاستقبال",
       "title": "مكاتبا AGT وMannai Tech Hub",
@@ -97,11 +97,11 @@ const project: Project = {
     },
     {
       "src": "photos/hitech-damascus/partner-stations.jpg",
-      "alt": "لافتة Mannai TechHub وAGT مع محطتي HP وTech Pace في معرض HiTech، دمشق",
+      "alt": "لافتة Mannai TechHub وAGT مع محطتي HP وTech Pace في معرض HiTech - دمشق",
       "width": 1024,
       "height": 682,
       "layout": [
-        "half"
+      "half"
       ],
       "tag": "05 · محطات الشركاء",
       "title": "HP وTech Pace",
@@ -113,7 +113,7 @@ const project: Project = {
       "width": 1024,
       "height": 682,
       "layout": [
-        "half"
+      "half"
       ],
       "tag": "06 · جدار LED",
       "title": "عرض الطب الشرعي للفيديو",
@@ -121,11 +121,11 @@ const project: Project = {
     },
     {
       "src": "photos/hitech-damascus/sadad-display.jpg",
-      "alt": "شاشة SADAD الكبيرة ومحطة Legrand داخل جناح AGT في معرض HiTech، دمشق",
+      "alt": "شاشة SADAD الكبيرة ومحطة Legrand داخل جناح AGT في معرض HiTech - دمشق",
       "width": 1024,
       "height": 682,
       "layout": [
-        "half"
+      "half"
       ],
       "tag": "07 · العرض الرئيسي",
       "title": "جدار SADAD وLegrand",
@@ -133,11 +133,11 @@ const project: Project = {
     },
     {
       "src": "photos/hitech-damascus/partner-screens.jpg",
-      "alt": "شاشات شركاء AGT وFinastra في معرض HiTech، دمشق",
+      "alt": "شاشات شركاء AGT وFinastra في معرض HiTech - دمشق",
       "width": 1024,
       "height": 682,
       "layout": [
-        "half"
+      "half"
       ],
       "tag": "08 · شاشات الشركاء",
       "title": "عروض AGT وFinastra",
@@ -145,27 +145,15 @@ const project: Project = {
     },
     {
       "src": "photos/hitech-damascus/build.jpg",
-      "alt": "جناح AGT قيد التركيب في معرض HiTech، دمشق: هيكل بشرائح بيضاء ومكعب LED معلّق وشرائط LED على الأرضية",
+      "alt": "جناح AGT قيد التركيب في معرض HiTech - دمشق: هيكل بشرائح بيضاء ومكعب LED معلّق وشرائط LED على الأرضية",
       "width": 576,
       "height": 1024,
       "layout": [
-        "third",
-        "tall"
+      "third",
+      "tall"
       ],
       "tag": "09 · التركيب",
       "title": "الهيكل المركزي ومكعب LED",
-      "kind": "معرض HiTech · دمشق"
-    },
-    {
-      "src": "photos/hitech-damascus/stand-design.jpg",
-      "alt": "تصميم مقترح لجناح AGT في معرض HiTech، دمشق: تصور ثلاثي الأبعاد وواجهات ومخطط أرضية 10.00 × 7.25 م",
-      "width": 1024,
-      "height": 682,
-      "layout": [
-        "full"
-      ],
-      "tag": "10 · التصميم",
-      "title": "الجناح المقترح · 72.5 م²",
       "kind": "معرض HiTech · دمشق"
     }
   ],
@@ -186,30 +174,30 @@ const project: Project = {
   "more": [
     {
       "slug": "syrpetro-damascus",
-      "title": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi>، دمشق"
+      "title": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi> - دمشق"
     },
     {
       "slug": "mannai-hitech-damascus",
-      "title": "معرض <bdi dir=\"ltr\">HiTech</bdi>، دمشق · <bdi dir=\"ltr\">Mannai TechHub</bdi>"
+      "title": "معرض <bdi dir=\"ltr\">HiTech</bdi> - دمشق · <bdi dir=\"ltr\">Mannai TechHub</bdi>"
     },
     {
       "slug": "texpo-damascus",
-      "title": "معرض TEXPO، دمشق"
+      "title": "معرض TEXPO - دمشق"
     },
     {
       "slug": "ict-exhibition-cairo",
-      "title": "معرض ICT، القاهرة"
+      "title": "معرض ICT - القاهرة"
     }
   ],
   "card": {
     "image": {
       "src": "photos/hitech-damascus/full-stand.jpg",
-      "alt": "جناح AGT من داش ماركتنغ في معرض HiTech، دمشق: جناح جزيرة أبيض بلافتة AGT معلّقة ومحطات للشركاء وشرائط LED على الأرضية وزوّار في القاعة",
+      "alt": "جناح AGT من داش ماركتنغ في معرض HiTech - دمشق: جناح جزيرة أبيض بلافتة AGT معلّقة ومحطات للشركاء وشرائط LED على الأرضية وزوّار في القاعة",
       "width": 1024,
       "height": 576
     },
     "tag": "منجز",
-    "title": "معرض HiTech، دمشق · مشروع من داش ماركتنغ",
+    "title": "معرض HiTech - دمشق",
     "subtitle": "جناح AGT · التقنية والأمن"
   }
 };

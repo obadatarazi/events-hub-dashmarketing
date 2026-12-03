@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "syrpetro-damascus-agt",
   "lang": "ar",
   "seo": {
-    "title": "معرض SYRPETRO، دمشق | جناح AGT | EVENTS HUB",
-    "description": "جناح AGT من داش ماركتنغ في معرض SYRPETRO، دمشق: جناح أبيض بهوية AGT مضاءة من الخلف وجدار LED كبير ومنطقة جلوس ولافتة دائرية معلّقة.",
+    "title": "معرض SYRPETRO - دمشق | جناح AGT | EVENTS HUB",
+    "description": "جناح AGT من داش ماركتنغ في معرض SYRPETRO - دمشق: جناح أبيض بهوية AGT مضاءة من الخلف وجدار LED كبير ومنطقة جلوس ولافتة دائرية معلّقة.",
     "image": {
       "src": "photos/syrpetro-damascus-agt/full-stand.jpg",
-      "alt": "جناح AGT من داش ماركتنغ في معرض SYRPETRO، دمشق: جناح أبيض بلوحات هوية AGT مضاءة من الخلف وشاشة LED ومقاعد جلوس وزوار",
+      "alt": "جناح AGT من داش ماركتنغ في معرض SYRPETRO - دمشق: جناح أبيض بلوحات هوية AGT مضاءة من الخلف وشاشة LED ومقاعد جلوس وزوار",
       "width": 1024,
       "height": 682
     },
-    "breadcrumbName": "معرض SYRPETRO، دمشق | AGT"
+    "breadcrumbName": "معرض SYRPETRO - دمشق"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi>، دمشق | AGT"
+    "current": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi> - دمشق"
   },
   "hero": {
     "eyebrow": "منجز · جناح معرض",
-    "title": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi>، دمشق",
-    "lede": "جناح AGT من داش ماركتنغ في معرض <bdi dir=\"ltr\">SYRPETRO</bdi>، دمشق.",
+    "title": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi> - دمشق",
+    "lede": "جناح AGT من داش ماركتنغ في معرض <bdi dir=\"ltr\">SYRPETRO</bdi> - دمشق.",
     "specsLabel": "منجز",
     "specs": [
       {
@@ -45,90 +45,102 @@ const project: Project = {
       }
     ]
   },
-  "galleryLabel": "صور جناح AGT في معرض SYRPETRO، دمشق",
+  "galleryLabel": "صور جناح AGT في معرض SYRPETRO - دمشق",
   "gallery": [
     {
       "src": "photos/syrpetro-damascus-agt/full-stand.jpg",
-      "alt": "جناح AGT من داش ماركتنغ في معرض SYRPETRO، دمشق: جناح أبيض بلوحات هوية AGT مضاءة من الخلف وشاشة LED تعرض SUPPORTING ومقاعد جلوس وزوار",
+      "alt": "جناح AGT من داش ماركتنغ في معرض SYRPETRO - دمشق: جناح أبيض بلوحات هوية AGT مضاءة من الخلف وشاشة LED تعرض SUPPORTING ومقاعد جلوس وزوار",
       "width": 1024,
       "height": 682,
       "layout": [
         "full"
       ],
       "tag": "01 · الجناح كاملاً",
-      "title": "معرض SYRPETRO، دمشق · مشروع من داش ماركتنغ",
+      "title": "معرض SYRPETRO - دمشق",
       "kind": "جناح AGT · التقنية والأمن"
     },
     {
+      "src": "photos/syrpetro-damascus-agt/event-brand.png",
+      "alt": "هوية معرض SYRPETRO",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+        "full"
+      ],
+      "tag": "02 · هوية المعرض",
+      "title": "معرض SYRPETRO",
+      "kind": "لوحة هوية"
+    },
+    {
+      "src": "photos/syrpetro-damascus-agt/stand-design.jpg",
+      "alt": "تصميم مقترح لجناح AGT في معرض SYRPETRO - دمشق، تصوير ثلاثي الأبعاد بزاوية: جدران بيضاء بلوحات AGT وأرائك ومكتب استقبال دائري وجدار LED داكن",
+      "width": 1024,
+      "height": 576,
+      "layout": [
+        "full"
+      ],
+      "tag": "03 · مخطط",
+      "title": "الجناح المقترح، منظور زاوي",
+      "kind": "تصوير ثلاثي الأبعاد"
+    },
+    {
       "src": "photos/syrpetro-damascus-agt/led-wall.jpg",
-      "alt": "شاشة LED في جناح AGT بمعرض SYRPETRO، دمشق تعرض عبارة Able To Operate بين لوحات شعار AGT المضاءة",
+      "alt": "شاشة LED في جناح AGT بمعرض SYRPETRO - دمشق تعرض عبارة Able To Operate بين لوحات شعار AGT المضاءة",
       "width": 1024,
       "height": 682,
       "layout": [
         "half"
       ],
-      "tag": "02 · جدار LED",
+      "tag": "04 · جدار LED",
       "title": "Able To Operate",
       "kind": "معرض SYRPETRO · دمشق"
     },
     {
       "src": "photos/syrpetro-damascus-agt/build-fascia.jpg",
-      "alt": "جناح AGT أثناء التركيب في معرض SYRPETRO، دمشق: عاملان على سلالم بجانب الواجهة البيضاء وشعار AGT، مع سجاد وكابلات على الأرض",
+      "alt": "جناح AGT أثناء التركيب في معرض SYRPETRO - دمشق: عاملان على سلالم بجانب الواجهة البيضاء وشعار AGT، مع سجاد وكابلات على الأرض",
       "width": 1024,
       "height": 576,
       "layout": [
         "half"
       ],
-      "tag": "03 · التركيب",
+      "tag": "05 · التركيب",
       "title": "تركيب الواجهة",
       "kind": "معرض SYRPETRO · دمشق"
     },
     {
       "src": "photos/syrpetro-damascus-agt/press-interview.jpg",
-      "alt": "مقابلة صحفية تحت اللافتة الدائرية المعلّقة لجناح AGT في معرض SYRPETRO، دمشق، مع كاميرات وميكروفونات أمام جدار LED",
+      "alt": "مقابلة صحفية تحت اللافتة الدائرية المعلّقة لجناح AGT في معرض SYRPETRO - دمشق، مع كاميرات وميكروفونات أمام جدار LED",
       "width": 768,
       "height": 1024,
       "layout": [
         "third",
         "tall"
       ],
-      "tag": "04 · الإعلام",
+      "tag": "06 · الإعلام",
       "title": "مقابلة تحت اللافتة الدائرية",
       "kind": "معرض SYRPETRO · دمشق"
     },
     {
       "src": "photos/syrpetro-damascus-agt/led-wall-build.jpg",
-      "alt": "جناح AGT أثناء الإعداد في معرض SYRPETRO، دمشق: لوحة LED سوداء وتغليف من الفلين واللافتة الدائرية المعلّقة قبل افتتاح المعرض",
+      "alt": "جناح AGT أثناء الإعداد في معرض SYRPETRO - دمشق: لوحة LED سوداء وتغليف من الفلين واللافتة الدائرية المعلّقة قبل افتتاح المعرض",
       "width": 1024,
       "height": 768,
       "layout": [
         "third"
       ],
-      "tag": "05 · الإعداد",
+      "tag": "07 · الإعداد",
       "title": "قبل الافتتاح",
       "kind": "معرض SYRPETRO · دمشق"
     },
     {
-      "src": "photos/syrpetro-damascus-agt/stand-design.jpg",
-      "alt": "تصميم مقترح لجناح AGT في معرض SYRPETRO، دمشق، تصوير ثلاثي الأبعاد بزاوية: جدران بيضاء بلوحات AGT وأرائك ومكتب استقبال دائري وجدار LED داكن",
-      "width": 1024,
-      "height": 576,
-      "layout": [
-        "third"
-      ],
-      "tag": "06 · التصميم",
-      "title": "الجناح المقترح، منظور زاوي",
-      "kind": "تصوير ثلاثي الأبعاد"
-    },
-    {
       "src": "photos/syrpetro-damascus-agt/stand-design-front.jpg",
-      "alt": "التصميم المقترح لجناح AGT في معرض SYRPETRO، دمشق، تصوير ثلاثي الأبعاد من الأمام: لافتة دائرية معلّقة وجدار LED داكن وأرائك ومكتب استقبال دائري على أرضية رمادية",
+      "alt": "التصميم المقترح لجناح AGT في معرض SYRPETRO - دمشق، تصوير ثلاثي الأبعاد من الأمام: لافتة دائرية معلّقة وجدار LED داكن وأرائك ومكتب استقبال دائري على أرضية رمادية",
       "width": 1024,
       "height": 576,
       "layout": [
         "full"
       ],
-      "tag": "07 · التصميم",
+      "tag": "08 · التصميم",
       "title": "الجناح المقترح، منظور أمامي",
       "kind": "تصوير ثلاثي الأبعاد"
     }
@@ -150,26 +162,26 @@ const project: Project = {
   "more": [
     {
       "slug": "syrpetro-damascus",
-      "title": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi>، دمشق · Bluestone Energy"
+      "title": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi> - دمشق · Bluestone Energy"
     },
     {
       "slug": "texpo-damascus",
-      "title": "معرض <bdi dir=\"ltr\">TEXPO</bdi>، دمشق"
+      "title": "معرض <bdi dir=\"ltr\">TEXPO</bdi> - دمشق"
     },
     {
       "slug": "hitech-damascus",
-      "title": "معرض HiTech، دمشق"
+      "title": "معرض HiTech - دمشق"
     }
   ],
   "card": {
     "image": {
       "src": "photos/syrpetro-damascus-agt/full-stand.jpg",
-      "alt": "جناح AGT من داش ماركتنغ في معرض SYRPETRO، دمشق: جناح أبيض بلوحات هوية AGT مضاءة من الخلف وشاشة LED ومقاعد جلوس وزوار",
+      "alt": "جناح AGT من داش ماركتنغ في معرض SYRPETRO - دمشق: جناح أبيض بلوحات هوية AGT مضاءة من الخلف وشاشة LED ومقاعد جلوس وزوار",
       "width": 1024,
       "height": 682
     },
     "tag": "منجز",
-    "title": "معرض SYRPETRO، دمشق · مشروع من داش ماركتنغ",
+    "title": "معرض SYRPETRO - دمشق",
     "subtitle": "AGT · Tech &amp; Security",
     "subtitleDir": "ltr"
   }

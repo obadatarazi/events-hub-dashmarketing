@@ -4,7 +4,7 @@ const project: Project = {
   "slug": "world-defense-show-riyadh",
   "lang": "ar",
   "seo": {
-    "title": "معرض World Defense Show، الرياض | EVENTS HUB",
+    "title": "معرض World Defense Show - الرياض | EVENTS HUB",
     "description": "جناح AGT من داش ماركتنغ في معرض World Defense Show في الرياض: جناح أبيض منحنٍ، غرفة اجتماعات زجاجية، جدار خشبي، لافتة AGT معلّقة، ولوحة تصميم بمقاس 8 في 6 م.",
     "image": {
       "src": "photos/world-defense-show-riyadh/show-floor.jpg",
@@ -12,13 +12,13 @@ const project: Project = {
       "width": 1024,
       "height": 576
     },
-    "breadcrumbName": "معرض World Defense Show، الرياض"
+    "breadcrumbName": "معرض World Defense Show - الرياض"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "معرض World Defense Show، الرياض"
+    "current": "معرض World Defense Show - الرياض"
   },
   "hero": {
     "eyebrow": "منجز · جناح معرض",
@@ -56,7 +56,7 @@ const project: Project = {
         "full"
       ],
       "tag": "01 · قاعة العرض",
-      "title": "معرض World Defense Show، الرياض · مشروع من داش ماركتنغ",
+      "title": "معرض World Defense Show - الرياض",
       "kind": "جناح AGT · التقنية والأمن"
     },
     {
@@ -73,6 +73,18 @@ const project: Project = {
       "kind": "جناح AGT"
     },
     {
+      "src": "photos/world-defense-show-riyadh/stand-design.jpg",
+      "alt": "لوحة تصميم جناح AGT لمعرض World Defense Show في الرياض: مخطط أرضية 8000 في 6000 مم وارتفاعات 3000 مم ومنظور ثلاثي الأبعاد وجدول أثاث ومواد",
+      "width": 1024,
+      "height": 682,
+      "layout": [
+        "full"
+      ],
+      "tag": "03 · مخطط",
+      "title": "لوحة التصميم · 8 × 6 م",
+      "kind": "ارتفاع 3 م"
+    },
+    {
       "src": "photos/world-defense-show-riyadh/hanging-sign.jpg",
       "alt": "لافتة AGT معلّقة فوق الأرضية المفتوحة في معرض World Defense Show في الرياض، مع طائرة بدون طيار على حامل شبكي",
       "width": 576,
@@ -81,7 +93,7 @@ const project: Project = {
         "third",
         "tall"
       ],
-      "tag": "03 · اللافتة المعلّقة",
+      "tag": "04 · اللافتة المعلّقة",
       "title": "لافتة AGT فوق الأرضية",
       "kind": "World Defense Show"
     },
@@ -94,7 +106,7 @@ const project: Project = {
         "third",
         "tall"
       ],
-      "tag": "04 · في القاعة",
+      "tag": "05 · في القاعة",
       "title": "مقدّم أمام الجناح",
       "kind": "World Defense Show"
     },
@@ -107,7 +119,7 @@ const project: Project = {
         "third",
         "tall"
       ],
-      "tag": "05 · عرض",
+      "tag": "06 · عرض",
       "title": "طائرة بجناح شمسي",
       "kind": "قاعة العرض"
     },
@@ -120,7 +132,7 @@ const project: Project = {
         "third",
         "tall"
       ],
-      "tag": "06 · عرض",
+      "tag": "07 · عرض",
       "title": "UAV · XSUN",
       "kind": "قاعة العرض"
     },
@@ -133,21 +145,9 @@ const project: Project = {
         "third",
         "tall"
       ],
-      "tag": "07 · عرض",
+      "tag": "08 · عرض",
       "title": "وحدة استشعار وشاشة",
       "kind": "قاعة العرض"
-    },
-    {
-      "src": "photos/world-defense-show-riyadh/stand-design.jpg",
-      "alt": "لوحة تصميم جناح AGT لمعرض World Defense Show في الرياض: مخطط أرضية 8000 في 6000 مم وارتفاعات 3000 مم ومنظور ثلاثي الأبعاد وجدول أثاث ومواد",
-      "width": 1024,
-      "height": 682,
-      "layout": [
-        "full"
-      ],
-      "tag": "08 · التصميم",
-      "title": "لوحة التصميم · 8 × 6 م",
-      "kind": "ارتفاع 3 م"
     }
   ],
   "sections": [
@@ -195,15 +195,15 @@ const project: Project = {
   "more": [
     {
       "slug": "hitech-damascus",
-      "title": "معرض HiTech، دمشق"
+      "title": "معرض HiTech - دمشق"
     },
     {
       "slug": "texpo-damascus",
-      "title": "معرض TEXPO، دمشق"
+      "title": "معرض TEXPO - دمشق"
     },
     {
       "slug": "iss-exhibition-kuala-lumpur",
-      "title": "معرض ISS، كوالالمبور"
+      "title": "معرض ISS - كوالالمبور"
     }
   ],
   "card": {
@@ -214,7 +214,7 @@ const project: Project = {
       "height": 576
     },
     "tag": "منجز",
-    "title": "معرض World Defense Show، الرياض · مشروع من داش ماركتنغ",
+    "title": "معرض World Defense Show - الرياض",
     "subtitle": "جناح AGT · التقنية والأمن"
   }
 };

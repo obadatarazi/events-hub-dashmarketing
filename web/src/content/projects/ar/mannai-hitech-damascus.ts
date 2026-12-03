@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "mannai-hitech-damascus",
   "lang": "ar",
   "seo": {
-    "title": "معرض HiTech، دمشق | Mannai TechHub | EVENTS HUB",
-    "description": "جناح Mannai TechHub من داش ماركتنغ في معرض HiTech، دمشق: شرائح خشبية كستنائية وجدار شعارات الشركاء ومنطقة جلوس ومكتب استقبال أزرق لـ Mannai Technologies وAGT.",
+    "title": "معرض HiTech - دمشق | Mannai TechHub | EVENTS HUB",
+    "description": "جناح Mannai TechHub من داش ماركتنغ في معرض HiTech - دمشق: شرائح خشبية كستنائية وجدار شعارات الشركاء ومنطقة جلوس ومكتب استقبال أزرق لـ Mannai Technologies وAGT.",
     "image": {
       "src": "photos/mannai-hitech-damascus/full-stand.jpg",
-      "alt": "جناح Mannai Technologies TechHub وAGT من داش ماركتنغ في معرض HiTech، دمشق: جدار شعارات الشركاء ومنطقة جلوس ومكتب استقبال بعلامة تجارية",
+      "alt": "جناح Mannai Technologies TechHub وAGT من داش ماركتنغ في معرض HiTech - دمشق: جدار شعارات الشركاء ومنطقة جلوس ومكتب استقبال بعلامة تجارية",
       "width": 1024,
       "height": 576
     },
-    "breadcrumbName": "معرض HiTech، دمشق"
+    "breadcrumbName": "معرض HiTech - دمشق"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "معرض <bdi dir=\"ltr\">HiTech</bdi>، دمشق"
+    "current": "معرض <bdi dir=\"ltr\">HiTech</bdi> - دمشق"
   },
   "hero": {
     "eyebrow": "منجز · جناح معرض",
-    "title": "معرض <bdi dir=\"ltr\">HiTech</bdi>، دمشق",
-    "lede": "جناح <bdi dir=\"ltr\">Mannai TechHub</bdi> من داش ماركتنغ في معرض <bdi dir=\"ltr\">HiTech</bdi>، دمشق.",
+    "title": "معرض <bdi dir=\"ltr\">HiTech</bdi> - دمشق",
+    "lede": "جناح <bdi dir=\"ltr\">Mannai TechHub</bdi> من داش ماركتنغ في معرض <bdi dir=\"ltr\">HiTech</bdi> - دمشق.",
     "specsLabel": "منجز",
     "specs": [
       {
@@ -49,37 +49,61 @@ const project: Project = {
   "gallery": [
     {
       "src": "photos/mannai-hitech-damascus/full-stand.jpg",
-      "alt": "جناح Mannai Technologies TechHub وAGT من داش ماركتنغ في معرض HiTech، دمشق: جدار شعارات الشركاء ومنطقة جلوس ومكتب استقبال بعلامة تجارية",
+      "alt": "جناح Mannai Technologies TechHub وAGT من داش ماركتنغ في معرض HiTech - دمشق: جدار شعارات الشركاء ومنطقة جلوس ومكتب استقبال بعلامة تجارية",
       "width": 1024,
       "height": 576,
       "layout": [
         "full"
       ],
       "tag": "01 · الجناح كاملاً",
-      "title": "معرض HiTech، دمشق · مشروع من داش ماركتنغ",
+      "title": "معرض HiTech - دمشق",
       "kind": "Mannai TechHub · Tech &amp; Security"
     },
     {
+      "src": "photos/mannai-hitech-damascus/event-brand.png",
+      "alt": "هوية معرض HiTech / Syria HiTech ICT Exhibition مع أرض المعارض",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+        "full"
+      ],
+      "tag": "02 · هوية المعرض",
+      "title": "معرض HiTech",
+      "kind": "لوحة هوية"
+    },
+    {
+      "src": "photos/mannai-hitech-damascus/stand-design.jpg",
+      "alt": "تصميم مقترح لجناح Mannai Technologies TechHub وAGT في معرض HiTech - دمشق: تصور ثلاثي الأبعاد وواجهات ومخطط أرضية 8.00 × 6.00 م",
+      "width": 1024,
+      "height": 682,
+      "layout": [
+        "full"
+      ],
+      "tag": "03 · مخطط",
+      "title": "الجناح المقترح · 48 م²",
+      "kind": "معرض HiTech · دمشق"
+    },
+    {
       "src": "photos/mannai-hitech-damascus/lounge.jpg",
-      "alt": "منظر جانبي لجناح Mannai TechHub في معرض HiTech، دمشق مع شرائح خشبية كستنائية وكراسي بيضاء وجدار رسومي مضاء",
+      "alt": "منظر جانبي لجناح Mannai TechHub في معرض HiTech - دمشق مع شرائح خشبية كستنائية وكراسي بيضاء وجدار رسومي مضاء",
       "width": 1024,
       "height": 576,
       "layout": [
         "full"
       ],
-      "tag": "02 · منطقة الجلوس",
+      "tag": "04 · منطقة الجلوس",
       "title": "الشرائح الخشبية والجلوس",
       "kind": "معرض HiTech · دمشق"
     },
     {
       "src": "photos/mannai-hitech-damascus/reception.jpg",
-      "alt": "مكتب استقبال Mannai Technologies TechHub الأزرق في معرض HiTech، دمشق مع الموظفين والزوار بجانب جدار Your choice make a difference",
+      "alt": "مكتب استقبال Mannai Technologies TechHub الأزرق في معرض HiTech - دمشق مع الموظفين والزوار بجانب جدار Your choice make a difference",
       "width": 1000,
       "height": 750,
       "layout": [
         "half"
       ],
-      "tag": "03 · الاستقبال",
+      "tag": "05 · الاستقبال",
       "title": "المكتب الأزرق وجدار العلامة",
       "kind": "معرض HiTech · دمشق"
     },
@@ -91,7 +115,7 @@ const project: Project = {
       "layout": [
         "half"
       ],
-      "tag": "04 · الاجتماع",
+      "tag": "06 · الاجتماع",
       "title": "جدار الشركاء والمحادثات",
       "kind": "معرض HiTech · دمشق"
     },
@@ -104,20 +128,8 @@ const project: Project = {
         "third",
         "tall"
       ],
-      "tag": "05 · الفريق",
+      "tag": "07 · الفريق",
       "title": "على أرضية المعرض",
-      "kind": "معرض HiTech · دمشق"
-    },
-    {
-      "src": "photos/mannai-hitech-damascus/stand-design.jpg",
-      "alt": "تصميم مقترح لجناح Mannai Technologies TechHub وAGT في معرض HiTech، دمشق: تصور ثلاثي الأبعاد وواجهات ومخطط أرضية 8.00 × 6.00 م",
-      "width": 1024,
-      "height": 682,
-      "layout": [
-        "full"
-      ],
-      "tag": "06 · التصميم",
-      "title": "الجناح المقترح · 48 م²",
       "kind": "معرض HiTech · دمشق"
     }
   ],
@@ -138,30 +150,30 @@ const project: Project = {
   "more": [
     {
       "slug": "syrpetro-damascus",
-      "title": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi>، دمشق"
+      "title": "معرض <bdi dir=\"ltr\">SYRPETRO</bdi> - دمشق"
     },
     {
       "slug": "hitech-damascus",
-      "title": "معرض <bdi dir=\"ltr\">HiTech</bdi>، دمشق"
+      "title": "معرض <bdi dir=\"ltr\">HiTech</bdi> - دمشق"
     },
     {
       "slug": "texpo-damascus",
-      "title": "معرض TEXPO، دمشق"
+      "title": "معرض TEXPO - دمشق"
     },
     {
       "slug": "ict-exhibition-cairo",
-      "title": "معرض ICT، القاهرة"
+      "title": "معرض ICT - القاهرة"
     }
   ],
   "card": {
     "image": {
       "src": "photos/mannai-hitech-damascus/full-stand.jpg",
-      "alt": "جناح Mannai Technologies TechHub وAGT من داش ماركتنغ في معرض HiTech، دمشق: جدار شعارات الشركاء ومنطقة جلوس ومكتب استقبال بعلامة تجارية",
+      "alt": "جناح Mannai Technologies TechHub وAGT من داش ماركتنغ في معرض HiTech - دمشق: جدار شعارات الشركاء ومنطقة جلوس ومكتب استقبال بعلامة تجارية",
       "width": 1024,
       "height": 576
     },
     "tag": "منجز",
-    "title": "معرض HiTech، دمشق · مشروع من داش ماركتنغ",
+    "title": "معرض HiTech - دمشق",
     "subtitle": "Mannai TechHub · Tech &amp; Security",
     "subtitleDir": "ltr"
   }

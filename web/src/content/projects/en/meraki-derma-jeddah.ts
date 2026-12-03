@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "meraki-derma-jeddah",
   "lang": "en",
   "seo": {
-    "title": "Meraki Derma Jeddah: 70 sqm Island Stand | EVENTS HUB",
-    "description": "A 70 sqm (10 m x 7 m) island exhibition stand for Meraki Derma, an Italian skincare and haircare company, in Jeddah, KSA. A Dash Marketing project by EVENTS HUB.",
+    "title": "SAUDI Beauty - Jeddah: 70 sqm Island Stand | EVENTS HUB",
+    "description": "A 70 sqm (10 m x 7 m) island exhibition stand for Meraki Derma, an Italian skincare and haircare company, in Jeddah, KSA.",
     "image": {
       "src": "photos/meraki-derma-jeddah/island-stand-reception.jpg",
       "alt": "Meraki Derma 70 sqm island stand in Jeddah, reception view: curved white desk with illuminated Meraki logo, LED video wall, backlit product shelves and a glass meeting room",
       "width": 1600,
       "height": 900
     },
-    "breadcrumbName": "Meraki Derma"
+    "breadcrumbName": "SAUDI Beauty - Jeddah"
   },
   "crumbs": {
     "label": "Breadcrumb",
     "home": "EVENTS HUB",
     "projects": "Projects",
-    "current": "Meraki Derma"
+    "current": "SAUDI Beauty - Jeddah"
   },
   "hero": {
     "eyebrow": "Proposed · Exhibition stand",
-    "title": "Meraki Derma",
-    "lede": "An Italian skincare and haircare company. Dash Marketing project. 70 sqm island stand (10.00 m × 7.00 m) in Jeddah, KSA.",
+    "title": "SAUDI Beauty - Jeddah",
+    "lede": "An Italian skincare and haircare company. 70 sqm island stand (10.00 m × 7.00 m) in Jeddah, KSA.",
     "specsLabel": "Proposed",
     "specs": [
       {
@@ -75,6 +75,18 @@ const project: Project = {
       "kind": "3D render"
     },
     {
+      "src": "photos/meraki-derma-jeddah/70sqm-plan-and-elevations.jpg",
+      "alt": "Meraki Derma 70 sqm island stand in Jeddah: top-down plan, 10.00 m by 7.00 m, with front and side elevations 4.00 m high",
+      "width": 1254,
+      "height": 1254,
+      "layout": [
+        "full"
+      ],
+      "tag": "03 · Plan",
+      "title": "Plan and elevations",
+      "kind": "Design drawing"
+    },
+    {
       "src": "photos/meraki-derma-jeddah/island-stand-overview.jpg",
       "alt": "Meraki Derma 70 sqm island stand in Jeddah: perspective render above a floor plan of 10.00 m by 7.00 m and a second angle of the stand",
       "width": 1536,
@@ -82,21 +94,9 @@ const project: Project = {
       "layout": [
         "half"
       ],
-      "tag": "03 · Overview",
+      "tag": "04 · Overview",
       "title": "Stand and plan overview",
       "kind": "3D render"
-    },
-    {
-      "src": "photos/meraki-derma-jeddah/70sqm-plan-and-elevations.jpg",
-      "alt": "Meraki Derma 70 sqm island stand in Jeddah: top-down plan, 10.00 m by 7.00 m, with front and side elevations 4.00 m high",
-      "width": 1254,
-      "height": 1254,
-      "layout": [
-        "half"
-      ],
-      "tag": "04 · Plan",
-      "title": "Plan and elevations",
-      "kind": "Design drawing"
     },
     {
       "src": "photos/meraki-derma-jeddah/stand-views.jpg",
@@ -253,35 +253,35 @@ const project: Project = {
     "text": "Send the floor plan and show dates. We reply with a concept direction.",
     "primary": "Start a brief",
     "whatsapp": "Message us on WhatsApp",
-    "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20Meraki%20Derma%20stand%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
+    "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20SAUDI%20Beauty%20-%20Jeddah%20stand%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
   },
   "more": [
     {
       "slug": "events-hub-proposed-mockup",
-      "title": "EVENTS HUB Proposed Mockup"
+      "title": "EVENTS HUB - Proposed Design"
     },
     {
       "slug": "texpo-damascus",
-      "title": "TEXPO - Damascus"
+      "title": "TEXPO Exhibition - Damascus"
     },
     {
       "slug": "hitech-damascus",
-      "title": "HiTech - Damascus"
+      "title": "HiTech Exhibition - Damascus"
     },
     {
       "slug": "ict-exhibition-cairo",
-      "title": "ICT Exhibition, Cairo"
+      "title": "ICT Exhibition - Cairo"
     }
   ],
   "card": {
     "image": {
       "src": "photos/meraki-derma-jeddah/island-stand-reception.jpg",
-      "alt": "Meraki Derma 70 sqm island stand in Jeddah: curved white reception desk with illuminated Meraki logo, LED video wall and backlit product shelves",
+      "alt": "Meraki Derma 70 sqm island stand in Jeddah, reception view: curved white desk with illuminated Meraki logo, LED video wall, backlit product shelves and a glass meeting room",
       "width": 1600,
       "height": 900
     },
     "tag": "Proposed",
-    "title": "Meraki Derma · Dash Marketing project",
+    "title": "SAUDI Beauty - Jeddah",
     "subtitle": "Meraki Derma, an Italian skincare and haircare company",
     "blurb": "A 70 sqm island stand in Jeddah, KSA."
   }

@@ -1,10 +1,10 @@
-/* EVENTS HUB v2: Arabic / RTL layer. Loaded after styles.css on /events/ar/ only. */
+/* EVENTS HUB v2: Arabic / RTL layer. Loaded after styles.css on Arabic pages (the default routes). */
 html[lang="ar"] { --font: "Poppins", "Cairo", "Tajawal", system-ui, sans-serif; --script: "Cairo", "Tajawal", sans-serif; --meta: "Poppins", "Cairo", system-ui, sans-serif; }
 html[lang="ar"] body { font-family: var(--font); line-height: 1.75; }
 /* Arabic letters must stay joined: no tracking, no forced caps */
 html[lang="ar"] *, html[lang="ar"] *::before, html[lang="ar"] *::after { letter-spacing: 0 !important; text-transform: none !important; }
 html[lang="ar"] h1, html[lang="ar"] h2, html[lang="ar"] h3 { line-height: 1.28; }
-html[lang="ar"] .hero h1 { line-height: 1.2; font-size: clamp(40px, min(6vw, 9.6vh), 84px); }
+html[lang="ar"] .hero h1 { line-height: 1.2; font-size: clamp(36px, min(5.2vw, 8.4vh), 72px); }
 html[lang="ar"] .script, html[lang="ar"] .hero h1 .script, html[lang="ar"] .foot-big .script, html[lang="ar"] .custom-band .script, html[lang="ar"] .h-card--cta .script {
   font-family: "Cairo", "Tajawal", sans-serif; font-style: normal; font-weight: 800; font-size: 1em; color: var(--lime); padding: 0 .05em;
 }
@@ -82,7 +82,7 @@ a[dir="ltr"] { text-align: right; }
 .showcase-head { direction: rtl; }
 
 /* v6 project pages */
-html[lang="ar"] .p-hero h1 { line-height: 1.25; font-size: clamp(38px, 6.2vw, 84px); }
+html[lang="ar"] .p-hero h1 { line-height: 1.25; font-size: clamp(34px, 5.4vw, 72px); }
 html[lang="ar"] .p-specs dt, html[lang="ar"] .crumbs ol { letter-spacing: 0; }
 html[lang="ar"] .p-materials li { line-height: 1.7; }
 html[lang="ar"] .p-fig figcaption b { font-size: 17px; }

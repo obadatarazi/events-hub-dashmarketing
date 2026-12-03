@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "texpo-damascus",
   "lang": "en",
   "seo": {
-    "title": "TEXPO - Damascus | AGT Stand | EVENTS HUB",
-    "description": "AGT stand by Dash Marketing at TEXPO - Damascus: a white corner stand with backlit logo, LED screen, partner PODs and amber floor-edge light.",
+    "title": "TEXPO Exhibition - Damascus | AGT Stand | EVENTS HUB",
+    "description": "AGT stand by Dash Marketing at TEXPO Exhibition - Damascus: a white corner stand with backlit logo, LED screen, partner PODs and amber floor-edge light.",
     "image": {
-      "src": "photos/texpo-damascus/corner-stand.jpg",
-      "alt": "AGT exhibition booth by Dash Marketing at TEXPO - Damascus: white corner stand with backlit logo, LED screen, partner PODs, hanging square sign and amber floor-edge light",
+      "src": "photos/texpo-damascus/show-floor.jpg",
+      "alt": "AGT stand on the TEXPO Exhibition - Damascus show floor: Cisco Partner and Nokia PODs, hanging AGT cube and neighbouring stands",
       "width": 1024,
       "height": 768
     },
-    "breadcrumbName": "TEXPO - Damascus"
+    "breadcrumbName": "TEXPO Exhibition - Damascus"
   },
   "crumbs": {
     "label": "Breadcrumb",
     "home": "EVENTS HUB",
     "projects": "Projects",
-    "current": "TEXPO - Damascus"
+    "current": "TEXPO Exhibition - Damascus"
   },
   "hero": {
     "eyebrow": "Accomplished · Exhibition stand",
-    "title": "TEXPO - Damascus",
-    "lede": "AGT stand by Dash Marketing at TEXPO - Damascus.",
+    "title": "TEXPO Exhibition - Damascus",
+    "lede": "AGT stand by Dash Marketing at TEXPO Exhibition - Damascus.",
     "specsLabel": "Accomplished",
     "specs": [
       {
@@ -44,63 +44,63 @@ const project: Project = {
       }
     ]
   },
-  "galleryLabel": "TEXPO - Damascus photos",
+  "galleryLabel": "TEXPO Exhibition - Damascus photos",
   "gallery": [
     {
-      "src": "photos/texpo-damascus/corner-stand.jpg",
-      "alt": "AGT exhibition booth by Dash Marketing at TEXPO - Damascus: white corner stand with backlit logo, LED screen, partner PODs, hanging square sign and amber floor-edge light",
+      "src": "photos/texpo-damascus/show-floor.jpg",
+      "alt": "AGT stand on the TEXPO Exhibition - Damascus show floor: Cisco Partner and Nokia PODs, hanging AGT cube and neighbouring stands",
       "width": 1024,
       "height": 768,
       "layout": [
-        "full"
+      "full"
       ],
-      "tag": "01 · Full stand",
-      "title": "TEXPO - Damascus · Dash Marketing project",
+      "tag": "01 · Show floor",
+      "title": "TEXPO Exhibition - Damascus",
       "kind": "AGT stand · Tech &amp; Security"
     },
     {
+      "src": "photos/texpo-damascus/corner-stand.jpg",
+      "alt": "AGT exhibition booth by Dash Marketing at TEXPO Exhibition - Damascus: white corner stand with backlit logo, LED screen, partner PODs, hanging square sign and amber floor-edge light",
+      "width": 1024,
+      "height": 768,
+      "layout": [
+      "half"
+      ],
+      "tag": "02 · Full stand",
+      "title": "Corner stand view",
+      "kind": "AGT stand · Tech &amp; Security"
+    },
+    {
+      "src": "photos/texpo-damascus/event-brand.png",
+      "alt": "TEXPO Exhibition event brand graphic",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+      "half"
+      ],
+      "tag": "03 · Event brand",
+      "title": "TEXPO Exhibition",
+      "kind": "Brand sheet"
+    },
+    {
       "src": "photos/texpo-damascus/full-stand.jpg",
-      "alt": "AGT stand at TEXPO - Damascus: curved white reception desk with backlit logo, LED video wall and partner PODs",
+      "alt": "AGT stand at TEXPO Exhibition - Damascus: curved white reception desk with backlit logo, LED video wall and partner PODs",
       "width": 1024,
       "height": 576,
       "layout": [
-        "full"
+      "full"
       ],
-      "tag": "02 · Reception",
+      "tag": "04 · Reception",
       "title": "Curved desk &amp; LED wall",
       "kind": "TEXPO · Damascus"
     },
     {
-      "src": "photos/texpo-damascus/show-floor.jpg",
-      "alt": "AGT stand on the TEXPO - Damascus show floor: Cisco Partner and Nokia PODs, hanging AGT cube and neighbouring stands",
-      "width": 1024,
-      "height": 768,
-      "layout": [
-        "half"
-      ],
-      "tag": "03 · Show floor",
-      "title": "Partner PODs on the aisle",
-      "kind": "TEXPO · Damascus"
-    },
-    {
-      "src": "photos/texpo-damascus/aisle.jpg",
-      "alt": "Wide aisle view of the AGT stand at TEXPO - Damascus with Cisco Partner POD, Nokia POD and hanging AGT sign",
-      "width": 1024,
-      "height": 768,
-      "layout": [
-        "half"
-      ],
-      "tag": "04 · Aisle",
-      "title": "Corner stand from the hall",
-      "kind": "TEXPO · Damascus"
-    },
-    {
       "src": "photos/texpo-damascus/led-wall-build.jpg",
-      "alt": "AGT LED wall during build at TEXPO - Damascus: Advanced German Technology fascia and SDG Visual Solutions rental screen, with a ladder on the floor",
+      "alt": "AGT LED wall during build at TEXPO Exhibition - Damascus: Advanced German Technology fascia and SDG Visual Solutions rental screen, with a ladder on the floor",
       "width": 1024,
       "height": 768,
       "layout": [
-        "half"
+      "half"
       ],
       "tag": "05 · Build",
       "title": "LED wall during install",
@@ -108,11 +108,11 @@ const project: Project = {
     },
     {
       "src": "photos/texpo-damascus/team.jpg",
-      "alt": "Three people at TEXPO - Damascus in front of an AGT partner backdrop and a German flag; one badge shows the TEXPO mark",
+      "alt": "Three people at TEXPO Exhibition - Damascus in front of an AGT partner backdrop and a German flag; one badge shows the TEXPO mark",
       "width": 1024,
       "height": 768,
       "layout": [
-        "half"
+      "half"
       ],
       "tag": "06 · Team",
       "title": "On the floor at TEXPO",
@@ -120,12 +120,12 @@ const project: Project = {
     },
     {
       "src": "photos/texpo-damascus/build.jpg",
-      "alt": "AGT stand under construction at TEXPO - Damascus: backlit Advanced German Technology logo above a wooden-slat arched opening",
+      "alt": "AGT stand under construction at TEXPO Exhibition - Damascus: backlit Advanced German Technology logo above a wooden-slat arched opening",
       "width": 768,
       "height": 1024,
       "layout": [
-        "third",
-        "tall"
+      "third",
+      "tall"
       ],
       "tag": "07 · Structure",
       "title": "Wooden-slat arch during build",
@@ -137,7 +137,7 @@ const project: Project = {
       "width": 1080,
       "height": 810,
       "layout": [
-        "third"
+      "third"
       ],
       "tag": "08 · Feature wall",
       "title": "Backlit LED lines",
@@ -149,8 +149,8 @@ const project: Project = {
       "width": 810,
       "height": 1080,
       "layout": [
-        "third",
-        "tall"
+      "third",
+      "tall"
       ],
       "tag": "09 · PODs",
       "title": "Partner demo totems",
@@ -169,39 +169,39 @@ const project: Project = {
     "text": "Send the floor plan and show dates. We reply with a concept direction.",
     "primary": "Start a brief",
     "whatsapp": "Message us on WhatsApp",
-    "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20TEXPO%20-%20Damascus%20stand%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
+    "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20TEXPO%20Exhibition%20-%20Damascus%20stand%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
   },
   "more": [
     {
       "slug": "texpo-damascus-it-services",
-      "title": "TEXPO - Damascus · National Authority for IT Services"
+      "title": "TEXPO Exhibition - Damascus · National Authority for IT Services"
     },
     {
       "slug": "hitech-damascus",
-      "title": "HiTech - Damascus"
+      "title": "HiTech Exhibition - Damascus"
     },
     {
       "slug": "ict-exhibition-cairo",
-      "title": "ICT Exhibition, Cairo"
+      "title": "ICT Exhibition - Cairo"
     },
     {
       "slug": "gitex-exhibition-dubai",
-      "title": "GITEX Exhibition, Dubai"
+      "title": "GITEX Exhibition - Dubai"
     },
     {
       "slug": "iss-exhibition-kuala-lumpur",
-      "title": "ISS Exhibition, Kuala Lumpur"
+      "title": "ISS Exhibition - Kuala Lumpur"
     }
   ],
   "card": {
     "image": {
-      "src": "photos/texpo-damascus/corner-stand.jpg",
-      "alt": "AGT exhibition booth by Dash Marketing at TEXPO - Damascus: white corner stand with backlit logo, LED screen, partner PODs, hanging square sign and amber floor-edge light",
+      "src": "photos/texpo-damascus/show-floor.jpg",
+      "alt": "AGT stand on the TEXPO Exhibition - Damascus show floor: Cisco Partner and Nokia PODs, hanging AGT cube and neighbouring stands",
       "width": 1024,
       "height": 768
     },
     "tag": "Accomplished",
-    "title": "TEXPO - Damascus · Dash Marketing project",
+    "title": "TEXPO Exhibition - Damascus",
     "subtitle": "AGT stand · Tech &amp; Security"
   }
 };

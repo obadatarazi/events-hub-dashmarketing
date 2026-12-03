@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "damphad-exhibition-damascus",
   "lang": "ar",
   "seo": {
-    "title": "معرض DAMPHAD، دمشق | Miamed | EVENTS HUB",
-    "description": "جناح Miamed من داش ماركتنغ في معرض DAMPHAD، دمشق: مكتب استقبال وشاشة رقمية ولافتات رول أب ومواد دعائية وتصميم جناح بمساحة 30 م².",
+    "title": "معرض DAMPHAD - دمشق | Miamed | EVENTS HUB",
+    "description": "جناح Miamed من داش ماركتنغ في معرض DAMPHAD - دمشق: مكتب استقبال وشاشة رقمية ولافتات رول أب ومواد دعائية وتصميم جناح بمساحة 30 م².",
     "image": {
-      "src": "photos/damphad-exhibition-damascus/damascus-umayyad-mosque.jpg",
-      "alt": "صحن الجامع الأموي في دمشق: أروقة حجرية وواجهة فسيفسائية وقبة رصاصية ومئذنة",
+      "src": "photos/damphad-exhibition-damascus/miamed-booth-counter.jpg",
+      "alt": "مكتب استقبال Miamed في معرض DAMPHAD - دمشق: مكتب أبيض بشعار Miamed وشاشة رقمية عمودية ولافتتا رول أب وطاولة جانبية على سجادة حمراء",
       "width": 1024,
-      "height": 858
+      "height": 512
     },
-    "breadcrumbName": "معرض DAMPHAD، دمشق"
+    "breadcrumbName": "معرض DAMPHAD - دمشق"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "معرض DAMPHAD، دمشق"
+    "current": "معرض DAMPHAD - دمشق"
   },
   "hero": {
     "eyebrow": "منجز · جناح معرض",
-    "title": "معرض <bdi dir=\"ltr\">DAMPHAD</bdi>، دمشق",
-    "lede": "جناح <bdi dir=\"ltr\">Miamed</bdi> من داش ماركتنغ في معرض <bdi dir=\"ltr\">DAMPHAD</bdi>، دمشق.",
+    "title": "معرض <bdi dir=\"ltr\">DAMPHAD</bdi> - دمشق",
+    "lede": "جناح <bdi dir=\"ltr\">Miamed</bdi> من داش ماركتنغ في معرض <bdi dir=\"ltr\">DAMPHAD</bdi> - دمشق.",
     "specsLabel": "منجز",
     "specs": [
       {
@@ -44,40 +44,40 @@ const project: Project = {
   "galleryLabel": "صور معرض DAMPHAD في دمشق وتصميم الجناح",
   "gallery": [
     {
-      "src": "photos/damphad-exhibition-damascus/damascus-umayyad-mosque.jpg",
-      "alt": "صحن الجامع الأموي في دمشق: أروقة حجرية وواجهة فسيفسائية وقبة رصاصية ومئذنة",
-      "width": 1024,
-      "height": 858,
-      "layout": [
-        "full"
-      ],
-      "tag": "01 · دمشق",
-      "title": "معرض DAMPHAD · دمشق",
-      "kind": "المدينة"
-    },
-    {
       "src": "photos/damphad-exhibition-damascus/miamed-booth-counter.jpg",
-      "alt": "مكتب استقبال Miamed في معرض DAMPHAD، دمشق: مكتب أبيض بشعار Miamed وشاشة رقمية عمودية ولافتتا رول أب وطاولة جانبية على سجادة حمراء",
+      "alt": "مكتب استقبال Miamed في معرض DAMPHAD - دمشق: مكتب أبيض بشعار Miamed وشاشة رقمية عمودية ولافتتا رول أب وطاولة جانبية على سجادة حمراء",
       "width": 1024,
       "height": 512,
       "layout": [
         "full"
       ],
-      "tag": "02 · الجناح",
-      "title": "معرض DAMPHAD، دمشق",
+      "tag": "01 · الجناح",
+      "title": "معرض DAMPHAD - دمشق",
       "kind": "جناح Miamed · صورة"
     },
     {
       "src": "photos/damphad-exhibition-damascus/miamed-team.jpg",
-      "alt": "ستة أشخاص عند جناح Miamed خلال معرض DAMPHAD، دمشق، أمام لافتات رول أب، مع أعلام على الطاولة وعيّنة كيس تسريب",
+      "alt": "ستة أشخاص عند جناح Miamed خلال معرض DAMPHAD - دمشق، أمام لافتات رول أب، مع أعلام على الطاولة وعيّنة كيس تسريب",
       "width": 1024,
       "height": 768,
       "layout": [
         "half"
       ],
-      "tag": "03 · الفريق",
+      "tag": "02 · الفريق",
       "title": "الفريق عند الجناح",
       "kind": "صورة"
+    },
+    {
+      "src": "photos/damphad-exhibition-damascus/30sqm-stand-design.jpg",
+      "alt": "لوحة تصميم جناح Miamed: 30 م²، 6 م في 5 م، مع الواجهة والجانب والمسقط العلوي، بارتفاع 4 م، ومفتاح مواد للّامينيت الأبيض والأزرق والأرضية الخشبية",
+      "width": 1024,
+      "height": 682,
+      "layout": [
+        "full"
+      ],
+      "tag": "03 · مخطط",
+      "title": "جناح 30 م²، <span dir=\"ltr\">6 m × 5 m</span>",
+      "kind": "رسم تصميمي"
     },
     {
       "src": "photos/damphad-exhibition-damascus/miamed-branded-merchandise.jpg",
@@ -102,18 +102,6 @@ const project: Project = {
       "tag": "05 · التصوّرات",
       "title": "تصوّران للجناح",
       "kind": "تصوّر ثلاثي الأبعاد"
-    },
-    {
-      "src": "photos/damphad-exhibition-damascus/30sqm-stand-design.jpg",
-      "alt": "لوحة تصميم جناح Miamed: 30 م²، 6 م في 5 م، مع الواجهة والجانب والمسقط العلوي، بارتفاع 4 م، ومفتاح مواد للّامينيت الأبيض والأزرق والأرضية الخشبية",
-      "width": 1024,
-      "height": 682,
-      "layout": [
-        "full"
-      ],
-      "tag": "06 · المخطط",
-      "title": "جناح 30 م²، <span dir=\"ltr\">6 m × 5 m</span>",
-      "kind": "رسم تصميمي"
     }
   ],
   "sections": [
@@ -157,22 +145,22 @@ const project: Project = {
   "more": [
     {
       "slug": "ict-exhibition-cairo",
-      "title": "معرض ICT، القاهرة"
+      "title": "معرض ICT - القاهرة"
     },
     {
       "slug": "gitex-exhibition-dubai",
-      "title": "معرض GITEX، دبي"
+      "title": "معرض GITEX - دبي"
     }
   ],
   "card": {
     "image": {
-      "src": "photos/damphad-exhibition-damascus/damascus-umayyad-mosque.jpg",
-      "alt": "صحن الجامع الأموي في دمشق: أروقة حجرية وواجهة فسيفسائية وقبة رصاصية ومئذنة",
+      "src": "photos/damphad-exhibition-damascus/miamed-booth-counter.jpg",
+      "alt": "مكتب استقبال Miamed في معرض DAMPHAD - دمشق: مكتب أبيض بشعار Miamed وشاشة رقمية عمودية ولافتتا رول أب وطاولة جانبية على سجادة حمراء",
       "width": 1024,
-      "height": 858
+      "height": 512
     },
     "tag": "منجز",
-    "title": "معرض DAMPHAD، دمشق · مشروع من داش ماركتنغ",
+    "title": "معرض DAMPHAD - دمشق",
     "subtitle": "جناح Miamed",
     "blurb": "جناح معرض في دمشق."
   }

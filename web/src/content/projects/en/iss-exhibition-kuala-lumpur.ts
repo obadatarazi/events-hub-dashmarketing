@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "iss-exhibition-kuala-lumpur",
   "lang": "en",
   "seo": {
-    "title": "ISS Exhibition, Kuala Lumpur | EVENTS HUB",
-    "description": "AGT stand at ISS Exhibition in Kuala Lumpur. A Dash Marketing project: illuminated reception counter, LED video wall, lounge seating and a circuit-line feature wall.",
+    "title": "ISS Exhibition - Kuala Lumpur | EVENTS HUB",
+    "description": "AGT stand at ISS Exhibition in Kuala Lumpur: illuminated reception counter, LED video wall, lounge seating and a circuit-line feature wall.",
     "image": {
-      "src": "photos/iss-exhibition-kuala-lumpur/kuala-lumpur-skyline.jpg",
-      "alt": "Kuala Lumpur skyline at dusk: the Petronas Twin Towers above the city and KLCC park",
+      "src": "photos/iss-exhibition-kuala-lumpur/led-wall.jpg",
+      "alt": "LED wall reading AGT From Germany beside white lounge seating and a circuit-line feature wall at ISS Exhibition in Kuala Lumpur",
       "width": 1024,
-      "height": 858
+      "height": 768
     },
-    "breadcrumbName": "ISS Exhibition, Kuala Lumpur"
+    "breadcrumbName": "ISS Exhibition - Kuala Lumpur"
   },
   "crumbs": {
     "label": "Breadcrumb",
     "home": "EVENTS HUB",
     "projects": "Projects",
-    "current": "ISS Exhibition, Kuala Lumpur"
+    "current": "ISS Exhibition - Kuala Lumpur"
   },
   "hero": {
     "eyebrow": "Accomplished · Exhibition",
-    "title": "ISS Exhibition",
-    "lede": "AGT stand by Dash Marketing at ISS Exhibition, Kuala Lumpur.",
+    "title": "ISS Exhibition - Kuala Lumpur",
+    "lede": "AGT stand by Dash Marketing at ISS Exhibition - Kuala Lumpur.",
     "specsLabel": "Accomplished",
     "specs": [
       {
@@ -47,28 +47,40 @@ const project: Project = {
   "galleryLabel": "ISS Exhibition Kuala Lumpur photos",
   "gallery": [
     {
-      "src": "photos/iss-exhibition-kuala-lumpur/kuala-lumpur-skyline.jpg",
-      "alt": "Kuala Lumpur skyline at dusk: the Petronas Twin Towers above the city and KLCC park",
-      "width": 1024,
-      "height": 858,
-      "layout": [
-        "full"
-      ],
-      "tag": "01 · Kuala Lumpur",
-      "title": "ISS Exhibition · Kuala Lumpur",
-      "kind": "City"
-    },
-    {
-      "src": "photos/iss-exhibition-kuala-lumpur/agt-booth.jpg",
-      "alt": "AGT stand at ISS Exhibition, Kuala Lumpur: illuminated reception counter, LED screen, white lounge and a blue circuit-line feature wall on red carpet",
+      "src": "photos/iss-exhibition-kuala-lumpur/led-wall.jpg",
+      "alt": "LED wall reading AGT From Germany beside white lounge seating and a circuit-line feature wall at ISS Exhibition in Kuala Lumpur",
       "width": 1024,
       "height": 768,
       "layout": [
         "full"
       ],
-      "tag": "02 · Full stand",
-      "title": "ISS Exhibition · Kuala Lumpur",
+      "tag": "01 · LED wall",
+      "title": "ISS Exhibition - Kuala Lumpur",
       "kind": "AGT stand"
+    },
+    {
+      "src": "photos/iss-exhibition-kuala-lumpur/agt-booth.jpg",
+      "alt": "AGT stand at ISS Exhibition - Kuala Lumpur: illuminated reception counter, LED screen, white lounge and a blue circuit-line feature wall on red carpet",
+      "width": 1024,
+      "height": 768,
+      "layout": [
+        "half"
+      ],
+      "tag": "02 · Full stand",
+      "title": "Full stand view",
+      "kind": "AGT stand"
+    },
+    {
+      "src": "photos/iss-exhibition-kuala-lumpur/event-brand.png",
+      "alt": "ISS Exhibition Kuala Lumpur event brand graphic",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+        "half"
+      ],
+      "tag": "03 · Event brand",
+      "title": "ISS Kuala Lumpur",
+      "kind": "Brand sheet"
     },
     {
       "src": "photos/iss-exhibition-kuala-lumpur/reception.jpg",
@@ -76,22 +88,10 @@ const project: Project = {
       "width": 1024,
       "height": 768,
       "layout": [
-        "third"
+        "half"
       ],
-      "tag": "03 · Reception",
+      "tag": "04 · Reception",
       "title": "Backlit AGT counter",
-      "kind": "ISS Exhibition"
-    },
-    {
-      "src": "photos/iss-exhibition-kuala-lumpur/led-wall.jpg",
-      "alt": "LED wall reading AGT From Germany beside white lounge seating and a circuit-line feature wall at ISS Exhibition in Kuala Lumpur",
-      "width": 1024,
-      "height": 768,
-      "layout": [
-        "third"
-      ],
-      "tag": "04 · LED wall",
-      "title": "AGT, from Germany",
       "kind": "ISS Exhibition"
     },
     {
@@ -100,7 +100,7 @@ const project: Project = {
       "width": 1024,
       "height": 768,
       "layout": [
-        "third"
+        "half"
       ],
       "tag": "05 · Lounge",
       "title": "Meeting lounge",
@@ -138,7 +138,7 @@ const project: Project = {
           "text": "German flag colours on the wall edge"
         }
       ],
-      "note": "AGT is a Dash Marketing client. The first image is the Kuala Lumpur skyline. The stand photos are from the AGT stand at ISS Exhibition, Kuala Lumpur. Logos of neighbouring stands that appear in the photos belong to other exhibitors."
+      "note": "AGT is a Dash Marketing client. The stand photos are from the AGT stand at ISS Exhibition - Kuala Lumpur. Logos of neighbouring stands that appear in the photos belong to other exhibitors."
     }
   ],
   "cta": {
@@ -152,30 +152,30 @@ const project: Project = {
   "more": [
     {
       "slug": "iss-exhibition-johannesburg",
-      "title": "ISS Exhibition, Johannesburg"
+      "title": "ISS Exhibition - Johannesburg"
     },
     {
       "slug": "ict-exhibition-cairo",
-      "title": "ICT Exhibition, Cairo"
+      "title": "ICT Exhibition - Cairo"
     },
     {
       "slug": "texpo-damascus",
-      "title": "TEXPO - Damascus"
+      "title": "TEXPO Exhibition - Damascus"
     },
     {
       "slug": "meraki-derma-jeddah",
-      "title": "Meraki Derma, Jeddah"
+      "title": "SAUDI Beauty - Jeddah"
     }
   ],
   "card": {
     "image": {
-      "src": "photos/iss-exhibition-kuala-lumpur/kuala-lumpur-skyline.jpg",
-      "alt": "Kuala Lumpur skyline at dusk: the Petronas Twin Towers above the city and KLCC park",
+      "src": "photos/iss-exhibition-kuala-lumpur/led-wall.jpg",
+      "alt": "LED wall reading AGT From Germany beside white lounge seating and a circuit-line feature wall at ISS Exhibition in Kuala Lumpur",
       "width": 1024,
-      "height": 858
+      "height": 768
     },
     "tag": "Accomplished",
-    "title": "ISS Exhibition · Dash Marketing project",
+    "title": "ISS Exhibition - Kuala Lumpur",
     "subtitle": "Kuala Lumpur",
     "blurb": "AGT stand at ISS Exhibition in Kuala Lumpur."
   }

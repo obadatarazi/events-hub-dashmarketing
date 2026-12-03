@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "damphad-exhibition-damascus",
   "lang": "en",
   "seo": {
-    "title": "DAMPHAD Exhibition, Damascus | Miamed | EVENTS HUB",
-    "description": "Miamed stand by Dash Marketing at DAMPHAD Exhibition, Damascus: reception counter, digital screen, roll-up banners, branded merchandise, and a 30 sqm stand design.",
+    "title": "DAMPHAD Exhibition - Damascus | Miamed | EVENTS HUB",
+    "description": "Miamed stand by Dash Marketing at DAMPHAD Exhibition - Damascus: reception counter, digital screen, roll-up banners, branded merchandise, and a 30 sqm stand design.",
     "image": {
-      "src": "photos/damphad-exhibition-damascus/damascus-umayyad-mosque.jpg",
-      "alt": "Umayyad Mosque courtyard in Damascus: stone arcade, mosaic facade, lead dome and minaret",
+      "src": "photos/damphad-exhibition-damascus/miamed-booth-counter.jpg",
+      "alt": "Miamed reception counter at DAMPHAD Exhibition - Damascus: white counter with the Miamed mark, a portrait digital screen, two roll-up banners and a side table on red carpet",
       "width": 1024,
-      "height": 858
+      "height": 512
     },
-    "breadcrumbName": "DAMPHAD Exhibition, Damascus"
+    "breadcrumbName": "DAMPHAD Exhibition - Damascus"
   },
   "crumbs": {
     "label": "Breadcrumb",
     "home": "EVENTS HUB",
     "projects": "Projects",
-    "current": "DAMPHAD Exhibition, Damascus"
+    "current": "DAMPHAD Exhibition - Damascus"
   },
   "hero": {
     "eyebrow": "Accomplished · Exhibition stand",
-    "title": "DAMPHAD Exhibition, Damascus",
-    "lede": "Miamed stand by Dash Marketing at DAMPHAD Exhibition, Damascus.",
+    "title": "DAMPHAD Exhibition - Damascus",
+    "lede": "Miamed stand by Dash Marketing at DAMPHAD Exhibition - Damascus.",
     "specsLabel": "Accomplished",
     "specs": [
       {
@@ -43,40 +43,40 @@ const project: Project = {
   "galleryLabel": "DAMPHAD Exhibition Damascus photos and stand design",
   "gallery": [
     {
-      "src": "photos/damphad-exhibition-damascus/damascus-umayyad-mosque.jpg",
-      "alt": "Umayyad Mosque courtyard in Damascus: stone arcade, mosaic facade, lead dome and minaret",
-      "width": 1024,
-      "height": 858,
-      "layout": [
-        "full"
-      ],
-      "tag": "01 · Damascus",
-      "title": "DAMPHAD Exhibition · Damascus",
-      "kind": "City"
-    },
-    {
       "src": "photos/damphad-exhibition-damascus/miamed-booth-counter.jpg",
-      "alt": "Miamed reception counter at DAMPHAD Exhibition, Damascus: white counter with the Miamed mark, a portrait digital screen, two roll-up banners and a side table on red carpet",
+      "alt": "Miamed reception counter at DAMPHAD Exhibition - Damascus: white counter with the Miamed mark, a portrait digital screen, two roll-up banners and a side table on red carpet",
       "width": 1024,
       "height": 512,
       "layout": [
         "full"
       ],
-      "tag": "02 · Booth",
-      "title": "DAMPHAD Exhibition, Damascus",
+      "tag": "01 · Booth",
+      "title": "DAMPHAD Exhibition - Damascus",
       "kind": "Miamed stand · Photo"
     },
     {
       "src": "photos/damphad-exhibition-damascus/miamed-team.jpg",
-      "alt": "Six people at the Miamed stand during DAMPHAD Exhibition, Damascus, in front of roll-up banners, with table flags and an IV bag sample",
+      "alt": "Six people at the Miamed stand during DAMPHAD Exhibition - Damascus, in front of roll-up banners, with table flags and an IV bag sample",
       "width": 1024,
       "height": 768,
       "layout": [
         "half"
       ],
-      "tag": "03 · Team",
+      "tag": "02 · Team",
       "title": "Team at the stand",
       "kind": "Photo"
+    },
+    {
+      "src": "photos/damphad-exhibition-damascus/30sqm-stand-design.jpg",
+      "alt": "Miamed exhibition stand design sheet: 30 sqm, 6 m by 5 m, with front, side and top views, 4 m high, plus a materials key for white laminate, brand blue and wood floor",
+      "width": 1024,
+      "height": 682,
+      "layout": [
+        "full"
+      ],
+      "tag": "03 · Plan",
+      "title": "30 sqm stand, 6 m × 5 m",
+      "kind": "Design drawing"
     },
     {
       "src": "photos/damphad-exhibition-damascus/miamed-branded-merchandise.jpg",
@@ -101,18 +101,6 @@ const project: Project = {
       "tag": "05 · Concepts",
       "title": "Two stand concepts",
       "kind": "3D render"
-    },
-    {
-      "src": "photos/damphad-exhibition-damascus/30sqm-stand-design.jpg",
-      "alt": "Miamed exhibition stand design sheet: 30 sqm, 6 m by 5 m, with front, side and top views, 4 m high, plus a materials key for white laminate, brand blue and wood floor",
-      "width": 1024,
-      "height": 682,
-      "layout": [
-        "full"
-      ],
-      "tag": "06 · Plan",
-      "title": "30 sqm stand, 6 m × 5 m",
-      "kind": "Design drawing"
     }
   ],
   "sections": [
@@ -142,7 +130,7 @@ const project: Project = {
           "text": "Two Miamed flags, an IV bag sample, and branded merchandise: a bag, a mug and a wooden gift box"
         }
       ],
-      "note": "Miamed is the brand on the stand. The first image is the Umayyad Mosque courtyard in Damascus. The last two images are a 30 sqm (6.00 m × 5.00 m) stand design, 4.00 m high: curved reception, a large LED screen, product shelves and an open meeting area, in white laminate, brand blue and a wood floor. They are a 3D render and a design drawing of that stand."
+      "note": "Miamed is the brand on the stand. The last two images are a 30 sqm (6.00 m × 5.00 m) stand design, 4.00 m high: curved reception, a large LED screen, product shelves and an open meeting area, in white laminate, brand blue and a wood floor. They are a 3D render and a design drawing of that stand."
     }
   ],
   "cta": {
@@ -151,27 +139,27 @@ const project: Project = {
     "text": "Send the floor plan and show dates. We reply with a concept direction.",
     "primary": "Start a brief",
     "whatsapp": "Message us on WhatsApp",
-    "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20DAMPHAD%20Exhibition%20Damascus%20stand%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
+    "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20DAMPHAD%20Exhibition%20-%20Damascus%20stand%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
   },
   "more": [
     {
       "slug": "ict-exhibition-cairo",
-      "title": "ICT Exhibition, Cairo"
+      "title": "ICT Exhibition - Cairo"
     },
     {
       "slug": "gitex-exhibition-dubai",
-      "title": "GITEX Exhibition, Dubai"
+      "title": "GITEX Exhibition - Dubai"
     }
   ],
   "card": {
     "image": {
-      "src": "photos/damphad-exhibition-damascus/damascus-umayyad-mosque.jpg",
-      "alt": "Umayyad Mosque courtyard in Damascus: stone arcade, mosaic facade, lead dome and minaret",
+      "src": "photos/damphad-exhibition-damascus/miamed-booth-counter.jpg",
+      "alt": "Miamed reception counter at DAMPHAD Exhibition - Damascus: white counter with the Miamed mark, a portrait digital screen, two roll-up banners and a side table on red carpet",
       "width": 1024,
-      "height": 858
+      "height": 512
     },
     "tag": "Accomplished",
-    "title": "DAMPHAD Exhibition, Damascus · Dash Marketing project",
+    "title": "DAMPHAD Exhibition - Damascus",
     "subtitle": "Miamed stand",
     "blurb": "Exhibition stand in Damascus."
   }

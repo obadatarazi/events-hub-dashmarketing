@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "meraki-derma-jeddah",
   "lang": "ar",
   "seo": {
-    "title": "Meraki Derma جدة: جناح جزيرة بمساحة 70 م² | EVENTS HUB",
-    "description": "جناح معرض جزيرة بمساحة 70 م² (10 × 7 م) لشركة Meraki Derma، شركة إيطالية لمستحضرات العناية بالبشرة والشعر، في مدينة جدة بالمملكة العربية السعودية. مشروع من داش ماركتنغ عبر EVENTS HUB.",
+    "title": "SAUDI Beauty - جدة: جناح جزيرة بمساحة 70 م² | EVENTS HUB",
+    "description": "جناح معرض جزيرة بمساحة 70 م² (10 × 7 م) لشركة Meraki Derma، شركة إيطالية لمستحضرات العناية بالبشرة والشعر، في مدينة جدة بالمملكة العربية السعودية.",
     "image": {
       "src": "photos/meraki-derma-jeddah/island-stand-reception.jpg",
       "alt": "جناح جزيرة بمساحة 70 م² لشركة Meraki Derma في جدة، منظر الاستقبال: مكتب أبيض منحنٍ بشعار Meraki مضاء وجدار فيديو LED ورفوف منتجات مضاءة من الخلف وغرفة اجتماعات زجاجية",
       "width": 1600,
       "height": 900
     },
-    "breadcrumbName": "Meraki Derma"
+    "breadcrumbName": "SAUDI Beauty - جدة"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "Meraki Derma"
+    "current": "SAUDI Beauty - جدة"
   },
   "hero": {
     "eyebrow": "مقترح · جناح معرض",
-    "title": "<bdi dir=\"ltr\">Meraki Derma</bdi>",
-    "lede": "شركة إيطالية لمستحضرات العناية بالبشرة والشعر. مشروع من داش ماركتنغ. جناح جزيرة بمساحة <bdi dir=\"ltr\">70</bdi> م² (<bdi dir=\"ltr\">10.00 × 7.00</bdi> م) في مدينة جدة، المملكة العربية السعودية.",
+    "title": "<bdi dir=\"ltr\">SAUDI Beauty</bdi> - جدة",
+    "lede": "شركة إيطالية لمستحضرات العناية بالبشرة والشعر. جناح جزيرة بمساحة <bdi dir=\"ltr\">70</bdi> م² (<bdi dir=\"ltr\">10.00 × 7.00</bdi> م) في مدينة جدة، المملكة العربية السعودية.",
     "specsLabel": "مقترح",
     "specs": [
       {
@@ -75,6 +75,18 @@ const project: Project = {
       "kind": "تصميم ثلاثي الأبعاد"
     },
     {
+      "src": "photos/meraki-derma-jeddah/70sqm-plan-and-elevations.jpg",
+      "alt": "جناح جزيرة بمساحة 70 م² لشركة Meraki Derma في جدة: مخطط علوي بمقاس 10.00 × 7.00 م مع الواجهة الأمامية والجانبية بارتفاع 4.00 م",
+      "width": 1254,
+      "height": 1254,
+      "layout": [
+        "full"
+      ],
+      "tag": "03 · مخطط",
+      "title": "المخطط والواجهات",
+      "kind": "رسم تصميمي"
+    },
+    {
       "src": "photos/meraki-derma-jeddah/island-stand-overview.jpg",
       "alt": "جناح جزيرة بمساحة 70 م² لشركة Meraki Derma في جدة: منظور ثلاثي الأبعاد فوق مخطط أرضية بمقاس 10.00 × 7.00 م وزاوية ثانية للجناح",
       "width": 1536,
@@ -82,21 +94,9 @@ const project: Project = {
       "layout": [
         "half"
       ],
-      "tag": "03 · نظرة عامة",
+      "tag": "04 · نظرة عامة",
       "title": "الجناح والمخطط",
       "kind": "تصميم ثلاثي الأبعاد"
-    },
-    {
-      "src": "photos/meraki-derma-jeddah/70sqm-plan-and-elevations.jpg",
-      "alt": "جناح جزيرة بمساحة 70 م² لشركة Meraki Derma في جدة: مخطط علوي بمقاس 10.00 × 7.00 م مع الواجهة الأمامية والجانبية بارتفاع 4.00 م",
-      "width": 1254,
-      "height": 1254,
-      "layout": [
-        "half"
-      ],
-      "tag": "04 · المخطط",
-      "title": "المخطط والواجهات",
-      "kind": "رسم تصميمي"
     },
     {
       "src": "photos/meraki-derma-jeddah/stand-views.jpg",
@@ -253,35 +253,35 @@ const project: Project = {
     "text": "أرسل مخطط الأرضية وتواريخ المعرض، ونعود إليك بتوجّه للتصميم.",
     "primary": "ابدأ طلبك",
     "whatsapp": "راسلنا عبر واتساب",
-    "whatsappHref": "https://wa.me/963983639859?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20EVENTS%20HUB%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%AC%D9%86%D8%A7%D8%AD%20Meraki%20Derma%20%D9%88%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AC%D9%86%D8%A7%D8%AD."
+    "whatsappHref": "https://wa.me/963983639859?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20EVENTS%20HUB%D8%8C%20%D8%B4%D8%A7%D9%87%D8%AF%D8%AA%20%D8%AC%D9%86%D8%A7%D8%AD%20SAUDI%20Beauty%20%D9%88%D8%A3%D9%88%D8%AF%D9%91%20%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84%20%D8%B9%D9%84%D9%89%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1%20%D9%84%D8%AC%D9%86%D8%A7%D8%AD."
   },
   "more": [
     {
       "slug": "events-hub-proposed-mockup",
-      "title": "تصوّر EVENTS HUB المقترح"
+      "title": "EVENTS HUB - تصميم مقترح"
     },
     {
       "slug": "texpo-damascus",
-      "title": "معرض TEXPO، دمشق"
+      "title": "معرض TEXPO - دمشق"
     },
     {
       "slug": "hitech-damascus",
-      "title": "معرض HiTech، دمشق"
+      "title": "معرض HiTech - دمشق"
     },
     {
       "slug": "ict-exhibition-cairo",
-      "title": "معرض ICT، القاهرة"
+      "title": "معرض ICT - القاهرة"
     }
   ],
   "card": {
     "image": {
       "src": "photos/meraki-derma-jeddah/island-stand-reception.jpg",
-      "alt": "جناح جزيرة بمساحة 70 م² لشركة Meraki Derma في جدة: مكتب استقبال أبيض منحنٍ بشعار Meraki مضاء وجدار فيديو LED ورفوف منتجات مضاءة من الخلف",
+      "alt": "جناح جزيرة بمساحة 70 م² لشركة Meraki Derma في جدة، منظر الاستقبال: مكتب أبيض منحنٍ بشعار Meraki مضاء وجدار فيديو LED ورفوف منتجات مضاءة من الخلف وغرفة اجتماعات زجاجية",
       "width": 1600,
       "height": 900
     },
     "tag": "مقترح",
-    "title": "Meraki Derma · مشروع من داش ماركتنغ",
+    "title": "SAUDI Beauty - جدة",
     "subtitle": "Meraki Derma، شركة إيطالية لمستحضرات العناية بالبشرة والشعر",
     "blurb": "جناح جزيرة بمساحة 70 م² في مدينة جدة، السعودية."
   }

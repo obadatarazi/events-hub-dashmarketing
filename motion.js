@@ -19,6 +19,7 @@
     boothLine: "Booth: {size} · accent {accent} · {mods}",
     boothSize: "Booth size: {v}",
     needName: "Please add your name first.",
+    needCustomSize: "Please enter your booth size.",
     opening: "Opening WhatsApp with your details…",
     carryTitle: "Your configured booth",
     accentWord: "accent",
@@ -297,23 +298,44 @@
   if (form) {
     const carry = $("#cfg-carry"), note = $("#form-note"), wa = $("#q-wa");
     let booth = null;
+    const sizeSelect = $("#q-size");
+    const customWrap = $("#q-size-custom-wrap");
+    const customInput = $("#q-size-custom");
+    const sizeLabel = (value) => {
+      if (!sizeSelect || !value) return value;
+      const opt = [...sizeSelect.options].find((o) => o.value === value);
+      return opt ? opt.textContent.trim() : value;
+    };
+    const syncCustomSize = () => {
+      if (!customWrap) return;
+      const on = sizeSelect?.value === "custom";
+      customWrap.hidden = !on;
+      if (on && customInput) customInput.focus();
+    };
     const waText = () => {
       const fd = new FormData(form);
       const lines = [I18N.hi];
       ["name", "company", "email", "phone", "type", "event", "dates"].forEach((k) => fd.get(k) && lines.push(`${I18N.fields[k]}: ${fd.get(k)}`));
       if (booth) lines.push(fill(I18N.boothLine, { size: booth.text.size, accent: booth.text.accent, mods: booth.text.mods }));
-      else if (fd.get("size")) lines.push(fill(I18N.boothSize, { v: fd.get("size") }));
+      else {
+        const size = String(fd.get("size") || "");
+        const sizeVal = size === "custom" ? String(fd.get("sizeCustom") || "").trim() : sizeLabel(size);
+        if (sizeVal) lines.push(fill(I18N.boothSize, { v: sizeVal }));
+      }
       if (fd.get("msg")) lines.push(fd.get("msg"));
       return "https://wa.me/963983639859?text=" + encodeURIComponent(lines.join("\n"));
     };
     const refreshWa = () => { if (wa) wa.href = waText(); };
     form.addEventListener("input", refreshWa);
+    form.addEventListener("change", syncCustomSize);
+    syncCustomSize();
     window.addEventListener("booth:request", (e) => {
       booth = e.detail;
       carry.hidden = false;
       carry.innerHTML = `<b>${I18N.carryTitle}</b>${booth.text.size} · ${I18N.accentWord} <span style="color:${booth.accent}">●</span> <bdi dir="ltr">${booth.text.accent}</bdi> · ${booth.text.mods}`;
       $("#q-type").selectedIndex = 0;
-      $("#q-size").value = booth.size;
+      $("#q-size").value = booth.size === "island" ? "island-stand" : booth.size;
+      syncCustomSize();
       refreshWa();
       scrollToEl($("#quote"));
       setTimeout(() => { carry.classList.remove("flash"); void carry.offsetWidth; carry.classList.add("flash"); }, 900);
@@ -324,6 +346,12 @@
       const f = form.elements.name, bad = !f.value.trim();
       f.classList.toggle("is-invalid", bad);
       if (bad) { note.style.color = "#ff7a7a"; note.textContent = I18N.needName; f.focus(); return; }
+      if (sizeSelect?.value === "custom" && !(customInput?.value || "").trim()) {
+        note.style.color = "#ff7a7a";
+        note.textContent = I18N.needCustomSize || (I18N.lang === "ar" ? "يرجى إدخال مساحة الجناح." : "Please enter your booth size.");
+        customInput?.focus();
+        return;
+      }
       note.style.color = ""; note.textContent = I18N.opening;
       window.open(waText(), "_blank", "noopener");
     };

@@ -4,7 +4,7 @@ const project: Project = {
   "slug": "events-hub-proposed-mockup",
   "lang": "en",
   "seo": {
-    "title": "EVENTS HUB Proposed Mockup | Brand kit | EVENTS HUB",
+    "title": "EVENTS HUB - Proposed Design | Brand kit | EVENTS HUB",
     "description": "Proposed EVENTS HUB brand mockup by Dash Marketing: exhibition booth concept, business card phone stand, brochure, tech accessories, conference room, staff uniform and promo merchandise.",
     "image": {
       "src": "photos/events-hub-proposed-mockup/booth-corner.jpg",
@@ -12,17 +12,17 @@ const project: Project = {
       "width": 1024,
       "height": 571
     },
-    "breadcrumbName": "EVENTS HUB Proposed Mockup"
+    "breadcrumbName": "EVENTS HUB - Proposed Design"
   },
   "crumbs": {
     "label": "Breadcrumb",
     "home": "EVENTS HUB",
     "projects": "Projects",
-    "current": "EVENTS HUB Proposed Mockup"
+    "current": "EVENTS HUB - Proposed Design"
   },
   "hero": {
     "eyebrow": "Proposed · Brand kit",
-    "title": "EVENTS HUB Proposed Mockup",
+    "title": "EVENTS HUB - Proposed Design",
     "lede": "Brand and booth concept for EVENTS HUB by Dash Marketing: stand, print, tech kit, staff kit and promo items.",
     "specsLabel": "Proposed",
     "specs": [
@@ -171,16 +171,16 @@ const project: Project = {
     "text": "Send the floor plan and show dates. We reply with a concept direction.",
     "primary": "Start a brief",
     "whatsapp": "Message us on WhatsApp",
-    "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20EVENTS%20HUB%20proposed%20mockup%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
+    "whatsappHref": "https://wa.me/963983639859?text=Hi%20EVENTS%20HUB%2C%20I%20saw%20the%20EVENTS%20HUB%20-%20Proposed%20Design%20and%20I%27d%20like%20a%20quote%20for%20a%20stand."
   },
   "more": [
     {
       "slug": "meraki-derma-jeddah",
-      "title": "Meraki Derma, Jeddah"
+      "title": "SAUDI Beauty - Jeddah"
     },
     {
       "slug": "texpo-damascus",
-      "title": "TEXPO - Damascus"
+      "title": "TEXPO Exhibition - Damascus"
     }
   ],
   "card": {
@@ -191,7 +191,7 @@ const project: Project = {
       "height": 571
     },
     "tag": "Proposed",
-    "title": "EVENTS HUB Proposed Mockup · Dash Marketing",
+    "title": "EVENTS HUB - Proposed Design · Dash Marketing",
     "subtitle": "Brand kit · Booth concept",
     "blurb": "Booth, print, tech kit, staff kit and promo items."
   }

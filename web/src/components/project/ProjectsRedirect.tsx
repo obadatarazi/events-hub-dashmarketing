@@ -1,7 +1,7 @@
 import type { Lang } from "@/content/types";
 import { BASE_PATH, homePath } from "@/lib/paths";
 
-/** /projects/ and /ar/projects/ have no listing page: send visitors to the homepage rail. */
+/** /projects/ and /en/projects/ have no listing page: send visitors to the homepage rail. */
 export function ProjectsRedirect({ lang }: { lang: Lang }) {
   const target = `${BASE_PATH}${homePath(lang)}#projects`;
   return (

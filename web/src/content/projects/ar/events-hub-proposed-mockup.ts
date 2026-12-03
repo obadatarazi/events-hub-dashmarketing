@@ -4,7 +4,7 @@ const project: Project = {
   "slug": "events-hub-proposed-mockup",
   "lang": "ar",
   "seo": {
-    "title": "تصوّر EVENTS HUB المقترح | هوية العلامة | EVENTS HUB",
+    "title": "EVENTS HUB - تصميم مقترح | هوية العلامة | EVENTS HUB",
     "description": "تصوّر مقترح لهوية EVENTS HUB من داش ماركتنغ: مفهوم جناح معرض، بطاقة أعمال حامل هاتف، كتيّب، ملحقات تقنية، قاعة اجتماعات، زي فريق ومواد دعائية.",
     "image": {
       "src": "photos/events-hub-proposed-mockup/booth-corner.jpg",
@@ -12,17 +12,17 @@ const project: Project = {
       "width": 1024,
       "height": 571
     },
-    "breadcrumbName": "تصوّر EVENTS HUB المقترح"
+    "breadcrumbName": "EVENTS HUB - تصميم مقترح"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "تصوّر EVENTS HUB المقترح"
+    "current": "EVENTS HUB - تصميم مقترح"
   },
   "hero": {
     "eyebrow": "مقترح · هوية العلامة",
-    "title": "تصوّر <bdi dir=\"ltr\">EVENTS HUB</bdi> المقترح",
+    "title": "<bdi dir=\"ltr\">EVENTS HUB</bdi> - تصميم مقترح",
     "lede": "مفهوم للهوية والجناح لـ <bdi dir=\"ltr\">EVENTS HUB</bdi> من داش ماركتنغ: جناح، مطبوعات، طقم تقني، زي فريق ومواد دعائية.",
     "specsLabel": "مقترح",
     "specs": [
@@ -176,11 +176,11 @@ const project: Project = {
   "more": [
     {
       "slug": "meraki-derma-jeddah",
-      "title": "Meraki Derma، جدة"
+      "title": "SAUDI Beauty - جدة"
     },
     {
       "slug": "texpo-damascus",
-      "title": "معرض TEXPO، دمشق"
+      "title": "معرض TEXPO - دمشق"
     }
   ],
   "card": {
@@ -191,7 +191,7 @@ const project: Project = {
       "height": 571
     },
     "tag": "مقترح",
-    "title": "تصوّر EVENTS HUB المقترح · داش ماركتنغ",
+    "title": "EVENTS HUB - تصميم مقترح · داش ماركتنغ",
     "subtitle": "هوية العلامة · مفهوم جناح",
     "blurb": "جناح، مطبوعات، طقم تقني، زي فريق ومواد دعائية."
   }

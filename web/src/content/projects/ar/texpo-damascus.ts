@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "texpo-damascus",
   "lang": "ar",
   "seo": {
-    "title": "معرض TEXPO، دمشق | جناح AGT | EVENTS HUB",
-    "description": "جناح AGT من داش ماركتنغ في معرض TEXPO، دمشق: جناح أبيض بزاوية بشعار مضاء من الخلف وشاشة LED وPODs للشركاء وإضاءة عنبرية على حافة الأرضية.",
+    "title": "معرض TEXPO - دمشق | جناح AGT | EVENTS HUB",
+    "description": "جناح AGT من داش ماركتنغ في معرض TEXPO - دمشق: جناح أبيض بزاوية بشعار مضاء من الخلف وشاشة LED وPODs للشركاء وإضاءة عنبرية على حافة الأرضية.",
     "image": {
-      "src": "photos/texpo-damascus/corner-stand.jpg",
-      "alt": "جناح AGT من داش ماركتنغ في معرض TEXPO، دمشق: جناح أبيض بزاوية، شعار مضاء من الخلف، شاشة LED، PODs للشركاء، لافتة مربعة معلّقة وإضاءة عنبرية على حافة الأرضية",
+      "src": "photos/texpo-damascus/show-floor.jpg",
+      "alt": "جناح AGT في قاعة معرض TEXPO - دمشق: وحدات Cisco Partner وNokia ومكعب AGT معلّق وأجنحة مجاورة",
       "width": 1024,
       "height": 768
     },
-    "breadcrumbName": "معرض TEXPO، دمشق"
+    "breadcrumbName": "معرض TEXPO - دمشق"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "معرض <bdi dir=\"ltr\">TEXPO</bdi>، دمشق"
+    "current": "معرض <bdi dir=\"ltr\">TEXPO</bdi> - دمشق"
   },
   "hero": {
     "eyebrow": "منجز · جناح معرض",
-    "title": "معرض <bdi dir=\"ltr\">TEXPO</bdi>، دمشق",
-    "lede": "جناح AGT من داش ماركتنغ في معرض <bdi dir=\"ltr\">TEXPO</bdi>، دمشق.",
+    "title": "معرض <bdi dir=\"ltr\">TEXPO</bdi> - دمشق",
+    "lede": "جناح AGT من داش ماركتنغ في معرض <bdi dir=\"ltr\">TEXPO</bdi> - دمشق.",
     "specsLabel": "منجز",
     "specs": [
       {
@@ -48,60 +48,60 @@ const project: Project = {
   "galleryLabel": "صور معرض TEXPO في دمشق",
   "gallery": [
     {
-      "src": "photos/texpo-damascus/corner-stand.jpg",
-      "alt": "جناح AGT من داش ماركتنغ في معرض TEXPO، دمشق: جناح أبيض بزاوية، شعار مضاء من الخلف، شاشة LED، PODs للشركاء، لافتة مربعة معلّقة وإضاءة عنبرية على حافة الأرضية",
+      "src": "photos/texpo-damascus/show-floor.jpg",
+      "alt": "جناح AGT في قاعة معرض TEXPO - دمشق: وحدات Cisco Partner وNokia ومكعب AGT معلّق وأجنحة مجاورة",
       "width": 1024,
       "height": 768,
       "layout": [
-        "full"
+      "full"
       ],
-      "tag": "01 · الجناح كاملاً",
-      "title": "معرض TEXPO، دمشق · مشروع من داش ماركتنغ",
+      "tag": "01 · أرضية المعرض",
+      "title": "معرض TEXPO - دمشق",
       "kind": "جناح AGT · التقنية والأمن"
     },
     {
+      "src": "photos/texpo-damascus/corner-stand.jpg",
+      "alt": "جناح AGT من داش ماركتنغ في معرض TEXPO - دمشق: جناح أبيض بزاوية، شعار مضاء من الخلف، شاشة LED، PODs للشركاء، لافتة مربعة معلّقة وإضاءة عنبرية على حافة الأرضية",
+      "width": 1024,
+      "height": 768,
+      "layout": [
+      "half"
+      ],
+      "tag": "02 · الجناح كاملاً",
+      "title": "نظرة على الجناح الزاوي",
+      "kind": "جناح AGT · التقنية والأمن"
+    },
+    {
+      "src": "photos/texpo-damascus/event-brand.png",
+      "alt": "هوية معرض TEXPO",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+      "half"
+      ],
+      "tag": "03 · هوية المعرض",
+      "title": "معرض TEXPO",
+      "kind": "لوحة هوية"
+    },
+    {
       "src": "photos/texpo-damascus/full-stand.jpg",
-      "alt": "جناح AGT في معرض TEXPO، دمشق: مكتب استقبال أبيض منحنٍ بشعار مضاء من الخلف وجدار LED ووحدات POD للشركاء",
+      "alt": "جناح AGT في معرض TEXPO - دمشق: مكتب استقبال أبيض منحنٍ بشعار مضاء من الخلف وجدار LED ووحدات POD للشركاء",
       "width": 1024,
       "height": 576,
       "layout": [
-        "full"
+      "full"
       ],
-      "tag": "02 · الاستقبال",
+      "tag": "04 · الاستقبال",
       "title": "مكتب منحنٍ وجدار LED",
       "kind": "معرض TEXPO · دمشق"
     },
     {
-      "src": "photos/texpo-damascus/show-floor.jpg",
-      "alt": "جناح AGT في قاعة معرض TEXPO، دمشق: وحدات Cisco Partner وNokia ومكعب AGT معلّق وأجنحة مجاورة",
-      "width": 1024,
-      "height": 768,
-      "layout": [
-        "half"
-      ],
-      "tag": "03 · أرضية المعرض",
-      "title": "وحدات POD على الممر",
-      "kind": "معرض TEXPO · دمشق"
-    },
-    {
-      "src": "photos/texpo-damascus/aisle.jpg",
-      "alt": "منظر واسع لجناح AGT في معرض TEXPO، دمشق مع وحدة Cisco Partner ووحدة Nokia ولافتة AGT معلّقة",
-      "width": 1024,
-      "height": 768,
-      "layout": [
-        "half"
-      ],
-      "tag": "04 · الممر",
-      "title": "الجناح الزاوي من القاعة",
-      "kind": "معرض TEXPO · دمشق"
-    },
-    {
       "src": "photos/texpo-damascus/led-wall-build.jpg",
-      "alt": "جدار LED لجناح AGT أثناء التركيب في معرض TEXPO، دمشق: لافتة Advanced German Technology وشاشة SDG Visual Solutions مع سلّم على الأرضية",
+      "alt": "جدار LED لجناح AGT أثناء التركيب في معرض TEXPO - دمشق: لافتة Advanced German Technology وشاشة SDG Visual Solutions مع سلّم على الأرضية",
       "width": 1024,
       "height": 768,
       "layout": [
-        "half"
+      "half"
       ],
       "tag": "05 · التركيب",
       "title": "جدار LED أثناء التركيب",
@@ -109,11 +109,11 @@ const project: Project = {
     },
     {
       "src": "photos/texpo-damascus/team.jpg",
-      "alt": "ثلاثة أشخاص في معرض TEXPO، دمشق أمام خلفية شركاء AGT وعلم ألمانيا؛ شارة أحدهم تحمل علامة TEXPO",
+      "alt": "ثلاثة أشخاص في معرض TEXPO - دمشق أمام خلفية شركاء AGT وعلم ألمانيا؛ شارة أحدهم تحمل علامة TEXPO",
       "width": 1024,
       "height": 768,
       "layout": [
-        "half"
+      "half"
       ],
       "tag": "06 · الفريق",
       "title": "في أرضية معرض TEXPO",
@@ -121,12 +121,12 @@ const project: Project = {
     },
     {
       "src": "photos/texpo-damascus/build.jpg",
-      "alt": "جناح AGT قيد الإنشاء في معرض TEXPO، دمشق: شعار Advanced German Technology مضاء من الخلف فوق فتحة مقوّسة بألواح خشبية",
+      "alt": "جناح AGT قيد الإنشاء في معرض TEXPO - دمشق: شعار Advanced German Technology مضاء من الخلف فوق فتحة مقوّسة بألواح خشبية",
       "width": 768,
       "height": 1024,
       "layout": [
-        "third",
-        "tall"
+      "third",
+      "tall"
       ],
       "tag": "07 · الهيكل",
       "title": "قوس بألواح خشبية أثناء البناء",
@@ -138,7 +138,7 @@ const project: Project = {
       "width": 1080,
       "height": 810,
       "layout": [
-        "third"
+      "third"
       ],
       "tag": "08 · الجدار الرئيسي",
       "title": "خطوط LED مضاءة من الخلف",
@@ -150,8 +150,8 @@ const project: Project = {
       "width": 810,
       "height": 1080,
       "layout": [
-        "third",
-        "tall"
+      "third",
+      "tall"
       ],
       "tag": "09 · PODs",
       "title": "أعمدة عرض للشركاء",
@@ -175,34 +175,34 @@ const project: Project = {
   "more": [
     {
       "slug": "texpo-damascus-it-services",
-      "title": "معرض <bdi dir=\"ltr\">TEXPO</bdi>، دمشق · الهيئة الوطنية لخدمات تقانة المعلومات"
+      "title": "معرض <bdi dir=\"ltr\">TEXPO</bdi> - دمشق · الهيئة الوطنية لخدمات تقانة المعلومات"
     },
     {
       "slug": "hitech-damascus",
-      "title": "معرض HiTech، دمشق"
+      "title": "معرض HiTech - دمشق"
     },
     {
       "slug": "ict-exhibition-cairo",
-      "title": "معرض ICT، القاهرة"
+      "title": "معرض ICT - القاهرة"
     },
     {
       "slug": "gitex-exhibition-dubai",
-      "title": "معرض GITEX، دبي"
+      "title": "معرض GITEX - دبي"
     },
     {
       "slug": "iss-exhibition-kuala-lumpur",
-      "title": "معرض ISS، كوالالمبور"
+      "title": "معرض ISS - كوالالمبور"
     }
   ],
   "card": {
     "image": {
-      "src": "photos/texpo-damascus/corner-stand.jpg",
-      "alt": "جناح AGT من داش ماركتنغ في معرض TEXPO، دمشق: جناح أبيض بزاوية، شعار مضاء من الخلف، شاشة LED، PODs للشركاء، لافتة مربعة معلّقة وإضاءة عنبرية على حافة الأرضية",
+      "src": "photos/texpo-damascus/show-floor.jpg",
+      "alt": "جناح AGT في قاعة معرض TEXPO - دمشق: وحدات Cisco Partner وNokia ومكعب AGT معلّق وأجنحة مجاورة",
       "width": 1024,
       "height": 768
     },
     "tag": "منجز",
-    "title": "معرض TEXPO، دمشق · مشروع من داش ماركتنغ",
+    "title": "معرض TEXPO - دمشق",
     "subtitle": "جناح AGT · التقنية والأمن"
   }
 };

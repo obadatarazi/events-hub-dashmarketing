@@ -1,6 +1,7 @@
 "use client";
 
 import Lenis from "lenis";
+import { usePathname } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, type ReactNode } from "react";
 import { finePointer, params, prefersReducedMotion } from "@/lib/env";
 import { gsap, ScrollTrigger } from "@/lib/gsap";
@@ -25,6 +26,7 @@ const curtainSpans = () => [...document.querySelectorAll<HTMLElement>(".curtain 
  *  magnetic CTAs and the services spotlight. Mounted once per root layout. */
 export function MotionProvider({ children }: { children: ReactNode }) {
   const lenisRef = useRef<Lenis | null>(null);
+  const pathname = usePathname();
 
   const scrollToEl = useCallback((el: Element | null, immediate?: boolean) => {
     if (!el) return;
@@ -63,6 +65,17 @@ export function MotionProvider({ children }: { children: ReactNode }) {
       lenisRef.current = null;
     };
   }, []);
+
+  // Lenis lives in the root layout, so App Router navigations keep the previous scroll
+  // offset (e.g. homepage showcase pin). Reset to top unless a hash target should win.
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    if (location.hash.length > 1) return;
+    const lenis = lenisRef.current;
+    if (lenis) lenis.scrollTo(0, { immediate: true });
+    else window.scrollTo(0, 0);
+    ScrollTrigger.refresh();
+  }, [pathname]);
 
   // in-page anchors
   useEffect(() => {

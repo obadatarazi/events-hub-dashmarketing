@@ -3,12 +3,13 @@ import { EMAIL, PHONE, PHONES_EXTRA, SOCIAL, WA_URL } from "@/content/site";
 import { homePath } from "@/lib/paths";
 import { Rich } from "../Rich";
 import { Split } from "../Split";
-import { WhatsAppIcon } from "./icons";
+import { Logo, WhatsAppIcon } from "./icons";
 import type { PageRef } from "./SiteHeader";
 import { SiteLink } from "./SiteLink";
 
 export function SiteFooter({ dict, page }: { dict: Dict; page: PageRef }) {
-  const hash = (id: string) => (page.kind === "home" ? `#${id}` : `${homePath(dict.lang)}#${id}`);
+  const home = page.kind === "home";
+  const hash = (id: string) => (home ? `#${id}` : `${homePath(dict.lang)}#${id}`);
   const f = dict.footer;
   const n = dict.header.nav;
   return (
@@ -21,7 +22,9 @@ export function SiteFooter({ dict, page }: { dict: Dict; page: PageRef }) {
           </div>
           <div className="foot-cols">
             <div>
-              <h3 dir={f.brandDir} style={f.brandDir ? { textAlign: "right" } : undefined}>EVENTS HUB</h3>
+              <SiteLink className="logo foot-logo" href={home ? "#home" : homePath(dict.lang)} aria-label={dict.header.logoLabel}>
+                <Logo />
+              </SiteLink>
               <p><Rich html={f.blurb} /></p>
             </div>
             <div>

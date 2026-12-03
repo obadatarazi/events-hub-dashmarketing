@@ -74,7 +74,9 @@ export interface Dict {
       email: string; emailPh: string;
       phone: string; phonePh: string;
       type: string; types: string[];
-      size: string; sizeOptions: { value: "" | BoothSize; label: string }[];
+      size: string;
+      sizeGroups: { label?: string; options: { value: string; label: string }[] }[];
+      customSize: string; customSizePh: string;
       event: string; eventPh: string;
       dates: string; datesPh: string;
       msg: string; msgPh: string;
@@ -86,6 +88,7 @@ export interface Dict {
       boothLine: string;
       boothSize: string;
       needName: string;
+      needCustomSize: string;
       opening: string;
       carryTitle: string;
       accentWord: string;

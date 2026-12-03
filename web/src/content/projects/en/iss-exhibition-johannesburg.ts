@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "iss-exhibition-johannesburg",
   "lang": "en",
   "seo": {
-    "title": "ISS Exhibition, Johannesburg | EVENTS HUB",
-    "description": "AGT stand at ISS Exhibition in Johannesburg. A Dash Marketing project: illuminated reception counter, wall screens, lounge seating and the AGT team on the stand.",
+    "title": "ISS Exhibition - Johannesburg | EVENTS HUB",
+    "description": "AGT stand at ISS Exhibition in Johannesburg: illuminated reception counter, wall screens, lounge seating and the AGT team on the stand.",
     "image": {
-      "src": "photos/iss-exhibition-johannesburg/team.jpg",
-      "alt": "The AGT team in front of the Advanced German Technology stand at ISS Exhibition in Johannesburg",
-      "width": 1024,
-      "height": 576
+      "src": "photos/iss-exhibition-johannesburg/lounge.jpg",
+      "alt": "White armchairs and AGT branding at the lounge of the AGT stand at ISS Exhibition in Johannesburg",
+      "width": 960,
+      "height": 540
     },
-    "breadcrumbName": "ISS Exhibition, Johannesburg"
+    "breadcrumbName": "ISS Exhibition - Johannesburg"
   },
   "crumbs": {
     "label": "Breadcrumb",
     "home": "EVENTS HUB",
     "projects": "Projects",
-    "current": "ISS Exhibition, Johannesburg"
+    "current": "ISS Exhibition - Johannesburg"
   },
   "hero": {
     "eyebrow": "Accomplished · Exhibition",
-    "title": "ISS Exhibition",
-    "lede": "AGT stand by Dash Marketing at ISS Exhibition, Johannesburg.",
+    "title": "ISS Exhibition - Johannesburg",
+    "lede": "AGT stand by Dash Marketing at ISS Exhibition - Johannesburg.",
     "specsLabel": "Accomplished",
     "specs": [
       {
@@ -47,16 +47,40 @@ const project: Project = {
   "galleryLabel": "ISS Exhibition Johannesburg photos",
   "gallery": [
     {
+      "src": "photos/iss-exhibition-johannesburg/lounge.jpg",
+      "alt": "White armchairs and AGT branding at the lounge of the AGT stand at ISS Exhibition in Johannesburg",
+      "width": 960,
+      "height": 540,
+      "layout": [
+        "full"
+      ],
+      "tag": "01 · Lounge",
+      "title": "ISS Exhibition - Johannesburg",
+      "kind": "AGT stand"
+    },
+    {
       "src": "photos/iss-exhibition-johannesburg/team.jpg",
       "alt": "Five people in front of the Advanced German Technology stand at ISS Exhibition in Johannesburg, with an AGT flag and a tablet display on the counter",
       "width": 1024,
       "height": 576,
       "layout": [
-        "full"
+        "half"
       ],
-      "tag": "01 · On the stand",
-      "title": "ISS Exhibition · Johannesburg",
+      "tag": "02 · On the stand",
+      "title": "Team on the stand",
       "kind": "AGT stand"
+    },
+    {
+      "src": "photos/iss-exhibition-johannesburg/event-brand.png",
+      "alt": "ISS Exhibition Johannesburg event brand graphic",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+        "half"
+      ],
+      "tag": "03 · Event brand",
+      "title": "ISS Johannesburg",
+      "kind": "Brand sheet"
     },
     {
       "src": "photos/iss-exhibition-johannesburg/full-stand.jpg",
@@ -66,8 +90,8 @@ const project: Project = {
       "layout": [
         "full"
       ],
-      "tag": "02 · Full stand",
-      "title": "ISS Exhibition · Johannesburg",
+      "tag": "04 · Full stand",
+      "title": "ISS Exhibition - Johannesburg",
       "kind": "AGT stand"
     },
     {
@@ -76,22 +100,10 @@ const project: Project = {
       "width": 960,
       "height": 540,
       "layout": [
-        "third"
+        "half"
       ],
-      "tag": "03 · Reception",
+      "tag": "05 · Reception",
       "title": "Lit AGT counter",
-      "kind": "ISS Exhibition"
-    },
-    {
-      "src": "photos/iss-exhibition-johannesburg/lounge.jpg",
-      "alt": "White armchairs and AGT branding at the lounge of the AGT stand at ISS Exhibition in Johannesburg",
-      "width": 960,
-      "height": 540,
-      "layout": [
-        "third"
-      ],
-      "tag": "04 · Lounge",
-      "title": "Meeting lounge",
       "kind": "ISS Exhibition"
     },
     {
@@ -100,9 +112,9 @@ const project: Project = {
       "width": 960,
       "height": 540,
       "layout": [
-        "third"
+        "half"
       ],
-      "tag": "05 · Build",
+      "tag": "06 · Build",
       "title": "Stand during installation",
       "kind": "ISS Exhibition"
     }
@@ -148,26 +160,26 @@ const project: Project = {
   "more": [
     {
       "slug": "iss-exhibition-kuala-lumpur",
-      "title": "ISS Exhibition, Kuala Lumpur"
+      "title": "ISS Exhibition - Kuala Lumpur"
     },
     {
       "slug": "ict-exhibition-cairo",
-      "title": "ICT Exhibition, Cairo"
+      "title": "ICT Exhibition - Cairo"
     },
     {
       "slug": "texpo-damascus",
-      "title": "TEXPO - Damascus"
+      "title": "TEXPO Exhibition - Damascus"
     }
   ],
   "card": {
     "image": {
-      "src": "photos/iss-exhibition-johannesburg/team.jpg",
-      "alt": "The AGT team in front of the AGT stand at ISS Exhibition in Johannesburg",
-      "width": 1024,
-      "height": 576
+      "src": "photos/iss-exhibition-johannesburg/lounge.jpg",
+      "alt": "White armchairs and AGT branding at the lounge of the AGT stand at ISS Exhibition in Johannesburg",
+      "width": 960,
+      "height": 540
     },
     "tag": "Accomplished",
-    "title": "ISS Exhibition · Dash Marketing project",
+    "title": "ISS Exhibition - Johannesburg",
     "subtitle": "Johannesburg",
     "blurb": "AGT stand at ISS Exhibition in Johannesburg."
   }

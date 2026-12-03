@@ -4,26 +4,26 @@ const project: Project = {
   "slug": "ict-exhibition-cairo",
   "lang": "ar",
   "seo": {
-    "title": "معرض ICT، القاهرة | جناح AGT | EVENTS HUB",
-    "description": "جناح AGT من داش ماركتنغ في معرض ICT، القاهرة: مكتب استقبال مضاء وجدار فيديو من أربع شاشات وركن جلوس وجدار رئيسي مضاء من الخلف.",
+    "title": "معرض ICT - القاهرة | جناح AGT | EVENTS HUB",
+    "description": "جناح AGT من داش ماركتنغ في معرض ICT - القاهرة: مكتب استقبال مضاء وجدار فيديو من أربع شاشات وركن جلوس وجدار رئيسي مضاء من الخلف.",
     "image": {
-      "src": "photos/ict-exhibition-cairo/cairo-skyline.jpg",
-      "alt": "أفق القاهرة عند الغروب: النيل والجسور وحدائق دار الأوبرا",
+      "src": "photos/ict-exhibition-cairo/video-wall.jpg",
+      "alt": "جدار فيديو من أربع شاشات بجانب جلسة بيضاء ومكتب استقبال AGT في معرض ICT - القاهرة",
       "width": 1024,
-      "height": 858
+      "height": 768
     },
-    "breadcrumbName": "معرض ICT، القاهرة"
+    "breadcrumbName": "معرض ICT - القاهرة"
   },
   "crumbs": {
     "label": "مسار التنقل",
     "home": "EVENTS HUB",
     "projects": "أعمالنا",
-    "current": "معرض ICT، القاهرة"
+    "current": "معرض ICT - القاهرة"
   },
   "hero": {
     "eyebrow": "منجز · جناح معرض",
-    "title": "معرض ICT، القاهرة",
-    "lede": "جناح AGT من داش ماركتنغ في معرض ICT، القاهرة.",
+    "title": "معرض ICT - القاهرة",
+    "lede": "جناح AGT من داش ماركتنغ في معرض ICT - القاهرة.",
     "specsLabel": "منجز",
     "specs": [
       {
@@ -48,51 +48,51 @@ const project: Project = {
   "galleryLabel": "صور معرض ICT في القاهرة",
   "gallery": [
     {
-      "src": "photos/ict-exhibition-cairo/cairo-skyline.jpg",
-      "alt": "أفق القاهرة عند الغروب: النيل والجسور وحدائق دار الأوبرا",
+      "src": "photos/ict-exhibition-cairo/video-wall.jpg",
+      "alt": "جدار فيديو من أربع شاشات بجانب جلسة بيضاء ومكتب استقبال AGT في معرض ICT - القاهرة",
       "width": 1024,
-      "height": 858,
+      "height": 768,
       "layout": [
         "full"
       ],
-      "tag": "01 · القاهرة",
-      "title": "معرض ICT · القاهرة",
-      "kind": "المدينة"
+      "tag": "01 · جدار الفيديو",
+      "title": "معرض ICT - القاهرة",
+      "kind": "جناح AGT"
     },
     {
       "src": "photos/ict-exhibition-cairo/lounge.jpg",
-      "alt": "جناح AGT في معرض ICT، القاهرة: جلسة بيضاء وجدار فيديو من أربع شاشات وألوان العلم الألماني ومكتب استقبال AGT مضاء على سجادة حمراء",
+      "alt": "جناح AGT في معرض ICT - القاهرة: جلسة بيضاء وجدار فيديو من أربع شاشات وألوان العلم الألماني ومكتب استقبال AGT مضاء على سجادة حمراء",
       "width": 1024,
       "height": 768,
       "layout": [
-        "full"
+        "half"
       ],
       "tag": "02 · الجلسة",
-      "title": "معرض ICT، القاهرة",
-      "kind": "جناح AGT · مشروع من داش ماركتنغ"
+      "title": "ركن الجلوس",
+      "kind": "جناح AGT"
+    },
+    {
+      "src": "photos/ict-exhibition-cairo/event-brand.png",
+      "alt": "هوية معرض CAIRO ICT مع شعار المعرض وأفق القاهرة",
+      "width": 1620,
+      "height": 1215,
+      "layout": [
+        "half"
+      ],
+      "tag": "03 · هوية المعرض",
+      "title": "CAIRO ICT",
+      "kind": "لوحة هوية"
     },
     {
       "src": "photos/ict-exhibition-cairo/reception.jpg",
-      "alt": "مكتب استقبال AGT مضاء يحمل عبارة Advanced German Technology أمام جدار فيديو من أربع شاشات في معرض ICT، القاهرة",
+      "alt": "مكتب استقبال AGT مضاء يحمل عبارة Advanced German Technology أمام جدار فيديو من أربع شاشات في معرض ICT - القاهرة",
       "width": 1024,
       "height": 768,
       "layout": [
         "half"
       ],
-      "tag": "03 · الاستقبال",
+      "tag": "04 · الاستقبال",
       "title": "مكتب AGT المضاء",
-      "kind": "معرض ICT · القاهرة"
-    },
-    {
-      "src": "photos/ict-exhibition-cairo/video-wall.jpg",
-      "alt": "جدار فيديو من أربع شاشات بجانب جلسة بيضاء ومكتب استقبال AGT في معرض ICT، القاهرة",
-      "width": 1024,
-      "height": 768,
-      "layout": [
-        "half"
-      ],
-      "tag": "04 · جدار الفيديو",
-      "title": "جدار من أربع شاشات",
       "kind": "معرض ICT · القاهرة"
     },
     {
@@ -101,7 +101,7 @@ const project: Project = {
       "width": 1024,
       "height": 768,
       "layout": [
-        "full"
+        "half"
       ],
       "tag": "05 · أرض المعرض",
       "title": "الزوّار عند الجناح",
@@ -143,7 +143,7 @@ const project: Project = {
           "text": "سجادة حمراء في أنحاء الجناح"
         }
       ],
-      "note": "AGT عميل لدى داش ماركتنغ. الصورة الأولى لأفق القاهرة. الصور من جناح AGT في معرض ICT في القاهرة."
+      "note": "AGT عميل لدى داش ماركتنغ. الصور من جناح AGT في معرض ICT في القاهرة."
     }
   ],
   "cta": {
@@ -157,34 +157,34 @@ const project: Project = {
   "more": [
     {
       "slug": "meraki-derma-jeddah",
-      "title": "Meraki Derma، جدة"
+      "title": "SAUDI Beauty - جدة"
     },
     {
       "slug": "texpo-damascus",
-      "title": "معرض TEXPO، دمشق"
+      "title": "معرض TEXPO - دمشق"
     },
     {
       "slug": "iss-exhibition-kuala-lumpur",
-      "title": "معرض ISS، كوالالمبور"
+      "title": "معرض ISS - كوالالمبور"
     },
     {
       "slug": "gitex-exhibition-dubai",
-      "title": "معرض GITEX، دبي"
+      "title": "معرض GITEX - دبي"
     },
     {
       "slug": "damphad-exhibition-damascus",
-      "title": "معرض DAMPHAD، دمشق"
+      "title": "معرض DAMPHAD - دمشق"
     }
   ],
   "card": {
     "image": {
-      "src": "photos/ict-exhibition-cairo/cairo-skyline.jpg",
-      "alt": "أفق القاهرة عند الغروب: النيل والجسور وحدائق دار الأوبرا",
+      "src": "photos/ict-exhibition-cairo/video-wall.jpg",
+      "alt": "جدار فيديو من أربع شاشات بجانب جلسة بيضاء ومكتب استقبال AGT في معرض ICT - القاهرة",
       "width": 1024,
-      "height": 858
+      "height": 768
     },
     "tag": "منجز",
-    "title": "معرض ICT، القاهرة · مشروع من داش ماركتنغ",
+    "title": "معرض ICT - القاهرة",
     "subtitle": "جناح AGT",
     "blurb": "جناح معرض في القاهرة."
   }

@@ -2,7 +2,7 @@ import { Fragment } from "react";
 
 export function Logo() {
   return (
-    <svg className="logo-svg" viewBox="0 0 560 168" role="img" aria-hidden="true">
+    <svg className="logo-svg" viewBox="0 0 560 148" role="img" aria-hidden="true">
       <defs>
         <linearGradient id="hubLime" x1="0" y1="0" x2="1" y2="0">
           <stop offset="0" stopColor="#7ED957" />
@@ -10,16 +10,10 @@ export function Logo() {
           <stop offset="1" stopColor="#E4FF3A" />
         </linearGradient>
       </defs>
-      <rect x="10" y="10" width="540" height="132" rx="22" fill="none" stroke="url(#hubLime)" strokeWidth="8" />
-      <rect x="268" y="128" width="236" height="26" fill="#000" />
-      <text x="280" y="106" textAnchor="middle" fontFamily="Poppins, sans-serif" fontWeight="800" fontSize="72" letterSpacing="1">
+      <rect x="10" y="10" width="540" height="128" rx="18" fill="none" stroke="url(#hubLime)" strokeWidth="8" />
+      <text x="280" y="98" textAnchor="middle" fontFamily="Poppins, sans-serif" fontWeight="800" fontSize="72" letterSpacing="1">
         <tspan fill="#fff">EVENTS</tspan>
         <tspan dx="26" fill="url(#hubLime)">HUB</tspan>
-      </text>
-      <text x="276" y="150" fontFamily="Poppins, sans-serif" fontSize="18" fontWeight="600">
-        <tspan fill="#fff">by </tspan>
-        <tspan fill="#BEFA02">Dash-</tspan>
-        <tspan fill="#fff"> Marketing.US</tspan>
       </text>
     </svg>
   );
