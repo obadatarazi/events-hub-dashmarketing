@@ -524,3 +524,7 @@ body.side-min .auth .brand{text-align:start}
 .auth.cover .pal .pawr{transform:translate(-34px,-38px)}
 .auth.cover.peek .pal .pawr{transform:translate(-10px,-6px)}
 @media(prefers-reduced-motion:reduce){.pal .paw,.pal .pl,.pal .pr{transition:none}}
+
+/* delete popover: placed by admin.js with position:fixed so the scrolling table card cannot cut it off */
+details.del[open]>form{position:fixed;inset:auto;margin:0;z-index:350}
+.btn,summary{-webkit-user-select:none;user-select:none}

@@ -1239,6 +1239,33 @@
     if (tops.length > 1) { tops.forEach(function (n) { fold(n, true); }); }
   }
 
+  /* ------------------------------------------------------------------ delete popover in the lists: fixed on screen so the table card can never clip it */
+  function placeDel(d) {
+    var f = d.querySelector('form');
+    if (!f) { return; }
+    var r = d.getBoundingClientRect();
+    var w = Math.min(340, window.innerWidth * 0.8);
+    var rtl = document.documentElement.dir === 'rtl';
+    f.style.width = w + 'px';
+    var left = rtl ? r.left : r.right - w;
+    f.style.left = Math.max(8, Math.min(left, window.innerWidth - w - 8)) + 'px';
+    var h = f.offsetHeight;
+    var top = r.bottom + 8;
+    if (top + h > window.innerHeight - 8) { top = Math.max(8, r.top - h - 8); } // no room below: open upwards
+    f.style.top = top + 'px';
+  }
+  function closeDel(except) {
+    $$('details.del[open]').forEach(function (d) { if (d !== except) { d.open = false; } });
+  }
+  document.addEventListener('toggle', function (e) {
+    var d = e.target;
+    if (d && d.matches && d.matches('details.del') && d.open) { closeDel(d); placeDel(d); }
+  }, true);
+  document.addEventListener('click', function (e) { if (!(e.target.closest && e.target.closest('details.del'))) { closeDel(null); } });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeDel(null); } });
+  window.addEventListener('resize', function () { closeDel(null); });
+  window.addEventListener('scroll', function () { closeDel(null); }, true);
+
   /* ------------------------------------------------------------------ login screen: the mascot covers its eyes while a password is typed, peeks when it is shown, shakes the card on a wrong password */
   function initAuth() {
     var auth = $('.auth');
